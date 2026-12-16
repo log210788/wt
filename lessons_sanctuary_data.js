@@ -1,4 +1,4 @@
-// Auto-generated Unified Multi-Lesson Sanctuary Database for Wei Jing (Lessons 01–05)
+// Auto-generated Unified Multi-Lesson Sanctuary Database for Wei Jing (Lessons 01–06)
 window.SANCTUARY_LESSONS = [
   (() => {
     const VOCAB_DB = {
@@ -19026,6 +19026,3577 @@ window.SANCTUARY_LESSONS = [
       "badge": "Prompt 03 • Movies & Christmas Rematch 🎬🎄",
       "title": "New Categories Waiting!",
       "body": "Your Jeopardy board now has two brand-new fun categories ('Movies, Cinema & Pop Culture' and 'Christmas & Holiday Trivia', with Markets/Quants removed!) ready whenever you want a cozy rematch."
+    }
+  ]
+},
+  {
+  "id": "lesson-06",
+  "shortTitle": "Tokyo Return, AI Careers & Christmas Cracker Jokes",
+  "duration": "59.5 min",
+  "LESSON_CONFIG": {
+    "studentName": "Wei Jing",
+    "lessonNumber": "Lesson 06",
+    "lessonDate": "December 16, 2026",
+    "lessonSubtitle": "Back from Tokyo • Will AI Replace Front-End Engineers? • Hot Takes Debates • 🎄 Christmas Cracker Jokes & Puns",
+    "l1FlagAndLabel": "🇨🇳 中文释义:",
+    "heroHeadingHtml": "Merry Christmas, Wei Jing! 🎄 — <span class=\"text-autumn-700 italic font-semibold\">Lesson 06</span> (Dec 16) Sanctuary &amp; Full Transcript",
+    "heroIntroText": "Here is your complete, tidied 59-minute transcript from tonight's lesson (December 16, 2026) — your Tokyo trip (Meiji Shrine weddings and rainy Disneyland!), AI and front-end careers, our Hot Takes debates, and all 8 Christmas cracker jokes explained, plus 8 BONUS Christmas jokes in the Cultural Topics tab. Krisp's funniest mishearings are fixed (\"Zalina language\" → \"Learning a language\", \"some young\" → \"Samyang\").",
+    "defaultSpotlightKey": "hallucination"
+  },
+  "VOCAB_DB": {
+    "wind-down": {
+      "word": "wind down",
+      "ipa": "/waɪnd daʊn/",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "cat": "work",
+      "def": "To slow down gradually and relax before a break or the end of something (e.g. the year).",
+      "quote": "Wei Jing (16:00): \"Okay. Wind down. To slow down gradually before a break.\"",
+      "l1": "放松下来；逐步收尾",
+      "turnId": "turn-80",
+      "time": "16:00",
+      "aliases": [
+        "wind down"
+      ]
+    },
+    "take-turns": {
+      "word": "take turns",
+      "ipa": "/teɪk tɜːnz/",
+      "pos": "phrasal verb",
+      "level": "B1",
+      "cat": "life",
+      "def": "To do something one after another, each person in order.",
+      "quote": "Wei Jing (16:12): \"Take turns. To do something one after another.\"",
+      "l1": "轮流",
+      "turnId": "turn-82",
+      "time": "16:12",
+      "aliases": [
+        "take turns"
+      ]
+    },
+    "rule-out": {
+      "word": "rule out",
+      "ipa": "/ruːl aʊt/",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "cat": "work",
+      "def": "To decide that something is not possible or not suitable.",
+      "quote": "Wei Jing (16:21): \"Rule out. Rule out. Rule out. Rule out. To say something is not possible.\"",
+      "l1": "排除（可能性）",
+      "turnId": "turn-84",
+      "time": "16:21",
+      "aliases": [
+        "rule out"
+      ]
+    },
+    "settle-in": {
+      "word": "settle in",
+      "ipa": "/ˈset.əl ɪn/",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "cat": "life",
+      "def": "To become comfortable in a new home, job or place.",
+      "quote": "Wei Jing (16:31): \"Settle in. To get comfortable in a new place.\"",
+      "l1": "安顿下来；适应新环境",
+      "turnId": "turn-86",
+      "time": "16:31",
+      "aliases": [
+        "settle in"
+      ]
+    },
+    "put-money-on": {
+      "word": "put my money on",
+      "ipa": "/pʊt maɪ ˈmʌn.i ɒn/",
+      "pos": "idiom",
+      "level": "C1",
+      "cat": "idioms",
+      "def": "To feel sure that something will happen or succeed (as if betting on it).",
+      "quote": "Wei Jing (16:42): \"Put my money on. To bet that something will succeed.\"",
+      "l1": "我押……会赢；我敢打赌",
+      "turnId": "turn-88",
+      "time": "16:42",
+      "aliases": [
+        "put my money on"
+      ]
+    },
+    "get-ahead": {
+      "word": "get ahead (of)",
+      "ipa": "/ɡet əˈhed/",
+      "pos": "phrasal verb",
+      "level": "B2",
+      "cat": "work",
+      "def": "To do something earlier than needed so you are not under pressure later.",
+      "quote": "Louie (16:51): \"Thank you so much. Get ahead.\"",
+      "l1": "提前做；抢先一步",
+      "turnId": "turn-91",
+      "time": "16:51",
+      "aliases": [
+        "get ahead"
+      ]
+    },
+    "meet-deadline": {
+      "word": "meet the deadline",
+      "ipa": "/miːt ðə ˈded.laɪn/",
+      "pos": "collocation",
+      "level": "B1",
+      "cat": "work",
+      "def": "To finish work on time, by the agreed date.",
+      "quote": "Wei Jing (17:06): \"Good. Meet the deadline to finish on time.\"",
+      "l1": "按时完成；赶上截止日期",
+      "turnId": "turn-94",
+      "time": "17:06",
+      "aliases": [
+        "meet the deadline"
+      ]
+    },
+    "grass-greener": {
+      "word": "the grass is greener (on the other side)",
+      "ipa": "/ðə ɡrɑːs ɪz ˈɡriː.nər/",
+      "pos": "idiom",
+      "level": "C1",
+      "cat": "idioms",
+      "def": "Other places or situations always seem better than your own, even if they aren't.",
+      "quote": "Wei Jing (17:12): \"The grass is greener. Yeah, the last one. Other places always seem better.\"",
+      "l1": "这山望着那山高",
+      "turnId": "turn-96",
+      "time": "17:12",
+      "aliases": [
+        "grass is greener"
+      ]
+    },
+    "hectic": {
+      "word": "hectic",
+      "ipa": "/ˈhek.tɪk/",
+      "pos": "adjective",
+      "level": "B2",
+      "cat": "work",
+      "def": "Full of activity; very busy and fast.",
+      "quote": "Wei Jing (02:28): \"It has been pretty hectic. Yes, the projects are the projects are new. And everyone does not have experience…\"",
+      "l1": "忙乱的；紧张忙碌的",
+      "turnId": "turn-18",
+      "time": "02:28",
+      "aliases": [
+        "hectic"
+      ]
+    },
+    "beyond-capacity": {
+      "word": "beyond capacity",
+      "ipa": "/bɪˈjɒnd kəˈpæs.ə.ti/",
+      "pos": "phrase",
+      "level": "C1",
+      "cat": "work",
+      "def": "When demand (orders) is greater than what a factory or team is able to produce.",
+      "quote": "Louie (04:37): \"…hink I have some people in the chip manufacturing sector and they are beyond capacity.\"",
+      "l1": "超出产能",
+      "turnId": "turn-25",
+      "time": "04:37",
+      "aliases": [
+        "beyond capacity"
+      ]
+    },
+    "privy-to": {
+      "word": "privy to",
+      "ipa": "/ˈprɪv.i tuː/",
+      "pos": "adjective phrase",
+      "level": "C2",
+      "cat": "work",
+      "def": "Allowed to know secret or private information.",
+      "quote": "Louie (05:35): \"So you're not privy, you're not privy to how much volume is being yes, I think I think you it's going to…\"",
+      "l1": "知情的；得知内部消息",
+      "turnId": "turn-31",
+      "time": "05:35",
+      "aliases": [
+        "privy"
+      ]
+    },
+    "booming": {
+      "word": "booming",
+      "ipa": "/ˈbuː.mɪŋ/",
+      "pos": "adjective",
+      "level": "B2",
+      "cat": "work",
+      "def": "Growing very quickly and successfully (an industry or economy).",
+      "quote": "Louie (06:14): \"Yeah, yeah. It's a good industry at the moment. Everything is booming. And yeah, yeah.\"",
+      "l1": "蓬勃发展的；繁荣的",
+      "turnId": "turn-33",
+      "time": "06:14",
+      "aliases": [
+        "booming"
+      ]
+    },
+    "hallucination": {
+      "word": "hallucination (AI)",
+      "ipa": "/həˌluː.sɪˈneɪ.ʃən/",
+      "pos": "noun",
+      "level": "C1",
+      "cat": "tech",
+      "def": "When an AI confidently produces information that is false or made up.",
+      "quote": "Wei Jing (08:18): \"…to differentiate the output whether the output is the right output or hallucination but but if you are the fresh graduate and you happen to monitor AI, you woul…\"",
+      "l1": "（AI）幻觉；一本正经地胡说",
+      "turnId": "turn-42",
+      "time": "08:18",
+      "aliases": [
+        "hallucination"
+      ]
+    },
+    "riding-the-wave": {
+      "word": "ride the wave",
+      "ipa": "/raɪd ðə weɪv/",
+      "pos": "idiom",
+      "level": "C1",
+      "cat": "idioms",
+      "def": "To take advantage of a trend while it is strong and successful.",
+      "quote": "Louie (07:27): \"…you think you're on the front, you're on the front of, how can I say, riding the wave? For example, I have many students and they're interviewing for new jobs,…\"",
+      "l1": "顺势而为；趁着浪潮",
+      "turnId": "turn-39",
+      "time": "07:27",
+      "aliases": [
+        "riding the wave"
+      ]
+    },
+    "pet-project": {
+      "word": "pet project",
+      "ipa": "/pet ˈprɒdʒ.ekt/",
+      "pos": "noun",
+      "level": "C1",
+      "cat": "tech",
+      "def": "A personal project you work on because you enjoy it, not because you must.",
+      "quote": "Louie (10:07): \"…less than I thought they would have, but they seem to have a personal pet project at the moment. So, for example, one student is I showed him how to sideload, y…\"",
+      "l1": "个人兴趣项目",
+      "turnId": "turn-55",
+      "time": "10:07",
+      "aliases": [
+        "pet project"
+      ]
+    },
+    "sideload": {
+      "word": "sideload",
+      "ipa": "/ˈsaɪd.ləʊd/",
+      "pos": "verb",
+      "level": "C1",
+      "cat": "tech",
+      "def": "To install an app onto a device without using the official app store.",
+      "quote": "Louie (10:07): \"…ct at the moment. So, for example, one student is I showed him how to sideload, you know, he didn't know about sideloading apps onto your iPhone. I don't know i…\"",
+      "l1": "侧载（安装非商店应用）",
+      "turnId": "turn-55",
+      "time": "10:07",
+      "aliases": [
+        "sideload",
+        "sideloading",
+        "sideloaded"
+      ]
+    },
+    "rebuttal": {
+      "word": "rebuttal",
+      "ipa": "/rɪˈbʌt.əl/",
+      "pos": "noun",
+      "level": "C1",
+      "cat": "debate",
+      "def": "A reply that argues against what someone else has said.",
+      "quote": "Louie (17:16): \"…d please can you defend it? Please can you defend it? And then I will rebuttal it, right? I will say something back and then defend that. But you only have 40,…\"",
+      "l1": "反驳",
+      "turnId": "turn-97",
+      "time": "17:16",
+      "aliases": [
+        "rebuttal"
+      ]
+    },
+    "dumbfounded": {
+      "word": "dumbfounded",
+      "ipa": "/dʌmˈfaʊn.dɪd/",
+      "pos": "adjective",
+      "level": "C1",
+      "cat": "life",
+      "def": "So surprised or confused that you cannot speak.",
+      "quote": "Louie (19:29): \"…owl of ramen, please, the person may just turn around and look at you dumbfounded. Because they are not incentivized to give you the error correction and you ma…\"",
+      "l1": "目瞪口呆的",
+      "turnId": "turn-107",
+      "time": "19:29",
+      "aliases": [
+        "dumbfounded"
+      ]
+    },
+    "incentivise": {
+      "word": "incentivise",
+      "ipa": "/ɪnˈsen.tɪ.vaɪz/",
+      "pos": "verb",
+      "level": "C1",
+      "cat": "work",
+      "def": "To encourage someone to do something by offering a reward or benefit.",
+      "quote": "Louie (08:51): \"And so your work heavily is it incentivize you to use AI?\"",
+      "l1": "激励；鼓励（某人做某事）",
+      "turnId": "turn-43",
+      "time": "08:51",
+      "aliases": [
+        "incentivize",
+        "incentivized"
+      ]
+    },
+    "come-out-of-shell": {
+      "word": "come out of your shell",
+      "ipa": "/kʌm aʊt əv jɔː ʃel/",
+      "pos": "idiom",
+      "level": "B2",
+      "cat": "idioms",
+      "def": "To become less shy and more confident when talking to people.",
+      "quote": "Louie (21:36): \"…apanese people, they love to talk. They just love it. They absolutely come out of their shell. I think after one night out, there was about 20 of us. So we star…\"",
+      "l1": "不再害羞；变得外向",
+      "turnId": "turn-121",
+      "time": "21:36",
+      "aliases": [
+        "come out of their shell"
+      ]
+    },
+    "inhibitions": {
+      "word": "lower your inhibitions",
+      "ipa": "/ˌɪn.hɪˈbɪʃ.ənz/",
+      "pos": "phrase",
+      "level": "C1",
+      "cat": "life",
+      "def": "To make you feel less shy or worried about what others think.",
+      "quote": "Louie (23:18): \"…way to say it makes them more what's the word it lowers their social inhibitions okay it lowers their inhibitions right they're very happy to talk and and such…\"",
+      "l1": "降低拘束感；放开",
+      "turnId": "turn-123",
+      "time": "23:18",
+      "aliases": [
+        "inhibitions"
+      ]
+    },
+    "sour": {
+      "word": "sour (a relationship)",
+      "ipa": "/saʊər/",
+      "pos": "verb",
+      "level": "C2",
+      "cat": "life",
+      "def": "To make a relationship worse or unfriendly.",
+      "quote": "Louie (26:16): \"…last as long as your relationships do. I'm sure that when you, if you sour your relationship Fixed: \"if you sour your relationship\" (note-taker wrote: \"if you s…\"",
+      "l1": "使（关系）变坏",
+      "turnId": "turn-135",
+      "time": "26:16",
+      "aliases": [
+        "sour your relationship"
+      ]
+    },
+    "vague": {
+      "word": "vague",
+      "ipa": "/veɪɡ/",
+      "pos": "adjective",
+      "level": "B2",
+      "cat": "life",
+      "def": "Not clear or detailed (a vague memory).",
+      "quote": "Wei Jing (28:34): \"Remember? It was pretty vague. And if I try not to remember it for some time, after some time, after a few months,…\"",
+      "l1": "模糊的",
+      "turnId": "turn-148",
+      "time": "28:34",
+      "aliases": [
+        "vague"
+      ]
+    },
+    "region-locked": {
+      "word": "region-locked",
+      "ipa": "/ˈriː.dʒən lɒkt/",
+      "pos": "adjective",
+      "level": "C1",
+      "cat": "tech",
+      "def": "A device or game that only works in the country/region where it was sold.",
+      "quote": "Wei Jing (32:29): \"Oh, I couldn't because the Switch 2 in Japan is region locked. It has only Japanese. I cannot use it. No.\"",
+      "l1": "锁区的",
+      "turnId": "turn-168",
+      "time": "32:29",
+      "aliases": [
+        "region locked",
+        "region-locked"
+      ]
+    },
+    "punchline": {
+      "word": "punchline",
+      "ipa": "/ˈpʌntʃ.laɪn/",
+      "pos": "noun",
+      "level": "B2",
+      "cat": "christmas",
+      "def": "The final, funny line of a joke.",
+      "quote": "Louie (34:34): \"…kers, and please can you choose a cracker, and then can you guess the punchline of the joke? It's not too important, but then afterwards, even if you don't, you…\"",
+      "l1": "（笑话的）笑点；包袱",
+      "turnId": "turn-185",
+      "time": "34:34",
+      "aliases": [
+        "punchline",
+        "punch line"
+      ]
+    },
+    "pun": {
+      "word": "pun",
+      "ipa": "/pʌn/",
+      "pos": "noun",
+      "level": "B2",
+      "cat": "christmas",
+      "def": "A joke that plays with words that sound the same but mean different things (wrap/rap, presents/presence).",
+      "quote": "Louie (41:41): \"…t can he do with it? He has a son. Kind of, kind of. He. He felt your presence. He felt your presence. So why is this funny? Why is this funny? The present.\"",
+      "l1": "双关语",
+      "turnId": "turn-229",
+      "time": "41:41",
+      "aliases": [
+        "presence"
+      ]
+    },
+    "shopping-spree": {
+      "word": "shopping spree",
+      "ipa": "/ˈʃɒp.ɪŋ spriː/",
+      "pos": "noun",
+      "level": "B2",
+      "cat": "life",
+      "def": "A short time when you buy lots of things.",
+      "quote": "Louie (57:51): \"…but then go buy some super noodles for later yeah yeah but enjoy your shopping spree in malaysia.\"",
+      "l1": "疯狂购物；血拼",
+      "turnId": "turn-345",
+      "time": "57:51",
+      "aliases": [
+        "shopping spree"
+      ]
+    },
+    "astronomical": {
+      "word": "astronomical",
+      "ipa": "/ˌæs.trəˈnɒm.ɪ.kəl/",
+      "pos": "adjective",
+      "level": "C1",
+      "cat": "abstract",
+      "def": "Extremely large (astronomical prices / demand).",
+      "quote": "Louie (17:16): \"…bviously I'll let you think first. Okay, so, oh, let's change this to astronomical. That's a good word. Okay, here we go.\"",
+      "l1": "天文数字般的；极其巨大的",
+      "turnId": "turn-97",
+      "time": "17:16",
+      "aliases": [
+        "astronomical"
+      ]
+    }
+  },
+  "TRANSCRIPT_TURNS": [
+    {
+      "id": "turn-1",
+      "chapterId": "chap-1",
+      "chapterTitle": "Chapter I • Back from Tokyo: Meiji Shrine Weddings, Rainy Disneyland & Radar Chips (00:00)",
+      "speaker": "Louie",
+      "time": "00:00",
+      "html": "Hey, hello, how are you doing today?"
+    },
+    {
+      "id": "turn-2",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "00:01",
+      "html": "Hi, sir, I'm doing great today."
+    },
+    {
+      "id": "turn-3",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "00:04",
+      "html": "Good, good, good, good. And what have you been up to? Sorry? What have you been up to?"
+    },
+    {
+      "id": "turn-4",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "00:13",
+      "html": "Oh, I had, I went to Tokyo last week. It was really great. It was really a nice place."
+    },
+    {
+      "id": "turn-5",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "00:20",
+      "html": "Oh, very nice, very nice. And what did you do with your family?"
+    },
+    {
+      "id": "turn-6",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "00:26",
+      "html": "We visited many places. For example, the shrines Yeah, and Disneyland. Yeah, and Shibuya. And a lot of other places."
+    },
+    {
+      "id": "turn-7",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "00:44",
+      "html": "And what was your favorite?"
+    },
+    {
+      "id": "turn-8",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "00:47",
+      "html": "Oh, my favorite was the... The Meiji Shrine. Because we happened to see wedding ceremonies there. So it was really... It was really... Amazing. Their culture was really amazing. Yes."
+    },
+    {
+      "id": "turn-9",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "01:06",
+      "html": "Very nice, very nice. So it was a very pleasant trip. There wasn't any problems or anything like that."
+    },
+    {
+      "id": "turn-10",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "01:12",
+      "html": "There wasn't really any problem. Other than it was raining the whole day. During when we are, when we are queuing for rides in Disneyland."
+    },
+    {
+      "id": "turn-11",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "01:25",
+      "html": "Oh, wow, wow, wow. Yeah, it's not ideal. It's not ideal. And how is work? How is going back to work?"
+    },
+    {
+      "id": "turn-12",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "01:37",
+      "html": "Work is fine because my boss is on leave this whole week. So work is happy. Yay."
+    },
+    {
+      "id": "turn-13",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "01:46",
+      "html": "Hey, okay, very good, very good. And what's on your schedule for this week? What's on your schedule for this week?"
+    },
+    {
+      "id": "turn-14",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "01:54",
+      "html": "I have to fix a few bugs leftover bugs. Most of the main features were already implemented, so I'm just fixing the small bugs."
+    },
+    {
+      "id": "turn-15",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "02:06",
+      "html": "Okay, very good. And so looking back at the year, how has it been? Sorry, how long have you been at this company now?"
+    },
+    {
+      "id": "turn-16",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "02:18",
+      "html": "It has been one year and a half."
+    },
+    {
+      "id": "turn-17",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "02:21",
+      "html": "Oh, okay. So how has the how has the last year been?"
+    },
+    {
+      "id": "turn-18",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "02:28",
+      "html": "It has been pretty hectic. Yes, the projects are the projects are new. And everyone does not have experience because we are doing we are doing radar chip right now. It is a new project in our company. So no one has an idea of what's going on. Eventually, we figure it out and we came We came to the position we are right now."
+    },
+    {
+      "id": "turn-19",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "02:59",
+      "html": "You're building, sorry, is this correct? Sorry about my ignorance or naivety. Are you doing radar chips for radar?"
+    },
+    {
+      "id": "turn-20",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "03:10",
+      "html": "Yes, but we are doing short range radar. For example, sensors for smart home, like your Alexa, Alexa detects that you are coming in and it decides to do something, things like that, short range radar."
+    },
+    {
+      "id": "turn-21",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "03:27",
+      "html": "Very nice, very nice. So I imagine, have you had your end of year I don't know if you have it though, do you have an end of year party, do you have an end of year meeting, as such?"
+    },
+    {
+      "id": "turn-22",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "03:43",
+      "html": "We have end of year buffet lunch. But I happen to be in Tokyo on that day, so I didn't join. But we will have an annual dinner in January next year."
+    },
+    {
+      "id": "turn-23",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "04:06",
+      "html": "And what is the forecast for your company for next year? Not the financial forecast, what's the outlook?"
+    },
+    {
+      "id": "turn-24",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "04:23",
+      "html": "I will be working on this project until around March next year. So after March, I'm not aware of the plan yet. I do not have the information."
+    },
+    {
+      "id": "turn-25",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "04:37",
+      "html": "I think I have some people in the chip manufacturing sector and they are beyond capacity."
+    },
+    {
+      "id": "turn-26",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "04:49",
+      "html": "Beyond capacity? What do you mean?"
+    },
+    {
+      "id": "turn-27",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "04:51",
+      "html": "So for what they can actually produce, they are way above it. So their orders exceed their capacity to manufacture."
+    },
+    {
+      "id": "turn-28",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "05:02",
+      "html": "I see, I see."
+    },
+    {
+      "id": "turn-29",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "05:05",
+      "html": "And is that echoing into yourself as well, into your company? Are you seeing the same how can I say, follow on? No, you don't get to."
+    },
+    {
+      "id": "turn-30",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "05:20",
+      "html": "See. Yeah, I don't because right now the project that I'm doing, we are still doing the test chip. So it's some sort of like beta version, still the beta beta version. It's not going on to mass production yet."
+    },
+    {
+      "id": "turn-31",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "05:35",
+      "html": "So you're not privy, you're not privy to how much volume is being yes, I think I think you it's going to be I know you do development, right? R&amp;D and development. So I think outside of that, the demand is crazy all absolutely crazy. It's what I'm hearing."
+    },
+    {
+      "id": "turn-32",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "06:01",
+      "html": "It's what I'm hearing. That's great. Because I feel a bit weird because the management didn't really tell us how well it sells or it doesn't sell at all."
+    },
+    {
+      "id": "turn-33",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "06:14",
+      "html": "Yeah, yeah. It's a good industry at the moment. Everything is booming. And yeah, yeah."
+    },
+    {
+      "id": "turn-34",
+      "chapterId": "chap-2",
+      "chapterTitle": "Chapter II • Will AI Replace Front-End Engineers? Company AI, Pet Projects & Anki + AI Flashcards (06:25)",
+      "speaker": "Wei Jing",
+      "time": "06:25",
+      "html": "Because I heard that things will be replaced by AI. I'm not sure how far ahead am I or will I be replaced by AI in the next year, next few years. So I'm not sure."
+    },
+    {
+      "id": "turn-35",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "06:40",
+      "html": "What's your sorry, what do you think? So that's BBC News. I."
+    },
+    {
+      "id": "turn-36",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "06:45",
+      "html": "Know, I know."
+    },
+    {
+      "id": "turn-37",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "06:48",
+      "html": "Someone's left the front door open. It's so silly news on BBC News, on the UK, on the UK section. It's terrible. Yeah. And sorry, what was I about to, what was I saying? Sorry, I was saying, how do you feel about your job position and AI?"
+    },
+    {
+      "id": "turn-38",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "07:09",
+      "html": "I feel that I can be replaced really soon. Because my job is the, the front end engineer. So I wrote codes. I think, I think this kind of job scope is really easily replaceable by AI. Especially the codes."
+    },
+    {
+      "id": "turn-39",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "07:27",
+      "html": "Not sure. Do you think you're on the front, you're on the front of, how can I say, riding the wave? For example, I have many students and they're interviewing for new jobs, but they are not going for, because they don't have a job, they have a have a job programming, but they're now getting, they got the jobs, they got the jobs for, how can I say, monitoring the new AI functions."
+    },
+    {
+      "id": "turn-40",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "08:02",
+      "html": "I see, I see."
+    },
+    {
+      "id": "turn-41",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "08:04",
+      "html": "So do you think that you are now in a position where because people behind you, they will be too far behind? Right. Do you think you're lucky and you're in the industry at the right moment?"
+    },
+    {
+      "id": "turn-42",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "08:18",
+      "html": "I think I'm luckier than the fresh graduates because at least I have time to build up my skills and right now if I am working together with AI, I'm able to I'm able to differentiate the output whether the output is the right output or hallucination but but if you are the fresh graduate and you happen to monitor AI, you wouldn't know if the AI is giving you garbage. You wouldn't know."
+    },
+    {
+      "id": "turn-43",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "08:51",
+      "html": "And so your work heavily is it incentivize you to use AI?"
+    },
+    {
+      "id": "turn-44",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "09:00",
+      "html": "Currently, not so much. I think my company is not so keen in using AI yet, maybe because of the cost. But it is improving."
+    },
+    {
+      "id": "turn-45",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "09:14",
+      "html": "And so does your company pay for your personal AI?"
+    },
+    {
+      "id": "turn-46",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "09:19",
+      "html": "Yes, yes."
+    },
+    {
+      "id": "turn-47",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "09:20",
+      "html": "Oh, wow, wow, that's so good."
+    },
+    {
+      "id": "turn-48",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "09:22",
+      "html": "Personal AI, do you mean the company's AI?"
+    },
+    {
+      "id": "turn-49",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "09:27",
+      "html": "Well, yeah, is it a proprietary company's AI that they use? Yes, yes."
+    },
+    {
+      "id": "turn-50",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "09:31",
+      "html": "Yes, local, they have their local server, I guess, because it's like copyright stuff."
+    },
+    {
+      "id": "turn-51",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "09:37",
+      "html": "Yeah, yeah. And do you have your own AI model? Do you pay for your own AI model? No. No, oh, that's crazy. Oh, wow. But you have the company's model."
+    },
+    {
+      "id": "turn-52",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "09:49",
+      "html": "Yes."
+    },
+    {
+      "id": "turn-53",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "09:50",
+      "html": "Yes. Yeah, yeah, yeah. Oh, right. Wow, wow, wow. Oh, okay, very good. And do you have any projects? Do you have any projects outside of work at the moment for AI? Are you just too busy?"
+    },
+    {
+      "id": "turn-54",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "10:02",
+      "html": "No, should I try one? I'm not sure what should I focus on right now."
+    },
+    {
+      "id": "turn-55",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "10:07",
+      "html": "Well, I'll be very honest. So people that are programmers, they have a few, like, actually not a few, maybe one project that it's less than I thought they would have, but they seem to have a personal pet project at the moment. So, for example, one student is I showed him how to sideload, you know, he didn't know about sideloading apps onto your iPhone. I don't know if you know this."
+    },
+    {
+      "id": "turn-56",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "10:43",
+      "html": "No, I have no."
+    },
+    {
+      "id": "turn-57",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "10:44",
+      "html": "Idea. You can put your own apps on your iPhone. Since then, he's been making his own apps. To put on the iPhone, and he's making scheduling apps, you know, obviously it works for him, but the main thing is, is because he used to pay a lot for a scheduling app, but now he doesn't, now he's re-engineered it for free, so I think it's more to save money. Yes, yes. But if there is one thing that you could improve in your life, what is one thing that you would improve? Software, technology-wise, maybe you want electronic roller skates or something. What would improve your life?"
+    },
+    {
+      "id": "turn-58",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "11:35",
+      "html": "Improve my life. More money."
+    },
+    {
+      "id": "turn-59",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "11:39",
+      "html": "More money."
+    },
+    {
+      "id": "turn-60",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "11:40",
+      "html": "Retire."
+    },
+    {
+      "id": "turn-61",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "11:41",
+      "html": "Yeah, but you don't have a problem in your life. Like, I always once a month I look at the problems that I have and I write them down. And then, sorry, throughout the month and at the end of the month, I have a Sunday and I just go over my problems. Technical problems and see how I can improve them. Do you ever have?"
+    },
+    {
+      "id": "turn-62",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "12:06",
+      "html": "Yes, it is not about <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Yes, it is not about' as 'Sí, it is not about'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Yes, it is not about\" <span class=\"text-stone-400\">(note-taker wrote: \"Sí, it is not about\")</span></span> technical problems, but right now I am trying to learn Japanese, so I think that's considered one of the problems. I lose motivation. All the time. But yeah."
+    },
+    {
+      "id": "turn-63",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "12:23",
+      "html": "How do you study? How do you? Oh, sorry."
+    },
+    {
+      "id": "turn-64",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "12:27",
+      "html": "Yeah, yeah. By watching anime. Because when I try to read Japanese novels, right, when I come across words that I don't know, I have to pause and search the dictionary, and it makes me lose my motivation."
+    },
+    {
+      "id": "turn-65",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "12:47",
+      "html": "Well, why don't you, do you know what Anki is? Anki?"
+    },
+    {
+      "id": "turn-66",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "12:52",
+      "html": "Ah, I know, but I don't have. Yeah, I think I need to put."
+    },
+    {
+      "id": "turn-67",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "12:56",
+      "html": "It. Yeah, so what I like to do is when I watch Vietnamese movies, I have Anki connected to an AI model, and the AI model can see what's being played, and then I just say to the AI model, capture that scene and make it into flashcards, and it does it, boom, and uploads it onto my mobile phone. And then done. I did nothing."
+    },
+    {
+      "id": "turn-68",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "13:19",
+      "html": "Oh, amazing."
+    },
+    {
+      "id": "turn-69",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "13:20",
+      "html": "Yeah."
+    },
+    {
+      "id": "turn-70",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "13:21",
+      "html": "Oh, this is amazing. Okay, I will try this. Yeah."
+    },
+    {
+      "id": "turn-71",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "13:24",
+      "html": "So Anki works in the terminal. So you can control it with AI, easy peasy. Do you have an iPhone or do you have a... No."
+    },
+    {
+      "id": "turn-72",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "13:37",
+      "html": "I just have Android phone."
+    },
+    {
+      "id": "turn-73",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "13:40",
+      "html": "Thank God. Thank you so much. It's so much fun. I have an iPhone. I hate it. I absolutely hate it. Because you have everything is so expensive and you have to pay for Anki. I see, I see. But not on Android. Not on Android. But I don't pay because I sideloaded it on to my iPhone. So it's okay. But yeah, have the AI just be aware of what you're watching. And then if you don't know a word, say to the AI to push it to your Anki. And then your Anki, it will create the flashcards. Yeah, super, super easy. Super, super."
+    },
+    {
+      "id": "turn-74",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "14:21",
+      "html": "Easy. What AI? Do you mean exactly?"
+    },
+    {
+      "id": "turn-75",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "14:25",
+      "html": "Oh, yeah, yes. So, well, I was using Gemini because before for a long time because it was $5 a month. And for the coding, and I didn't need such extreme use case. However, I now have an extreme use case I teach I used to I'm teaching 30 Thai children in one class ish. In a video game. So it had to create the world. So I could then have the excuse to buy, purchase Claude. And now but my Gemini works with Anki completely. I see. Yeah."
+    },
+    {
+      "id": "turn-76",
+      "chapterId": "chap-3",
+      "chapterTitle": "Chapter III • Phrasal Verb Match-Up & Hot Takes Debates: Holiday vs Classroom, Experiences vs Objects (15:12)",
+      "speaker": "Wei Jing",
+      "time": "15:12",
+      "html": "I will try it out."
+    },
+    {
+      "id": "turn-77",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "15:12",
+      "html": "Yeah. Yeah. Okay. I have some vocabulary for you. I'm sure you know most of it. All of it, to be fair. But let's just have a little look. Here we go. Oh, how was the food in Japan?"
+    },
+    {
+      "id": "turn-78",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "15:31",
+      "html": "Oh, the ramen, sushi, are really nice. Better than what we have in Singapore. Real authentic ramen."
+    },
+    {
+      "id": "turn-79",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "15:44",
+      "html": "You're making me hungry. I should have asked. Okay, so have a little exercise here. I'm sure you know all these, but could you connect the word on the left to the meaning, if that's okay?"
+    },
+    {
+      "id": "turn-80",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "16:00",
+      "html": "Okay. Wind down. To slow down gradually before a break."
+    },
+    {
+      "id": "turn-81",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "16:10",
+      "html": "Good, very good."
+    },
+    {
+      "id": "turn-82",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "16:12",
+      "html": "Take turns. To do something one after another."
+    },
+    {
+      "id": "turn-83",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "16:17",
+      "html": "Good. Good, good."
+    },
+    {
+      "id": "turn-84",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "16:21",
+      "html": "Rule out. Rule out. Rule out. Rule out. To say something is not possible."
+    },
+    {
+      "id": "turn-85",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "16:29",
+      "html": "Very good."
+    },
+    {
+      "id": "turn-86",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "16:31",
+      "html": "Settle in. To get comfortable in a new place."
+    },
+    {
+      "id": "turn-87",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "16:38",
+      "html": "Okay, very good. Nice."
+    },
+    {
+      "id": "turn-88",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "16:42",
+      "html": "Put my money on. To bet that something will succeed."
+    },
+    {
+      "id": "turn-89",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "16:46",
+      "html": "Good, good. Super. Bet that something will."
+    },
+    {
+      "id": "turn-90",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "16:49",
+      "html": "Succeed. The last one."
+    },
+    {
+      "id": "turn-91",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "16:51",
+      "html": "Thank you so much. Get ahead."
+    },
+    {
+      "id": "turn-92",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "16:53",
+      "html": "Get. Get ahead of. Get ahead of. Can you scroll a little bit on top? To do something earlier than needed."
+    },
+    {
+      "id": "turn-93",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "17:05",
+      "html": "Good, good."
+    },
+    {
+      "id": "turn-94",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "17:06",
+      "html": "Good. Meet the deadline to finish on time."
+    },
+    {
+      "id": "turn-95",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "17:10",
+      "html": "Good, very good."
+    },
+    {
+      "id": "turn-96",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "17:12",
+      "html": "The grass is greener. Yeah, the last one. Other places always seem better."
+    },
+    {
+      "id": "turn-97",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "17:16",
+      "html": "Very good, very good. So you're absolutely smashed it. So the next one. Is hot takes. You smash through that, okay? So what's going to happen is I'm going to give you a topic, and please can you defend it? Please can you defend it? And then I will rebuttal it, right? I will say something back and then defend that. But you only have 40, we only have 45 seconds, okay? We only have 45 seconds. But obviously I'll let you think first. Okay, so, oh, let's change this to astronomical. That's a good word. Okay, here we go."
+    },
+    {
+      "id": "turn-98",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "18:22",
+      "html": "Yeah, am I supposed to rooster?"
+    },
+    {
+      "id": "turn-99",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "18:24",
+      "html": "Yeah, let me know when you want to start. Or just start speaking. You've got 45 seconds."
+    },
+    {
+      "id": "turn-100",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "18:27",
+      "html": "Ah, okay."
+    },
+    {
+      "id": "turn-101",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "18:28",
+      "html": "Okay. And then defend this position."
+    },
+    {
+      "id": "turn-102",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "18:30",
+      "html": "Learning a language is easier <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Learning a language is easier' as 'Zalina language is easier'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Learning a language is easier\" <span class=\"text-stone-400\">(note-taker wrote: \"Zalina language is easier\")</span></span> on holiday than in the classroom. On holiday, do you mean going to that country? Yeah. Ah, okay. Yeah, yeah. Yes, learning a language is easier on holiday because you get the chance to actually use a language. Rather than reading them in the textbook, it is more realistic."
+    },
+    {
+      "id": "turn-103",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "18:56",
+      "html": "Is that it? You don't want to talk for a little bit longer?"
+    },
+    {
+      "id": "turn-104",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "18:59",
+      "html": "Because you speak to real life person, you get the response and you would know whether what you speak is correct or not. Then you will get a deeper impression and you will learn better."
+    },
+    {
+      "id": "turn-105",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "19:15",
+      "html": "Okay, okay."
+    },
+    {
+      "id": "turn-106",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "19:17",
+      "html": "Then, uh, you can also listen to how other native speak naturally. So you don't speak, so you can speak better."
+    },
+    {
+      "id": "turn-107",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "19:29",
+      "html": "Okay, so my rebuttal to that is that while yes, you can hear the accent and you can practice what you know, the error correction often is, is, uh, not, um, uh, suitable for actually learning. So, for example, if you are studying how to say, can I have a, uh, bowl of ramen, please, the person may just turn around and look at you dumbfounded. Because they are not incentivized to give you the error correction and you may be left feeling embarrassed and demotivated."
+    },
+    {
+      "id": "turn-108",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "20:13",
+      "html": "But most of the time in a classroom, you may not have enough chance to speak at all. For example, in a classroom with 20 people, and the lesson is one hour, maybe you will just get five minutes of speaking in the class. And most of the time, you are just reading from the text, and you don't get response. And when you are reading from the text, you don't get to use it in real life. For example, you are reading a history text on a textbook, but in real life, you won't be using all the difficult words at all. You are more likely to use casual conversational words that you use in real life."
+    },
+    {
+      "id": "turn-109",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "20:54",
+      "html": "True, very true, very good, very good, very good. And what Japanese words did you learn while in Japan?"
+    },
+    {
+      "id": "turn-110",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "21:02",
+      "html": "Irasshaimase (いらっしゃいませ) <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Irasshaimase (いらっしゃいませ)' as 'Iwaishai'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Irasshaimase (いらっしゃいませ)\" <span class=\"text-stone-400\">(note-taker wrote: \"Iwaishai\")</span></span>."
+    },
+    {
+      "id": "turn-111",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "21:05",
+      "html": "What does it mean? I mean, thank you or."
+    },
+    {
+      "id": "turn-112",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "21:07",
+      "html": "Something? It means, no, it means welcome."
+    },
+    {
+      "id": "turn-113",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "21:09",
+      "html": "Oh, welcome, welcome. Did you make any friends?"
+    },
+    {
+      "id": "turn-114",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "21:15",
+      "html": "No."
+    },
+    {
+      "id": "turn-115",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "21:17",
+      "html": "What?"
+    },
+    {
+      "id": "turn-116",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "21:17",
+      "html": "What?"
+    },
+    {
+      "id": "turn-117",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "21:24",
+      "html": "Why? Did you want to make friends?"
+    },
+    {
+      "id": "turn-118",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "21:30",
+      "html": "I'm not sure. You're."
+    },
+    {
+      "id": "turn-119",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "21:32",
+      "html": "Not sure?"
+    },
+    {
+      "id": "turn-120",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "21:32",
+      "html": "I don't know how to make friends in Japan."
+    },
+    {
+      "id": "turn-121",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "21:36",
+      "html": "Oh, alcohol unfortunately. Yes. So when I we used to work with Japanese cocktail bars when I used to live in England. And so we had a good relationship. And so when I first went to Japan, would go out with some of the owners of those bars. And we had a first of all, we're making friends with the love of alcohol, but also when we go to bars, Japanese people, they love to talk. They just love it. They absolutely come out of their shell. I think after one night out, there was about 20 of us. So we started three of us and we grew to a group of 20, going from bar to bar. And I was like, I don't understand. Japan is so sociable. But it's not a fair comparison. It's not a fair comparison. I think that I'm just unique. With my in the way that I approach the problem if I was to just go out normally in Japan to a cafe I don't think I would make any friends yeah but I remember one gentleman was we went to his house and he showed us his drums he had traditional Japanese drums yeah crazy crazy crazy."
+    },
+    {
+      "id": "turn-122",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "23:17",
+      "html": "Amazing."
+    },
+    {
+      "id": "turn-123",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "23:18",
+      "html": "Yeah good experience but it's not normal I think alcohol I think alcohol really chills Japanese people they not chills them out that's the wrong way to say it makes them more what's the word it lowers their social inhibitions okay it lowers their inhibitions right they're very happy to talk and and such okay okay the best Christmas is an experience not an object. Okay, are you ready? Yeah. Okay, here you go."
+    },
+    {
+      "id": "turn-124",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "24:21",
+      "html": "I think that the best Christmas present is an experience because because I feel happier if I'm spending Christmas with my family members than we are we are we are sitting around and chatting and celebrating having a great meal and exchanging present what is in the present itself is not important it can be something cheap it can It can be just a candy and stuff, but the time that we are spending together is really a very priceless experience compared to whether I get an iPhone or not as a present."
+    },
+    {
+      "id": "turn-125",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "24:59",
+      "html": "I think the question is, Would they mean experience? They mean like, oh, I got a helicopter ride for my Christmas present. Okay."
+    },
+    {
+      "id": "turn-126",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "25:12",
+      "html": "Okay. Yeah."
+    },
+    {
+      "id": "turn-127",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "25:13",
+      "html": "Yeah, yeah. Do you want a moment to think? Yeah."
+    },
+    {
+      "id": "turn-128",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "25:18",
+      "html": "Yeah, let me think."
+    },
+    {
+      "id": "turn-129",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "25:19",
+      "html": "Yeah, yeah, yeah."
+    },
+    {
+      "id": "turn-130",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "25:23",
+      "html": "Helicopter. Okay."
+    },
+    {
+      "id": "turn-131",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "25:26",
+      "html": "Okay, here we go."
+    },
+    {
+      "id": "turn-132",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "25:30",
+      "html": "I think the best Christmas present is an experience. For example, my parents decided to bring me to Disneyland and I spent the whole day with them. Riding roller coasters and taking photos with with the mascots and spending time together with family rather than getting an item for example an iphone i can buy iphone at any time but the time with family and the time spending time happily with family is better."
+    },
+    {
+      "id": "turn-133",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "26:08",
+      "html": "So my reply to that is Disneyland is for babies. No, I'm joking. You can go."
+    },
+    {
+      "id": "turn-134",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "26:15",
+      "html": "To Universal Studios."
+    },
+    {
+      "id": "turn-135",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "26:16",
+      "html": "Yeah, yeah, yeah. Sorry. While experiences are very nice, they only last as long as your relationships do. I'm sure that when you, if you sour your relationship <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'if you sour your relationship' as 'if you saw your relationship'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"if you sour your relationship\" <span class=\"text-stone-400\">(note-taker wrote: \"if you saw your relationship\")</span></span> with a loved one or a close friend, then it also ruins that experience. Whereas the object has a monetary value and it can be sold in case you do fall out of love or friendship and also objects have a ongoing use."
+    },
+    {
+      "id": "turn-136",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "26:55",
+      "html": "Yeah, right."
+    },
+    {
+      "id": "turn-137",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "26:59",
+      "html": "Damn these memories."
+    },
+    {
+      "id": "turn-138",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "27:02",
+      "html": "Yes, because if experience, if it is an experience and, you know, you don't like that person anymore, you can just delete your experience. It takes time, but the object you can just throw it away or you sell it."
+    },
+    {
+      "id": "turn-139",
+      "chapterId": "chap-4",
+      "chapterTitle": "Chapter IV • Fading Memories, Breath of the Wild, Region-Locked Switch 2 & GTA 6 (27:17)",
+      "speaker": "Louie",
+      "time": "27:17",
+      "html": "Do you have experience that you found hard to get out of your mind?"
+    },
+    {
+      "id": "turn-140",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "27:25",
+      "html": "I get out of I get it out of my mind really, really fast. I forget things really fast."
+    },
+    {
+      "id": "turn-141",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "27:34",
+      "html": "Oh, now is that true? Is that true that you forget things very fast? Yes. So may I ask, so say you have, you have an experience with someone and then you don't like them. Do you immediately forget that experience?"
+    },
+    {
+      "id": "turn-142",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "27:53",
+      "html": "Like one month, it takes one month."
+    },
+    {
+      "id": "turn-143",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "27:55",
+      "html": "Oh, really? Yes."
+    },
+    {
+      "id": "turn-144",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "28:01",
+      "html": "Yes."
+    },
+    {
+      "id": "turn-145",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "28:02",
+      "html": "I'll be honest, I meet people and they tell me this and I'm like, huh? I'm like, I don't understand because is it because you don't want to think about it or your brain actually remembers?"
+    },
+    {
+      "id": "turn-146",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "28:16",
+      "html": "At first, I don't really want to think about it. Then after that, when I look back, it just feels like it just feels like something that has passed."
+    },
+    {
+      "id": "turn-147",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "28:30",
+      "html": "Oh, okay. Are you saying you don't actually remember? You don't actually."
+    },
+    {
+      "id": "turn-148",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "28:34",
+      "html": "Remember? It was pretty vague. And if I try not to remember it for some time, after some time, after a few months, I don't actually remember it. For example, like the experience when I was in my teenage years, my friend remembers what happened in the school, but I don't. Until he showed me the photo and said, oh, I joined this before."
+    },
+    {
+      "id": "turn-149",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "29:06",
+      "html": "May I ask you two questions? The first one, what's your earliest memory? You don't have to share if you don't want to, if it's too personal. My."
+    },
+    {
+      "id": "turn-150",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "29:14",
+      "html": "Earliest memory, I got scolded by my mom. My mom hit me with a cane. Fair enough. Trying to complain to complain to my brother, but he pretended that he didn't see it. My brother is just 3 years older than me."
+    },
+    {
+      "id": "turn-151",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "29:38",
+      "html": "How old were you?"
+    },
+    {
+      "id": "turn-152",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "29:39",
+      "html": "I think 5."
+    },
+    {
+      "id": "turn-153",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "29:42",
+      "html": "That's really old for a first memory, I feel."
+    },
+    {
+      "id": "turn-154",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "29:45",
+      "html": "Okay."
+    },
+    {
+      "id": "turn-155",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "29:46",
+      "html": "Okay, interesting, interesting. And do you know that some women's memories, they get worse when they're older? Like my mother. She could hardly remember my name. No, I'm joking. No, no. Yeah, but it does happen. My mother's memory but she's happier now. She's happier. Yeah, it's quite interesting. What is your fond? Oh, no, that's too personal. What is a memory that makes you laugh?"
+    },
+    {
+      "id": "turn-156",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "30:22",
+      "html": "That makes me."
+    },
+    {
+      "id": "turn-157",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "30:24",
+      "html": "Laugh, giggle, like when you look back on it, it's very funny."
+    },
+    {
+      "id": "turn-158",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "30:34",
+      "html": "When I got my first Zelda game. I was so happy. When I played it, I was so happy. Oh, what a nice game."
+    },
+    {
+      "id": "turn-159",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "30:50",
+      "html": "Which one? Breath of the."
+    },
+    {
+      "id": "turn-160",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "30:52",
+      "html": "Wild. Breath of the Wild, yes. Then I quit my, I quit my mobile games."
+    },
+    {
+      "id": "turn-161",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "31:01",
+      "html": "Yeah, yeah, yeah. Well done, well done. I think console games are way better."
+    },
+    {
+      "id": "turn-162",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "31:07",
+      "html": "Yes."
+    },
+    {
+      "id": "turn-163",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "31:07",
+      "html": "Yeah, yeah. I, oh, just a side note, one project that I've done is I've turned my, my Preply computer into a remote play. So I can stream my indie games from the computer to direct Wi-Fi, router Wi-Fi, and then cellular and also outside other people's routers. And it's amazing. It's so good. Yeah, yeah. It's called Apollo. Maybe, I don't know if you, for example, if you like playing Zelda, but you have a Switch. So it's okay. Yeah, I have a Switch. Yeah, yeah, yeah. I only have a Switch 1. I don't have a Switch 2. You need a Switch 2 for Zelda, I take it, right? It has to be."
+    },
+    {
+      "id": "turn-164",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "32:03",
+      "html": "I have Switch 2."
+    },
+    {
+      "id": "turn-165",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "32:05",
+      "html": "Yeah, yeah, yeah, yeah. Yeah, yeah. And when did you get your Switch 2?"
+    },
+    {
+      "id": "turn-166",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "32:13",
+      "html": "Just before I went to Tokyo. And at Tokyo, I bought two other Switch 2 games."
+    },
+    {
+      "id": "turn-167",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "32:22",
+      "html": "Were you thinking, were you like, should I buy my Switch 2 in Japan or in Singapore?"
+    },
+    {
+      "id": "turn-168",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "32:29",
+      "html": "Oh, I couldn't because the Switch 2 in Japan is region locked. It has only Japanese. I cannot use it. No."
+    },
+    {
+      "id": "turn-169",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "32:39",
+      "html": "Way. The Switch 1 is not like that."
+    },
+    {
+      "id": "turn-170",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "32:41",
+      "html": "Switch 1 is not, but Switch 2, yes."
+    },
+    {
+      "id": "turn-171",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "32:45",
+      "html": "Why do you think?"
+    },
+    {
+      "id": "turn-172",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "32:48",
+      "html": "Slightly cheaper than the international version."
+    },
+    {
+      "id": "turn-173",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "32:51",
+      "html": "Exactly. Yeah, yeah. Sony did something similar. They region locked their new PlayStation 5 model. Yeah. That's okay, because I will never buy a PlayStation again. Never. Or."
+    },
+    {
+      "id": "turn-174",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "33:04",
+      "html": "A GTA 6 is on PlayStation."
+    },
+    {
+      "id": "turn-175",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "33:08",
+      "html": "It's on PC as well."
+    },
+    {
+      "id": "turn-176",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "33:12",
+      "html": "No. No."
+    },
+    {
+      "id": "turn-177",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "33:15",
+      "html": "Yeah, so I'm part of that community for years. Yeah, yeah. So, it's been, I haven't played it yet. I haven't played it yet. I have just, how can I say, been part of that, what's gone on a little bit, a little bit, but it's just a lot too much. But yes, I will wait until there are some more updates on the PC version. So probably tomorrow. No, I'm joking. But I'll wait until after Christmas. And then I will play Grand Theft Auto. Have you played Grand Theft Auto yet?"
+    },
+    {
+      "id": "turn-178",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "33:58",
+      "html": "No."
+    },
+    {
+      "id": "turn-179",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "33:59",
+      "html": "No, no."
+    },
+    {
+      "id": "turn-180",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "34:00",
+      "html": "No. I'm a fan of Ocarina of Time. I don't play GTA. No."
+    },
+    {
+      "id": "turn-181",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "34:05",
+      "html": "But I will also play Ocarina of Time on PC. Yeah, yeah. I'll wait to see how December goes. But at the moment, I am playing Mini the Hollower. Mini the Hollower."
+    },
+    {
+      "id": "turn-182",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "34:24",
+      "html": "They say it is really like Zelda, is it?"
+    },
+    {
+      "id": "turn-183",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "34:28",
+      "html": "Yeah, kind of. It's like Zelda, but Dark Souls."
+    },
+    {
+      "id": "turn-184",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "34:33",
+      "html": "Ah, okay."
+    },
+    {
+      "id": "turn-185",
+      "chapterId": "chap-5",
+      "chapterTitle": "Chapter V • 🎄 Christmas Cracker Jokes: Elves, Frosties, Jingle Smells & No-Eye Deer (34:34)",
+      "speaker": "Louie",
+      "time": "34:34",
+      "html": "Okay. Yeah, yeah, yeah. It's good, it's good. Yeah, yeah. But I play it on my phone, but with the controller. So the, and then I play it in a cafe. Yeah, yeah. Okay, okay. So do you know what Christmas crackers are? No. So in England, when we have Christmas dinner, before we have it, we have like this cardboard nice thing and you can snap them. So you give one half to another person and you pull it and it makes a bang. It's got like a strip of, I don't know, something to make it, you know, explode. And inside, sorry, and it's 50-50. You might get the side with the toy in, or you get nothing. And it's not just a toy, it's a hat, and you wear the hat, and it's also a joke. As well, a joke. And the jokes are very bad, very bad, okay, really terrible jokes. So we have eight crackers, and please can you choose a cracker, and then can you guess the punchline of the joke? It's not too important, but then afterwards, even if you don't, you couldn't guess it, which is, again, not a problem, try to explain the joke, okay, try to explain the joke. So which number would you like? Two. Two. For Tuesday. Is it Tuesday? No, it's Wednesday. No, it's Tuesday. Okay, so what."
+    },
+    {
+      "id": "turn-186",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "36:21",
+      "html": "Santa&#x27;s? Santa&#x27;s little helpers. Reindeer? <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Santa&#x27;s? Santa&#x27;s little helpers. Reindeer?' as 'Sent us? Sent us little helpers. Vindies?'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Santa&#x27;s? Santa&#x27;s little helpers. Reindeer?\" <span class=\"text-stone-400\">(note-taker wrote: \"Sent us? Sent us little helpers. Vindies?\")</span></span>"
+    },
+    {
+      "id": "turn-187",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "36:31",
+      "html": "No, no, no, no, no, no, no. They're elves, they're elves. Vindies aren't his little helpers, but here's the punchline because this is a bit of a weird one, but I think you may get it. I think you can explain it. Subordinate clauses. Do you know what a subordinate clause is?"
+    },
+    {
+      "id": "turn-188",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "37:00",
+      "html": "No."
+    },
+    {
+      "id": "turn-189",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "37:01",
+      "html": "Don't worry, they're not all like this. This is just the weird one. It's a group of words. Or a subject that cannot stand as a complete sentence alone. Okay? So it's a phrase that can't, like, whom? That. Which. Woes. Okay? They can't stand on their own. Because, although, if, since. They need more meaning, kind of, right? But it's also in programming, right? I believe. For sure, right? I think it's a program itself. Oh, no, no, no, no, no. It's just in English. Okay, okay. Here we go. Right, that one's a difficult one. The others are quite easy. So which one would you like next?"
+    },
+    {
+      "id": "turn-190",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "38:03",
+      "html": "Eight."
+    },
+    {
+      "id": "turn-191",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "38:05",
+      "html": "Eight. What do snowmen Oh, sorry, sorry."
+    },
+    {
+      "id": "turn-192",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "38:11",
+      "html": "It's okay. What do snowmen eat for breakfast?"
+    },
+    {
+      "id": "turn-193",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "38:21",
+      "html": "I don't know if you have this in Singapore. I'm not too sure."
+    },
+    {
+      "id": "turn-194",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "38:26",
+      "html": "But snowman doesn't have a mouth."
+    },
+    {
+      "id": "turn-195",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "38:29",
+      "html": "Yeah, yeah, yeah, yeah, yeah. Yeah. It depends really, if you get this, they would have this in Japan in the supermarkets."
+    },
+    {
+      "id": "turn-196",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "38:51",
+      "html": "Ginger breadman."
+    },
+    {
+      "id": "turn-197",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "38:52",
+      "html": "That's a good guess. It's a good guess."
+    },
+    {
+      "id": "turn-198",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "38:55",
+      "html": "Frosties."
+    },
+    {
+      "id": "turn-199",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "38:57",
+      "html": "Do you know what frosties are?"
+    },
+    {
+      "id": "turn-200",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "38:59",
+      "html": "No."
+    },
+    {
+      "id": "turn-201",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "39:00",
+      "html": "So, frosties. No, it's cereal. Do you know."
+    },
+    {
+      "id": "turn-202",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "39:04",
+      "html": "Corn? Ah."
+    },
+    {
+      "id": "turn-203",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "39:05",
+      "html": "Okay. Corn flakes."
+    },
+    {
+      "id": "turn-204",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "39:07",
+      "html": "Corn flakes. It's the... But why frosties?"
+    },
+    {
+      "id": "turn-205",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "39:11",
+      "html": "Because there's a famous snowman called Frosty. Frosty the snowman. Frosty the snowman. It's very bad, very bad, very bad, very bad. Okay, which number would you like next?"
+    },
+    {
+      "id": "turn-206",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "39:23",
+      "html": "Three."
+    },
+    {
+      "id": "turn-207",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "39:24",
+      "html": "Three."
+    },
+    {
+      "id": "turn-208",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "39:27",
+      "html": "What do you get if you cross a bell with a skunk? <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'What do you get if you cross a bell with a skunk?' as 'What do you get if you cross a bell with a skull?'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"What do you get if you cross a bell with a skunk?\" <span class=\"text-stone-400\">(note-taker wrote: \"What do you get if you cross a bell with a skull?\")</span></span> You will get smelly."
+    },
+    {
+      "id": "turn-209",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "39:38",
+      "html": "Nearly. Nearly. You're close."
+    },
+    {
+      "id": "turn-210",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "39:47",
+      "html": "We'll meet."
+    },
+    {
+      "id": "turn-211",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "39:48",
+      "html": "It's a rhyme. It's a, the answer is a rhyme. Ish. It has smell. What smells?"
+    },
+    {
+      "id": "turn-212",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "40:09",
+      "html": "Treshy."
+    },
+    {
+      "id": "turn-213",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "40:11",
+      "html": "No, I think you're thinking too much of the skunk and not enough about Christmas. So, yeah, no Christmas smells, but something think of bell. <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'think of bell.' as 'think of Belle.'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"think of bell.\" <span class=\"text-stone-400\">(note-taker wrote: \"think of Belle.\")</span></span>"
+    },
+    {
+      "id": "turn-214",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "40:23",
+      "html": "Jingle Bell."
+    },
+    {
+      "id": "turn-215",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "40:24",
+      "html": "Mm-hmm. Jingle."
+    },
+    {
+      "id": "turn-216",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "40:32",
+      "html": "Jingle Skunk."
+    },
+    {
+      "id": "turn-217",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "40:33",
+      "html": "No, Jingle Smells. No. Jingle Skunk."
+    },
+    {
+      "id": "turn-218",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "40:44",
+      "html": "Okay. Okay, okay. I get the jokes. <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'I get the jokes.' as 'I get the geese.'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"I get the jokes.\" <span class=\"text-stone-400\">(note-taker wrote: \"I get the geese.\")</span></span>"
+    },
+    {
+      "id": "turn-219",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "40:47",
+      "html": "Okay. Yeah, yeah. Okay. Which one would you like next? Four. Four. Here we go. Oh, have you seen Star Wars before?"
+    },
+    {
+      "id": "turn-220",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "40:57",
+      "html": "Yes. Okay. Yes. How did Darth Vader know what Luke got for Christmas? <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'How did Darth Vader know what Luke got for Christmas?' as 'Darth Vader know what you got for Christmas.'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"How did Darth Vader know what Luke got for Christmas?\" <span class=\"text-stone-400\">(note-taker wrote: \"Darth Vader know what you got for Christmas.\")</span></span>"
+    },
+    {
+      "id": "turn-221",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "41:04",
+      "html": "What's your favorite Star Wars movie?"
+    },
+    {
+      "id": "turn-222",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "41:08",
+      "html": "I can't remember. I was quite small. I was a child at that time. Okay. I just remember I'm your father."
+    },
+    {
+      "id": "turn-223",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "41:18",
+      "html": "Well, it is something that Darth Vader says in episode 4."
+    },
+    {
+      "id": "turn-224",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "41:23",
+      "html": "Oh my god."
+    },
+    {
+      "id": "turn-225",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "41:27",
+      "html": "Maybe in other ones as well. It's got to do with something at Christmas."
+    },
+    {
+      "id": "turn-226",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "41:34",
+      "html": "Christmas."
+    },
+    {
+      "id": "turn-227",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "41:36",
+      "html": "What do they use in Star Wars? What do they use?"
+    },
+    {
+      "id": "turn-228",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "41:39",
+      "html": "Like saber."
+    },
+    {
+      "id": "turn-229",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "41:41",
+      "html": "Yeah, not the lightsabers, the magic. They use like magic. Force. Yes, and what does Darth Vader say about the force? What can he do with it? He has a son. Kind of, kind of. He. He felt your presence. He felt your presence. So why is this funny? Why is this funny? The present."
+    },
+    {
+      "id": "turn-230",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "42:11",
+      "html": "Is presence, right?"
+    },
+    {
+      "id": "turn-231",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "42:12",
+      "html": "Yeah. Yeah."
+    },
+    {
+      "id": "turn-232",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "42:15",
+      "html": "Okay, okay, I got this. Yeah."
+    },
+    {
+      "id": "turn-233",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "42:17",
+      "html": "Yeah. Which one would you like next? Five. Number five, joke number 5. <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Number five, joke number 5.' as 'Number five, Journey 5.'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Number five, joke number 5.\" <span class=\"text-stone-400\">(note-taker wrote: \"Number five, Journey 5.\")</span></span>"
+    },
+    {
+      "id": "turn-234",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "42:25",
+      "html": "Why is it always so cold at Christmas? Because it's winter."
+    },
+    {
+      "id": "turn-235",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "42:30",
+      "html": "Yes, yes, that's quite, that's literally, well, for most countries it's true, yeah."
+    },
+    {
+      "id": "turn-236",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "42:40",
+      "html": "Because."
+    },
+    {
+      "id": "turn-237",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "42:43",
+      "html": "It's a joke, so it's got a, how can I say, I'll reveal it because it's quite, a weird one. Okay."
+    },
+    {
+      "id": "turn-238",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "42:56",
+      "html": "Decem-brrrr! <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Decem-brrrr!' as 'The, the, why December.'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Decem-brrrr!\" <span class=\"text-stone-400\">(note-taker wrote: \"The, the, why December.\")</span></span>"
+    },
+    {
+      "id": "turn-239",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "43:02",
+      "html": "So why is it why is it funny?"
+    },
+    {
+      "id": "turn-240",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "43:10",
+      "html": "Because it's the guy is shivering."
+    },
+    {
+      "id": "turn-241",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "43:14",
+      "html": "Yes, very good, very good, good, good, good, good. Good answer. Yeah, the guy is shivering. Yeah, yeah. Okay. I love that in your in your head, right, in your where you make the idea, the model. Is it a guy? Is it a girl? Is it."
+    },
+    {
+      "id": "turn-242",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "43:34",
+      "html": "It was an old man."
+    },
+    {
+      "id": "turn-243",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "43:38",
+      "html": "You could have been anyone, you know, like an old man. It's in your head. Okay, okay. Which one would you like next? Which number? Number."
+    },
+    {
+      "id": "turn-244",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "43:50",
+      "html": "Six."
+    },
+    {
+      "id": "turn-245",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "43:50",
+      "html": "Number six. What's Santa's favorite I was so sorry about reading it."
+    },
+    {
+      "id": "turn-246",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "43:57",
+      "html": "No, no, no, it's okay, it's okay. Because I was also reading. Favorite type of music. Yes."
+    },
+    {
+      "id": "turn-247",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "44:10",
+      "html": "Why jazz?"
+    },
+    {
+      "id": "turn-248",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "44:12",
+      "html": "Because jazz has this very festive moods."
+    },
+    {
+      "id": "turn-249",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "44:17",
+      "html": "True, very true, very true. But what other types of music are there? What other popular types of music?"
+    },
+    {
+      "id": "turn-250",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "44:27",
+      "html": "Popular types of music. Classical."
+    },
+    {
+      "id": "turn-251",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "44:34",
+      "html": "Classical."
+    },
+    {
+      "id": "turn-252",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "44:35",
+      "html": "Because Santa is old."
+    },
+    {
+      "id": "turn-253",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "44:38",
+      "html": "True, true. What else? What else? What other types of music?"
+    },
+    {
+      "id": "turn-254",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "44:43",
+      "html": "Pop music."
+    },
+    {
+      "id": "turn-255",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "44:44",
+      "html": "Yeah, pop music. Any others? Very popular in America. Very popular around the world as well."
+    },
+    {
+      "id": "turn-256",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "44:59",
+      "html": "But Michael Jackson."
+    },
+    {
+      "id": "turn-257",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "45:00",
+      "html": "No, no. Kind of closer though."
+    },
+    {
+      "id": "turn-258",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "45:06",
+      "html": "Justin Bieber."
+    },
+    {
+      "id": "turn-259",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "45:08",
+      "html": "He doesn't do that. I'm sure he can do it. I'm sure he has done it. But he's not famous. Yes, yes."
+    },
+    {
+      "id": "turn-260",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "45:16",
+      "html": "Why does Santa like rap? <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Why does Santa like rap?' as 'Why is Santa likes to rap?'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Why does Santa like rap?\" <span class=\"text-stone-400\">(note-taker wrote: \"Why is Santa likes to rap?\")</span></span>"
+    },
+    {
+      "id": "turn-261",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "45:19",
+      "html": "Why? Why do you think Santa likes rap music?"
+    },
+    {
+      "id": "turn-262",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "45:26",
+      "html": "Because he has to be fast. He has to send all the presents during Christmas. I'll show you. There's way too many presents."
+    },
+    {
+      "id": "turn-263",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "45:34",
+      "html": "I'll show you the punch line. Why is it funny? Why is it funny?"
+    },
+    {
+      "id": "turn-264",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "45:51",
+      "html": "Okay, okay, he's busy wrapping the presents, not wrapping."
+    },
+    {
+      "id": "turn-265",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "45:55",
+      "html": "Yeah, yeah, yeah, exactly. Which number would you like next?"
+    },
+    {
+      "id": "turn-266",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "46:00",
+      "html": "The first one."
+    },
+    {
+      "id": "turn-267",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "46:02",
+      "html": "Number one."
+    },
+    {
+      "id": "turn-268",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "46:04",
+      "html": "Why did Turkey join the band? Because it had the drumsticks? <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Because it had the drumsticks?' as 'Because Turkey is interested.'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Because it had the drumsticks?\" <span class=\"text-stone-400\">(note-taker wrote: \"Because Turkey is interested.\")</span></span>"
+    },
+    {
+      "id": "turn-269",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "46:17",
+      "html": "Turkey."
+    },
+    {
+      "id": "turn-270",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "46:18",
+      "html": "Is happy."
+    },
+    {
+      "id": "turn-271",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "46:24",
+      "html": "What do you eat on Christmas Day? What do you eat?"
+    },
+    {
+      "id": "turn-272",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "46:30",
+      "html": "I know you guys eat turkey, but we eat pizza. We always have pizza."
+    },
+    {
+      "id": "turn-273",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "46:47",
+      "html": "I could understand KFC, like in Japan."
+    },
+    {
+      "id": "turn-274",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "46:51",
+      "html": "KFC also sometimes."
+    },
+    {
+      "id": "turn-275",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "46:54",
+      "html": "Oh, that's good. That's good. That's good. Okay, why pizza?"
+    },
+    {
+      "id": "turn-276",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "47:01",
+      "html": "Because we like pizza."
+    },
+    {
+      "id": "turn-277",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "47:03",
+      "html": "How much pizza? How much pizza do you buy?"
+    },
+    {
+      "id": "turn-278",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "47:07",
+      "html": "We buy for the whole family. Like a few."
+    },
+    {
+      "id": "turn-279",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "47:10",
+      "html": "Yeah. Pizzas. Okay. What do you do? Okay, okay. Sorry. What do turkeys have? Turkeys have something in the meat. Part of them might help them to be in a band. So what are the parts of a turkey?"
+    },
+    {
+      "id": "turn-280",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "47:24",
+      "html": "Wings. Legs. Legs."
+    },
+    {
+      "id": "turn-281",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "47:33",
+      "html": "Legs. So we have a special word for the legs of a turkey. And they're musical. Claw. No, no, no, no. Drumsticks. Because they have the drumsticks."
+    },
+    {
+      "id": "turn-282",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "47:55",
+      "html": "Oh my god. Yeah, dangerous."
+    },
+    {
+      "id": "turn-283",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "48:02",
+      "html": "I like that word. That was pretty good."
+    },
+    {
+      "id": "turn-284",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "48:05",
+      "html": "Okay, okay. Never thought it was dead, dead turkeys."
+    },
+    {
+      "id": "turn-285",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "48:09",
+      "html": "Oh, I love turkey, but I won't have it this year. Unfortunately, unfortunately. Okay. Oh, this is great, this one."
+    },
+    {
+      "id": "turn-286",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "48:18",
+      "html": "When there is no eyes... reindeer... no eye... reindeer... <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'When there is no eyes... reindeer... no eye... reindeer...' as 'When there is no ice. Vindia. No eye. Vindia.'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"When there is no eyes... reindeer... no eye... reindeer...\" <span class=\"text-stone-400\">(note-taker wrote: \"When there is no ice. Vindia. No eye. Vindia.\")</span></span>"
+    },
+    {
+      "id": "turn-287",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "48:26",
+      "html": "You're close. You nearly said it."
+    },
+    {
+      "id": "turn-288",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "48:31",
+      "html": "Sorry?"
+    },
+    {
+      "id": "turn-289",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "48:32",
+      "html": "You nearly said it. You nearly, you axed, you accidentally unknowingly nearly said the answer."
+    },
+    {
+      "id": "turn-290",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "48:40",
+      "html": "Vindia. Vindia."
+    },
+    {
+      "id": "turn-291",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "48:42",
+      "html": "What do you call a reindeer with no eyes? You said most of it."
+    },
+    {
+      "id": "turn-292",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "48:53",
+      "html": "Reindeer."
+    },
+    {
+      "id": "turn-293",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "48:54",
+      "html": "But what is it? A reindeer is a deer, right? I'm sure it is, right? It's a deer."
+    },
+    {
+      "id": "turn-294",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "49:00",
+      "html": "Deer, yes."
+    },
+    {
+      "id": "turn-295",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "49:01",
+      "html": "So what's a... So what do you think it is? The answer. Deer."
+    },
+    {
+      "id": "turn-296",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "49:09",
+      "html": "Deer."
+    },
+    {
+      "id": "turn-297",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "49:18",
+      "html": "Random. Oh, no. You nearly said it in the beginning. Why is it funny? It's really great. Yeah, yeah, this was great. No idea. Yeah, no idea. Yes. Have you done your Christmas shopping? No. Oh, but you were just in Japan. How can you not done your Christmas shopping? What? That's crazy."
+    },
+    {
+      "id": "turn-298",
+      "chapterId": "chap-6",
+      "chapterTitle": "Chapter VI • Christmas Shopping, The Tokyo Haul (Frieren, SPY×FAMILY, Pokémon) & Samyang Noodles (49:30)",
+      "speaker": "Wei Jing",
+      "time": "49:53",
+      "html": "What do you mean by Christmas shopping?"
+    },
+    {
+      "id": "turn-299",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "49:55",
+      "html": "Oh, so in England, it's very common that if you're outside of the country, you would do your Christmas shopping in that country. For example, when I was younger, it was very cheap and fast to fly to America. It would take, I think, four hours to fly to America from England because we had Concorde, right, the supersonic jet. And people would go to America to do their Christmas shopping, or they would go to France to do their Christmas shopping because the pound was so strong. And the yen is so affordable. Right? It's tanking. When you were there, it's probably the best it's going to be. For a while because the Americans are about to buy Japanese yen to push the price up. To help Japan."
+    },
+    {
+      "id": "turn-300",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "50:46",
+      "html": "If you mean shopping, that I did a lot of shopping."
+    },
+    {
+      "id": "turn-301",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "50:51",
+      "html": "What did you buy? What did you buy in Japan? Two games."
+    },
+    {
+      "id": "turn-302",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "50:55",
+      "html": "Two games and a few animes, merchandise, and jeans, T-shirts, and snacks. Chocolates, cakes, and Pokemon plushies."
+    },
+    {
+      "id": "turn-303",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "51:14",
+      "html": "Oh, yes, good, good, good, good. Let's start with the games. What two games did you buy?"
+    },
+    {
+      "id": "turn-304",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "51:21",
+      "html": "Zelda, Tears of the Kingdom for Switch 2, and Pokémon Pokopia <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Pokémon Pokopia' as 'Pokeopia'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Pokémon Pokopia\" <span class=\"text-stone-400\">(note-taker wrote: \"Pokeopia\")</span></span>."
+    },
+    {
+      "id": "turn-305",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "51:29",
+      "html": "Oh, nice, nice. In Tears of the Kingdom, where are you in Tears of the Kingdom?"
+    },
+    {
+      "id": "turn-306",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "51:35",
+      "html": "I haven't started yet because I was playing Ocarina of Time and."
+    },
+    {
+      "id": "turn-307",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "51:40",
+      "html": "Fair enough, fair enough. And then what anime did you buy? What anime merchandise did you buy?"
+    },
+    {
+      "id": "turn-308",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "51:46",
+      "html": "Frieren keychain <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Frieren keychain' as 'Fiery&#x27;s keychain'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Frieren keychain\" <span class=\"text-stone-400\">(note-taker wrote: \"Fiery&#x27;s keychain\")</span></span>."
+    },
+    {
+      "id": "turn-309",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "51:49",
+      "html": "Which one?"
+    },
+    {
+      "id": "turn-310",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "51:55",
+      "html": "Fiery. Yeah, Frieren: Beyond Journey&#x27;s End <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Frieren: Beyond Journey&#x27;s End' as 'Fiery Beyond Journey&#x27;s End'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Frieren: Beyond Journey&#x27;s End\" <span class=\"text-stone-400\">(note-taker wrote: \"Fiery Beyond Journey&#x27;s End\")</span></span>. It's a pretty recent one."
+    },
+    {
+      "id": "turn-311",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "52:05",
+      "html": "Oh, okay."
+    },
+    {
+      "id": "turn-312",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "52:06",
+      "html": "And another one I bought for SPY×FAMILY <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'SPY×FAMILY' as 'the spy family'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"SPY×FAMILY\" <span class=\"text-stone-400\">(note-taker wrote: \"the spy family\")</span></span>, if you know."
+    },
+    {
+      "id": "turn-313",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "52:11",
+      "html": "I have all this. I have all the books."
+    },
+    {
+      "id": "turn-314",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "52:14",
+      "html": "I have all the books. Ah, Spy Family. But that was really cute."
+    },
+    {
+      "id": "turn-315",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "52:18",
+      "html": "Yeah, the little girl, so I have my girlfriend has a niece. And it was her birthday and each book, she loves Spy Family, but she doesn't have the books. And so I bought the books for her in Vietnamese, they're in Vietnamese, right? And they were $2 each, brand new, yeah, very cheap. And so I bought them all, all of them. Here you go. And then I went, hang on a minute, I'm going to go and buy, oh, no, no, no, no, that's not what happened. We visited her house and I saw one of the spy books was destroyed. Absolutely destroyed. And I was like, it's only $2, I'll go, when I go to the, the, the shop, I will, um, replace it. I'll replace it. And then when I got to the shop, I was like, I'm just going to buy them all again. And, um, going to translate them. So when I was studying Vietnamese in the beginning, I was translating Spy Family. Yeah, it was pretty good. But, uh, so you really like it. You really like Spy Family."
+    },
+    {
+      "id": "turn-316",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "53:35",
+      "html": "Yes, yes, yes."
+    },
+    {
+      "id": "turn-317",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "53:37",
+      "html": "Did you buy any actual anime?"
+    },
+    {
+      "id": "turn-318",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "53:40",
+      "html": "Anime, no, I can't really in Japanese. I can't really read Japanese, so I didn't buy."
+    },
+    {
+      "id": "turn-319",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "53:48",
+      "html": "Okay, and did you, what was your favorite shop? Oh, no, no, no, no, what Pokemon plushies did you buy?"
+    },
+    {
+      "id": "turn-320",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "53:57",
+      "html": "Oh, I bought a... Sylveon <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Sylveon' as 'Slivion'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Sylveon\" <span class=\"text-stone-400\">(note-taker wrote: \"Slivion\")</span></span>. Eevee's new evolution. And... Oh my god, I can't remember."
+    },
+    {
+      "id": "turn-321",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "54:16",
+      "html": "Jirachi?"
+    },
+    {
+      "id": "turn-322",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "54:17",
+      "html": "Yes."
+    },
+    {
+      "id": "turn-323",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "54:18",
+      "html": "Oh, I don't know, which Pokemon is that? Giovanni or Giovanni?"
+    },
+    {
+      "id": "turn-324",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "54:22",
+      "html": "Jirachi. No, no, no, no, Giovanni. Jirachi is a Pokemon from, I think, Emerald. Is it Emerald? Jirachi."
+    },
+    {
+      "id": "turn-325",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "54:32",
+      "html": "Jirachi. Jirachi. Pokemon. What's your favorite Pokemon game?"
+    },
+    {
+      "id": "turn-326",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "54:41",
+      "html": "My favorite Pokemon game is Sword and Shield."
+    },
+    {
+      "id": "turn-327",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "54:49",
+      "html": "Fair enough, fair enough, fair enough. I was the first wave, so red, blue, yellow, and then black and white or gold and silver, I can't remember which."
+    },
+    {
+      "id": "turn-328",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "55:00",
+      "html": "One. Black and white is nice."
+    },
+    {
+      "id": "turn-329",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "55:04",
+      "html": "But unfortunately, now Pokemon has not evolved. Enough. For myself. It's but I understand it's staying the same. It's quite okay. It's okay. I understand. It can't. It can't be like Final Fantasy, which is a complete mess of a game. I sit there and I think, what has happened to Final Fantasy? What is a complete mess? I don't think they know what's going on in that building in Japan, in Tokyo. I don't think they know what's... Yeah, yeah, I think they're... But it's okay. It's okay. I still play them. Okay, so what do you have planned for the rest of the week?"
+    },
+    {
+      "id": "turn-330",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "55:49",
+      "html": "I will be going to Malaysia, um, for shopping. The end, uh, on, on Saturday, I will go to Johor, Johor is just above Singapore. I will cross the border and go to Johor to, to shopping."
+    },
+    {
+      "id": "turn-331",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "56:05",
+      "html": "For Christmas shopping?"
+    },
+    {
+      "id": "turn-332",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "56:07",
+      "html": "Uh, for shopping in general. Goodbye. Dubai, the, the, Dubai, instant noodles. Biscuits, stuff like that."
+    },
+    {
+      "id": "turn-333",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "56:19",
+      "html": "Before we go, do you have a recommendation? I've just discovered Korean. Instant noodles and some."
+    },
+    {
+      "id": "turn-334",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "56:26",
+      "html": "Samyang! You must try some Samyang <span class=\"asr-fix-pill\" title=\"Note-taker misheard 'Samyang! You must try some Samyang' as 'Young you must try some young'\"><span class=\"font-semibold text-emerald-800\">Fixed:</span> \"Samyang! You must try some Samyang\" <span class=\"text-stone-400\">(note-taker wrote: \"Young you must try some young\")</span></span>."
+    },
+    {
+      "id": "turn-335",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "56:28",
+      "html": "Some young okay some young which any particular some young."
+    },
+    {
+      "id": "turn-336",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "56:34",
+      "html": "The most basic one the spiciest the spicy one moderately spicy one okay."
+    },
+    {
+      "id": "turn-337",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "56:41",
+      "html": "Okay okay i don't do basic no i'm joking i'm joking you."
+    },
+    {
+      "id": "turn-338",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "56:45",
+      "html": "Can get the you can get the twice spiciness two times spicy one or three times i'm not sure i don't remember but i always get the basic."
+    },
+    {
+      "id": "turn-339",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "56:56",
+      "html": "You always get the basic do you add anything to your super noodles super noodles do you add anything to the noodles."
+    },
+    {
+      "id": "turn-340",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "57:04",
+      "html": "Vegetables eggs whatever you want."
+    },
+    {
+      "id": "turn-341",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "57:09",
+      "html": "I went to a noodle shop two days ago this and it was very late at night and i i went into the shop and the girls because they they don't speak any english and they were like this and i was very gosh."
+    },
+    {
+      "id": "turn-342",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "57:29",
+      "html": "I."
+    },
+    {
+      "id": "turn-343",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "57:30",
+      "html": "Don't know they're just laughing at me like you know in vietnamese where are you from where are you from and i was like um i said to them it means i'm from england and they went and i was like what is going on."
+    },
+    {
+      "id": "turn-344",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Wei Jing",
+      "time": "57:48",
+      "html": "They are shocked that you can speak vietnamese."
+    },
+    {
+      "id": "turn-345",
+      "chapterId": "",
+      "chapterTitle": "",
+      "speaker": "Louie",
+      "time": "57:51",
+      "html": "Yeah yeah yeah yeah for sure for sure so i think i'm gonna go there next i haven't eaten today i've been on a diet so i'm gonna go and have some chicken some protein but then go buy some super noodles for later yeah yeah but enjoy your shopping spree in malaysia."
+    }
+  ],
+  "STUDENT_STRENGTHS": [
+    {
+      "time": "02:28",
+      "phrase": "\"It has been pretty hectic.\"",
+      "note": "A perfect, natural B2 adjective to sum up a busy year — exactly what a British colleague would say."
+    },
+    {
+      "time": "08:18",
+      "phrase": "\"I'm able to differentiate whether the output is the right output or a hallucination… you wouldn't know if the AI is giving you garbage.\"",
+      "note": "A sharp, well-argued point using real tech vocabulary (differentiate, output, hallucination) plus a casual native word (garbage)."
+    },
+    {
+      "time": "16:00–17:12",
+      "phrase": "Phrasal verb match-up: 8 out of 8!",
+      "note": "You smashed every phrasal verb and idiom — wind down, rule out, settle in, put my money on, get ahead, the grass is greener."
+    },
+    {
+      "time": "20:13",
+      "phrase": "\"In a classroom with 20 people… maybe you will just get five minutes of speaking.\"",
+      "note": "Brilliant debate technique: you defended your hot take with a concrete number and a real-life example."
+    },
+    {
+      "time": "24:21",
+      "phrase": "\"…the time that we are spending together is really a priceless experience.\"",
+      "note": "'Priceless' is a lovely, emotional word choice for the Christmas debate."
+    },
+    {
+      "time": "45:51",
+      "phrase": "\"He's busy wrapping the presents, not rapping.\"",
+      "note": "You explained an English pun perfectly — understanding puns is a real sign of advanced English!"
+    }
+  ],
+  "GENTLE_POLISHES": [
+    {
+      "topic": "Indirect Question Word Order",
+      "time": "06:25 & 10:02",
+      "said": "I'm not sure how far ahead am I… / I'm not sure what should I focus on.",
+      "natural": "I'm not sure how far ahead I am… / I'm not sure what I should focus on.",
+      "why": "After 'I'm not sure / I don't know + question word', use normal statement order (subject + verb), not question order."
+    },
+    {
+      "topic": "Past Simple for Finished Stories",
+      "time": "01:12",
+      "said": "Other than it was raining the whole day. During when we are queuing for rides in Disneyland.",
+      "natural": "The only problem was that it rained all day while we were queuing for rides at Disneyland.",
+      "why": "Use 'while' (not 'during when') + past continuous for the background action in a finished story."
+    },
+    {
+      "topic": "Telling a Story in the Past",
+      "time": "02:28",
+      "said": "Eventually, we figure it out and we came to the position we are right now.",
+      "natural": "Eventually, we figured it out and got to where we are now.",
+      "why": "Keep the whole story in the past ('figured'), and 'get to where we are now' is the natural phrase."
+    },
+    {
+      "topic": "Describing Your Job",
+      "time": "07:09",
+      "said": "My job is the front end engineer. So I wrote codes.",
+      "natural": "I'm a front-end engineer, so I write code.",
+      "why": "'Code' (programming) is uncountable — no 's'. Use present simple for your regular job."
+    },
+    {
+      "topic": "Preposition after 'keen'",
+      "time": "09:00",
+      "said": "My company is not so keen in using AI yet.",
+      "natural": "My company isn't very keen on using AI yet.",
+      "why": "The fixed pattern is 'keen ON something / keen ON doing something'."
+    },
+    {
+      "topic": "Go + -ing for Activities",
+      "time": "55:49",
+      "said": "I will go to Johor to shopping.",
+      "natural": "I'm going shopping in Johor on Saturday.",
+      "why": "Use 'go shopping / go swimming' (go + -ing) and present continuous for plans already arranged."
+    }
+  ],
+  "ASR_FIXES": [
+    {
+      "speaker": "Wei Jing",
+      "time": "12:06",
+      "wrong": "Sí, it is not about",
+      "right": "Yes, it is not about",
+      "note": "Krisp suddenly switched to Spanish!"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "18:30",
+      "wrong": "Zalina language is easier",
+      "right": "Learning a language is easier",
+      "note": "Krisp heard 'Learning a language' as a mysterious 'Zalina language'!"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "21:02",
+      "wrong": "Iwaishai",
+      "right": "Irasshaimase (いらっしゃいませ)",
+      "note": "The famous Japanese shop greeting 'Welcome!' became 'Iwaishai'."
+    },
+    {
+      "speaker": "Louie",
+      "time": "26:16",
+      "wrong": "if you saw your relationship",
+      "right": "if you sour your relationship",
+      "note": "'Sour' (= damage) a relationship, not 'saw'."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "36:21",
+      "wrong": "Sent us? Sent us little helpers. Vindies?",
+      "right": "Santa's? Santa's little helpers. Reindeer?",
+      "note": "'Santa's little helpers' turned into 'Sent us little helpers'."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "39:27",
+      "wrong": "What do you get if you cross a bell with a skull?",
+      "right": "What do you get if you cross a bell with a skunk?",
+      "note": "A skunk (smelly animal), not a skull! That's why the answer is 'Jingle Smells'."
+    },
+    {
+      "speaker": "Louie",
+      "time": "40:11",
+      "wrong": "think of Belle.",
+      "right": "think of bell.",
+      "note": "A bell, not Belle from Beauty and the Beast."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "40:44",
+      "wrong": "I get the geese.",
+      "right": "I get the jokes.",
+      "note": "No geese were involved."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "40:57",
+      "wrong": "Darth Vader know what you got for Christmas.",
+      "right": "How did Darth Vader know what Luke got for Christmas?",
+      "note": "Krisp lost half the joke's question."
+    },
+    {
+      "speaker": "Louie",
+      "time": "42:17",
+      "wrong": "Number five, Journey 5.",
+      "right": "Number five, joke number 5.",
+      "note": "Krisp invented a 'Journey 5'."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "42:56",
+      "wrong": "The, the, why December.",
+      "right": "Decem-brrrr!",
+      "note": "The punchline is 'Decem-BRRR' (the shivering sound), not 'why December'."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "45:16",
+      "wrong": "Why is Santa likes to rap?",
+      "right": "Why does Santa like rap?",
+      "note": "Santa likes rap because he loves WRAPPING presents."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "46:04",
+      "wrong": "Because Turkey is interested.",
+      "right": "Because it had the drumsticks?",
+      "note": "Your first guess was transcribed as 'Turkey is interested'."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "48:18",
+      "wrong": "When there is no ice. Vindia. No eye. Vindia.",
+      "right": "When there is no eyes... reindeer... no eye... reindeer...",
+      "note": "You were SO close to 'No-eye deer' (= 'No idea')!"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "51:21",
+      "wrong": "Pokeopia",
+      "right": "Pokémon Pokopia",
+      "note": "The new Switch 2 Pokémon game."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "51:46",
+      "wrong": "Fiery's keychain",
+      "right": "Frieren keychain",
+      "note": "The anime 'Frieren' was heard as 'Fiery'."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "51:55",
+      "wrong": "Fiery Beyond Journey's End",
+      "right": "Frieren: Beyond Journey's End",
+      "note": "The anime 'Frieren' was heard as 'Fiery'."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "52:06",
+      "wrong": "the spy family",
+      "right": "SPY×FAMILY",
+      "note": "Anime title."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "53:57",
+      "wrong": "Slivion",
+      "right": "Sylveon",
+      "note": "Eevee's Fairy-type evolution, misheard as 'Slivion'."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "56:26",
+      "wrong": "Young you must try some young",
+      "right": "Samyang! You must try some Samyang",
+      "note": "Korean Samyang noodles became 'some young'!"
+    }
+  ],
+  "CULTURAL_PLACES": [
+    {
+      "meta": "34:34 – 49:30 | Christmas Cracker Jokes",
+      "badge": "🎄 British Christmas Tradition",
+      "title": "Our 8 Christmas Cracker Jokes — Explained!",
+      "desc": "In Britain, before Christmas dinner, two people pull a <b>Christmas cracker</b> — it goes BANG, and inside is a paper crown, a tiny toy and a (terrible) joke. Here are the ones we pulled:<br><br>1️⃣ <b>Why did the turkey join the band?</b> Because it had the <b>drumsticks</b>! (turkey legs = drumsticks 🥁)<br>2️⃣ <b>What do you call Santa's little helpers?</b> <b>Subordinate clauses</b>! (subordinate = lower in rank, like an elf… and a grammar term!)<br>3️⃣ <b>What do you get if you cross a bell with a skunk?</b> <b>Jingle Smells</b>! (Jingle Bells 🔔 + smells 🦨)<br>4️⃣ <b>How did Darth Vader know what Luke got for Christmas?</b> He <b>felt his presents</b>! (presents 🎁 = presence)<br>5️⃣ <b>Why is it always so cold at Christmas?</b> Because it's in <b>Decem-BRRRR</b>! 🥶<br>6️⃣ <b>What's Santa's favourite type of music?</b> <b>Wrap</b> music! (wrap presents / rap music)<br>7️⃣ <b>What do you call a reindeer with no eyes?</b> <b>No-eye deer</b>! (= 'No idea' 🦌)<br>8️⃣ <b>What do snowmen eat for breakfast?</b> <b>Frosties</b>! (a cereal + Frosty the Snowman ☃️)",
+      "quote": "Wei Jing (45:51): \"Okay, okay, he's busy wrapping the presents, not rapping.\"",
+      "tags": [
+        "christmas-crackers",
+        "puns",
+        "british-culture"
+      ]
+    },
+    {
+      "meta": "Bonus | Extra Christmas Jokes 🎅",
+      "badge": "🎁 Bonus Jokes Just For You",
+      "title": "8 More Terrible (Wonderful) Christmas Jokes",
+      "desc": "Can you explain why each one is funny? 😄<br><br>💻 <b>Why do programmers confuse Halloween and Christmas?</b> Because <b>Oct 31 = Dec 25</b>! (octal 31 = decimal 25 — a joke for engineers!)<br>🗡️ <b>What's Link's favourite Christmas song?</b> <b>\"Hyrule be home for Christmas\"</b>! (\"I'll be home for Christmas\")<br>🎄 <b>Why did the Christmas tree go to the barber?</b> It needed a <b>trim</b>! (trim = cut hair / decorate a tree)<br>💰 <b>What do you call an elf who wins the lottery?</b> <b>Welfy</b>! (wealthy)<br>🥋 <b>Why is Santa so good at karate?</b> Because he has a <b>black belt</b>! 🎅<br>🚲 <b>How does a snowman get around?</b> He rides an <b>icicle</b>! (a bicycle)<br>🍎 <b>What did Adam say the day before Christmas?</b> <b>\"It's Christmas, Eve!\"</b> (Christmas Eve / his wife Eve)<br>🤒 <b>What do you get if you eat Christmas decorations?</b> <b>Tinsel-itis</b>! (tinsel + tonsillitis)",
+      "quote": "\"The jokes are very bad, very bad, okay — really terrible jokes.\" — Louie",
+      "tags": [
+        "bonus-jokes",
+        "wordplay",
+        "merry-christmas"
+      ]
+    },
+    {
+      "meta": "17:16 – 27:17 | Hot Takes",
+      "badge": "Debate Skills",
+      "title": "Hot Takes: Defend, Rebut, Reply",
+      "desc": "We practised a 45-second <b>hot take</b>: defend a position, hear a <b>rebuttal</b>, then reply. Your best move was using a concrete number (\"20 people, one hour, five minutes of speaking\"). Useful openers: <i>\"I'd argue that…\", \"While that's true, …\", \"That's a fair point, but…\", \"On the other hand…\"</i>.",
+      "quote": "Wei Jing (20:13): \"But most of the time in a classroom, you may not have enough chance to speak at all.\"",
+      "tags": [
+        "debate",
+        "rebuttal",
+        "hot-takes"
+      ]
+    },
+    {
+      "meta": "06:25 – 15:12 | AI & Careers",
+      "badge": "Tech & Work",
+      "title": "Riding the AI Wave & Anki + AI Flashcards",
+      "desc": "You argued that experienced engineers can spot AI <b>hallucinations</b> while fresh graduates might not. Louie's tip for your Japanese: connect <b>Anki</b> to an AI assistant, so while you watch anime you can say \"make that scene into a flashcard\" — no more pausing to search the dictionary and losing motivation!",
+      "quote": "Wei Jing (08:18): \"You wouldn't know if the AI is giving you garbage.\"",
+      "tags": [
+        "ai",
+        "anki",
+        "learning-japanese"
+      ]
+    }
+  ],
+  "FLASHCARD_KEYS": [
+    "wind-down",
+    "take-turns",
+    "rule-out",
+    "settle-in",
+    "put-money-on",
+    "get-ahead",
+    "meet-deadline",
+    "grass-greener",
+    "hectic",
+    "beyond-capacity",
+    "privy-to",
+    "booming"
+  ],
+  "QUIZ_QUESTIONS": [
+    {
+      "q": "1. Santa's favourite music is 'wrap' music. This kind of joke, using words that sound the same, is called a…",
+      "options": [
+        "rebuttal",
+        "pun",
+        "hallucination",
+        "punch"
+      ],
+      "correct": 1,
+      "explain": "A pun plays on words that sound alike: wrap / rap, presents / presence."
+    },
+    {
+      "q": "2. When an AI confidently gives you false information, we call it a(n)…",
+      "options": [
+        "hallucination",
+        "pet project",
+        "inhibition",
+        "deadline"
+      ],
+      "correct": 0,
+      "explain": "AI 'hallucination' = confidently made-up information."
+    },
+    {
+      "q": "3. 'Their orders exceed what they can manufacture.' The factories are…",
+      "options": [
+        "region-locked",
+        "privy to it",
+        "beyond capacity",
+        "winding down"
+      ],
+      "correct": 2,
+      "explain": "'Beyond capacity' = demand is greater than what they can produce."
+    },
+    {
+      "q": "4. Choose the natural sentence:",
+      "options": [
+        "I'm not sure what should I focus on.",
+        "I'm not sure what I should focus on.",
+        "I'm not sure what focus should I.",
+        "I not sure what I focus should."
+      ],
+      "correct": 1,
+      "explain": "Indirect questions use statement order: what + I + should."
+    },
+    {
+      "q": "5. A Japanese Switch 2 that only works in Japanese and can't be used abroad is…",
+      "options": [
+        "booming",
+        "hectic",
+        "region-locked",
+        "sideloaded"
+      ],
+      "correct": 2,
+      "explain": "'Region-locked' devices only work in the region where they were sold."
+    },
+    {
+      "q": "6. 'Other places always seem better than where you are' is the idiom…",
+      "options": [
+        "put my money on it",
+        "the grass is greener",
+        "come out of your shell",
+        "ride the wave"
+      ],
+      "correct": 1,
+      "explain": "'The grass is always greener on the other side.'"
+    }
+  ],
+  "REFLECTION_PROMPTS": [
+    {
+      "badge": "Prompt 01 • Merry Christmas! 🎄",
+      "title": "Tell a Cracker Joke",
+      "body": "Pick your favourite joke from the two Christmas cards and tell it to your family over Christmas pizza — then explain the pun in English!"
+    },
+    {
+      "badge": "Prompt 02 • Johor Shopping Spree 🛍️",
+      "title": "Your Malaysia Haul",
+      "body": "Next lesson, tell Louie what you bought in Johor on Saturday — use 'go shopping', 'a shopping spree' and 'I'm going to…'."
+    },
+    {
+      "badge": "Prompt 03 • Anki + AI 🇯🇵",
+      "title": "Japanese Without Losing Motivation",
+      "body": "Try connecting Anki to an AI assistant while watching anime. Report back: did it help you stay motivated? Try 'I'd put my money on…' in your answer."
     }
   ]
 }

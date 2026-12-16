@@ -1,0 +1,763 @@
+﻿# Krisp ID: 01a27b0bc01f75ceb370114fa80ae5f9 | Started (BKK): 2026-12-16 19:30 | Duration: 59.5 min
+Speaker 1 | 00:00
+ Hey, hello, how are you doing today?
+Speaker 2 | 00:01
+ Hi, sir, I'm doing great today.
+Speaker 1 | 00:04
+ Good, good, good, good. And what have you been up to? Sorry? What have you been up to?
+Speaker 2 | 00:13
+ Oh, I had, I went to Tokyo last week. It was really great. It was really a nice place.
+Speaker 1 | 00:20
+ Oh, very nice, very nice. And what did you do with your family?
+Speaker 2 | 00:26
+ We visited many places. For example, the shrines Yeah, and Disneyland. Yeah, and Shibuya. And a lot of other places.
+Speaker 1 | 00:44
+ And what was your favorite?
+Speaker 2 | 00:47
+ Oh, my favorite was the... The Meiji Shrine. Because we happened to see wedding ceremonies there. So it was really... It was really... Amazing. Their culture was really amazing. Yes.
+Speaker 1 | 01:06
+ Very nice, very nice. So it was a very pleasant trip. There wasn't any problems or anything like that.
+Speaker 2 | 01:12
+ There wasn't really any problem. Other than it was raining the whole day. During when we are, when we are queuing for rides in Disneyland.
+Speaker 1 | 01:25
+ Oh, wow, wow, wow. Yeah, it's not ideal. It's not ideal. And how is work? How is going back to work?
+Speaker 2 | 01:37
+ Work is fine because my boss is on leave this whole week. So work is happy. Yay.
+Speaker 1 | 01:46
+ Hey, okay, very good, very good. And what's on your schedule for this week? What's on your schedule for this week?
+Speaker 2 | 01:54
+ I have to fix a few bugs leftover bugs. Most of the main features were already implemented, so I'm just fixing the small bugs.
+Speaker 1 | 02:06
+ Okay, very good. And so looking back at the year, how has it been? Sorry, how long have you been at this company now?
+Speaker 2 | 02:18
+ It has been one year and a half.
+Speaker 1 | 02:21
+ Oh, okay. So how has the how has the last year been?
+Speaker 2 | 02:28
+ It has been pretty hectic. Yes, the projects are the projects are new. And everyone does not have experience because we are doing we are doing radar chip right now. It is a new project in our company.
+ 
+So no one has an idea of what's going on. Eventually, we figure it out and we came We came to the position we are right now.
+Speaker 1 | 02:59
+ You're building, sorry, is this correct? Sorry about my ignorance or naivety. Are you doing radar chips for radar?
+Speaker 2 | 03:10
+ Yes, but we are doing short range radar. For example, sensors for smart home, like your Alexa, Alexa detects that you are coming in and it decides to do something, things like that, short range radar.
+Speaker 1 | 03:27
+ Very nice, very nice. So I imagine, have you had your end of year I don't know if you have it though, do you have an end of year party, do you have an end of year meeting, as such?
+Speaker 2 | 03:43
+ We have end of year buffet lunch. But I happen to be in Tokyo on that day, so I didn't join. But we will have an annual dinner in January next year.
+Speaker 1 | 04:06
+ And what is the forecast for your company for next year? Not the financial forecast, what's the outlook?
+Speaker 2 | 04:23
+ I will be working on this project until around March next year. So after March, I'm not aware of the plan yet. I do not have the information.
+Speaker 1 | 04:37
+ I think I have some people in the chip manufacturing sector and they are beyond capacity.
+Speaker 2 | 04:49
+ Beyond capacity? What do you mean?
+Speaker 1 | 04:51
+ So for what they can actually produce, they are way above it. So their orders exceed their capacity to manufacture.
+Speaker 2 | 05:02
+ I see, I see.
+Speaker 1 | 05:05
+ And is that echoing into yourself as well, into your company? Are you seeing the same how can I say, follow on? No, you don't get to.
+Speaker 2 | 05:20
+ See. Yeah, I don't because right now the project that I'm doing, we are still doing the test chip. So it's some sort of like beta version, still the beta beta version. It's not going on to mass production yet.
+Speaker 1 | 05:35
+ So you're not privy, you're not privy to how much volume is being yes, I think I think you it's going to be I know you do development, right? R&D and development. So I think outside of that, the demand is crazy all absolutely crazy.
+ 
+It's what I'm hearing.
+Speaker 2 | 06:01
+ It's what I'm hearing. That's great. Because I feel a bit weird because the management didn't really tell us how well it sells or it doesn't sell at all.
+Speaker 1 | 06:14
+ Yeah, yeah. It's a good industry at the moment. Everything is booming. And yeah, yeah.
+Speaker 2 | 06:25
+ Because I heard that things will be replaced by AI. I'm not sure how far ahead am I or will I be replaced by AI in the next year, next few years. So I'm not sure.
+Speaker 1 | 06:40
+ What's your sorry, what do you think? So that's BBC News. I.
+Speaker 2 | 06:45
+ Know, I know.
+Speaker 1 | 06:48
+ Someone's left the front door open. It's so silly news on BBC News, on the UK, on the UK section. It's terrible. Yeah. And sorry, what was I about to, what was I saying? Sorry, I was saying, how do you feel about your job position and AI?
+Speaker 2 | 07:09
+ I feel that I can be replaced really soon. Because my job is the, the front end engineer. So I wrote codes. I think, I think this kind of job scope is really easily replaceable by AI. Especially the codes.
+Speaker 1 | 07:27
+ Not sure. Do you think you're on the front, you're on the front of, how can I say, riding the wave? For example, I have many students and they're interviewing for new jobs, but they are not going for, because they don't have a job, they have a have a job programming, but they're now getting, they got the jobs, they got the jobs for, how can I say, monitoring the new AI functions.
+Speaker 2 | 08:02
+ I see, I see.
+Speaker 1 | 08:04
+ So do you think that you are now in a position where because people behind you, they will be too far behind? Right. Do you think you're lucky and you're in the industry at the right moment?
+Speaker 2 | 08:18
+ I think I'm luckier than the fresh graduates because at least I have time to build up my skills and right now if I am working together with AI, I'm able to I'm able to differentiate the output whether the output is the right output or hallucination but but if you are the fresh graduate and you happen to monitor AI, you wouldn't know if the AI is giving you garbage. You wouldn't know.
+Speaker 1 | 08:51
+ And so your work heavily is it incentivize you to use AI?
+Speaker 2 | 09:00
+ Currently, not so much. I think my company is not so keen in using AI yet, maybe because of the cost. But it is improving.
+Speaker 1 | 09:14
+ And so does your company pay for your personal AI?
+Speaker 2 | 09:19
+ Yes, yes.
+Speaker 1 | 09:20
+ Oh, wow, wow, that's so good.
+Speaker 2 | 09:22
+ Personal AI, do you mean the company's AI?
+Speaker 1 | 09:27
+ Well, yeah, is it a proprietary company's AI that they use? Yes, yes.
+Speaker 2 | 09:31
+ Yes, local, they have their local server, I guess, because it's like copyright stuff.
+Speaker 1 | 09:37
+ Yeah, yeah. And do you have your own AI model? Do you pay for your own AI model? No. No, oh, that's crazy. Oh, wow. But you have the company's model.
+Speaker 2 | 09:49
+ Yes.
+Speaker 1 | 09:50
+ Yes. Yeah, yeah, yeah. Oh, right. Wow, wow, wow. Oh, okay, very good. And do you have any projects? Do you have any projects outside of work at the moment for AI? Are you just too busy?
+Speaker 2 | 10:02
+ No, should I try one? I'm not sure what should I focus on right now.
+Speaker 1 | 10:07
+ Well, I'll be very honest. So people that are programmers, they have a few, like, actually not a few, maybe one project that it's less than I thought they would have, but they seem to have a personal pet project at the moment.
+ 
+So, for example, one student is I showed him how to sideload, you know, he didn't know about sideloading apps onto your iPhone. I don't know if you know this.
+Speaker 2 | 10:43
+ No, I have no.
+Speaker 1 | 10:44
+ Idea. You can put your own apps on your iPhone. Since then, he's been making his own apps. To put on the iPhone, and he's making scheduling apps, you know, obviously it works for him, but the main thing is, is because he used to pay a lot for a scheduling app, but now he doesn't, now he's re-engineered it for free, so I think it's more to save money. Yes, yes.
+ 
+But if there is one thing that you could improve in your life, what is one thing that you would improve? Software, technology-wise, maybe you want electronic roller skates or something. What would improve your life?
+Speaker 2 | 11:35
+ Improve my life. More money.
+Speaker 1 | 11:39
+ More money.
+Speaker 2 | 11:40
+ Retire.
+Speaker 1 | 11:41
+ Yeah, but you don't have a problem in your life. Like, I always once a month I look at the problems that I have and I write them down. And then, sorry, throughout the month and at the end of the month, I have a Sunday and I just go over my problems. Technical problems and see how I can improve them. Do you ever have?
+Speaker 2 | 12:06
+ Sí, it is not about technical problems, but right now I am trying to learn Japanese, so I think that's considered one of the problems. I lose motivation. All the time. But yeah.
+Speaker 1 | 12:23
+ How do you study? How do you? Oh, sorry.
+Speaker 2 | 12:27
+ Yeah, yeah. By watching anime. Because when I try to read Japanese novels, right, when I come across words that I don't know, I have to pause and search the dictionary, and it makes me lose my motivation.
+Speaker 1 | 12:47
+ Well, why don't you, do you know what Anki is? Anki?
+Speaker 2 | 12:52
+ Ah, I know, but I don't have. Yeah, I think I need to put.
+Speaker 1 | 12:56
+ It. Yeah, so what I like to do is when I watch Vietnamese movies, I have Anki connected to an AI model, and the AI model can see what's being played, and then I just say to the AI model, capture that scene and make it into flashcards, and it does it, boom, and uploads it onto my mobile phone.
+ 
+And then done. I did nothing.
+Speaker 2 | 13:19
+ Oh, amazing.
+Speaker 1 | 13:20
+ Yeah.
+Speaker 2 | 13:21
+ Oh, this is amazing. Okay, I will try this. Yeah.
+Speaker 1 | 13:24
+ So Anki works in the terminal. So you can control it with AI, easy peasy. Do you have an iPhone or do you have a... No.
+Speaker 2 | 13:37
+ I just have Android phone.
+Speaker 1 | 13:40
+ Thank God. Thank you so much. It's so much fun. I have an iPhone. I hate it. I absolutely hate it. Because you have everything is so expensive and you have to pay for Anki. I see, I see. But not on Android. Not on Android.
+ 
+But I don't pay because I sideloaded it on to my iPhone. So it's okay. But yeah, have the AI just be aware of what you're watching. And then if you don't know a word, say to the AI to push it to your Anki.
+ 
+And then your Anki, it will create the flashcards. Yeah, super, super easy. Super, super.
+Speaker 2 | 14:21
+ Easy. What AI? Do you mean exactly?
+Speaker 1 | 14:25
+ Oh, yeah, yes. So, well, I was using Gemini because before for a long time because it was $5 a month. And for the coding, and I didn't need such extreme use case. However, I now have an extreme use case I teach I used to I'm teaching 30 Thai children in one class ish. In a video game.
+ 
+So it had to create the world. So I could then have the excuse to buy, purchase Claude. And now but my Gemini works with Anki completely. I see. Yeah.
+Speaker 2 | 15:12
+ I will try it out.
+Speaker 1 | 15:12
+ Yeah. Yeah. Okay. I have some vocabulary for you. I'm sure you know most of it. All of it, to be fair. But let's just have a little look. Here we go. Oh, how was the food in Japan?
+Speaker 2 | 15:31
+ Oh, the ramen, sushi, are really nice. Better than what we have in Singapore. Real authentic ramen.
+Speaker 1 | 15:44
+ You're making me hungry. I should have asked. Okay, so have a little exercise here. I'm sure you know all these, but could you connect the word on the left to the meaning, if that's okay?
+Speaker 2 | 16:00
+ Okay. Wind down. To slow down gradually before a break.
+Speaker 1 | 16:10
+ Good, very good.
+Speaker 2 | 16:12
+ Take turns. To do something one after another.
+Speaker 1 | 16:17
+ Good. Good, good.
+Speaker 2 | 16:21
+ Rule out. Rule out. Rule out. Rule out. To say something is not possible.
+Speaker 1 | 16:29
+ Very good.
+Speaker 2 | 16:31
+ Settle in. To get comfortable in a new place.
+Speaker 1 | 16:38
+ Okay, very good. Nice.
+Speaker 2 | 16:42
+ Put my money on. To bet that something will succeed.
+Speaker 1 | 16:46
+ Good, good. Super. Bet that something will.
+Speaker 2 | 16:49
+ Succeed. The last one.
+Speaker 1 | 16:51
+ Thank you so much. Get ahead.
+Speaker 2 | 16:53
+ Get. Get ahead of. Get ahead of. Can you scroll a little bit on top? To do something earlier than needed.
+Speaker 1 | 17:05
+ Good, good.
+Speaker 2 | 17:06
+ Good. Meet the deadline to finish on time.
+Speaker 1 | 17:10
+ Good, very good.
+Speaker 2 | 17:12
+ The grass is greener. Yeah, the last one. Other places always seem better.
+Speaker 1 | 17:16
+ Very good, very good. So you're absolutely smashed it. So the next one. Is hot takes. You smash through that, okay? So what's going to happen is I'm going to give you a topic, and please can you defend it?
+ 
+Please can you defend it? And then I will rebuttal it, right? I will say something back and then defend that. But you only have 40, we only have 45 seconds, okay? We only have 45 seconds. But obviously I'll let you think first.
+ 
+Okay, so, oh, let's change this to astronomical. That's a good word. Okay, here we go.
+Speaker 2 | 18:22
+ Yeah, am I supposed to rooster?
+Speaker 1 | 18:24
+ Yeah, let me know when you want to start. Or just start speaking. You've got 45 seconds.
+Speaker 2 | 18:27
+ Ah, okay.
+Speaker 1 | 18:28
+ Okay. And then defend this position.
+Speaker 2 | 18:30
+ Zalina language is easier on holiday than in the classroom. On holiday, do you mean going to that country? Yeah. Ah, okay. Yeah, yeah. Yes, learning a language is easier on holiday because you get the chance to actually use a language. Rather than reading them in the textbook, it is more realistic.
+Speaker 1 | 18:56
+ Is that it? You don't want to talk for a little bit longer?
+Speaker 2 | 18:59
+ Because you speak to real life person, you get the response and you would know whether what you speak is correct or not. Then you will get a deeper impression and you will learn better.
+Speaker 1 | 19:15
+ Okay, okay.
+Speaker 2 | 19:17
+ Then, uh, you can also listen to how other native speak naturally. So you don't speak, so you can speak better.
+Speaker 1 | 19:29
+ Okay, so my rebuttal to that is that while yes, you can hear the accent and you can practice what you know, the error correction often is, is, uh, not, um, uh, suitable for actually learning. So, for example, if you are studying how to say, can I have a, uh, bowl of ramen, please, the person may just turn around and look at you dumbfounded.
+ 
+Because they are not incentivized to give you the error correction and you may be left feeling embarrassed and demotivated.
+Speaker 2 | 20:13
+ But most of the time in a classroom, you may not have enough chance to speak at all. For example, in a classroom with 20 people, and the lesson is one hour, maybe you will just get five minutes of speaking in the class.
+ 
+And most of the time, you are just reading from the text, and you don't get response. And when you are reading from the text, you don't get to use it in real life. For example, you are reading a history text on a textbook, but in real life, you won't be using all the difficult words at all. You are more likely to use casual conversational words that you use in real life.
+Speaker 1 | 20:54
+ True, very true, very good, very good, very good. And what Japanese words did you learn while in Japan?
+Speaker 2 | 21:02
+ Iwaishai.
+Speaker 1 | 21:05
+ What does it mean? I mean, thank you or.
+Speaker 2 | 21:07
+ Something? It means, no, it means welcome.
+Speaker 1 | 21:09
+ Oh, welcome, welcome. Did you make any friends?
+Speaker 2 | 21:15
+ No.
+Speaker 1 | 21:17
+ What?
+Speaker 2 | 21:17
+ What?
+Speaker 1 | 21:24
+ Why? Did you want to make friends?
+Speaker 2 | 21:30
+ I'm not sure. You're.
+Speaker 1 | 21:32
+ Not sure?
+Speaker 2 | 21:32
+ I don't know how to make friends in Japan.
+Speaker 1 | 21:36
+ Oh, alcohol unfortunately. Yes. So when I we used to work with Japanese cocktail bars when I used to live in England. And so we had a good relationship. And so when I first went to Japan, would go out with some of the owners of those bars.
+ 
+And we had a first of all, we're making friends with the love of alcohol, but also when we go to bars, Japanese people, they love to talk. They just love it. They absolutely come out of their shell. I think after one night out, there was about 20 of us.
+ 
+So we started three of us and we grew to a group of 20, going from bar to bar. And I was like, I don't understand. Japan is so sociable. But it's not a fair comparison. It's not a fair comparison. I think that I'm just unique. With my in the way that I approach the problem if I was to just go out normally in Japan to a cafe I don't think I would make any friends yeah but I remember one gentleman was we went to his house and he showed us his drums he had traditional Japanese drums yeah crazy crazy crazy.
+Speaker 2 | 23:17
+ Amazing.
+Speaker 1 | 23:18
+ Yeah good experience but it's not normal I think alcohol I think alcohol really chills Japanese people they not chills them out that's the wrong way to say it makes them more what's the word it lowers their social inhibitions okay it lowers their inhibitions right they're very happy to talk and and such okay okay the best Christmas is an experience not an object.
+ 
+Okay, are you ready? Yeah. Okay, here you go.
+Speaker 2 | 24:21
+ I think that the best Christmas present is an experience because because I feel happier if I'm spending Christmas with my family members than we are we are we are sitting around and chatting and celebrating having a great meal and exchanging present what is in the present itself is not important it can be something cheap it can It can be just a candy and stuff, but the time that we are spending together is really a very priceless experience compared to whether I get an iPhone or not as a present.
+Speaker 1 | 24:59
+ I think the question is, Would they mean experience? They mean like, oh, I got a helicopter ride for my Christmas present. Okay.
+Speaker 2 | 25:12
+ Okay. Yeah.
+Speaker 1 | 25:13
+ Yeah, yeah. Do you want a moment to think? Yeah.
+Speaker 2 | 25:18
+ Yeah, let me think.
+Speaker 1 | 25:19
+ Yeah, yeah, yeah.
+Speaker 2 | 25:23
+ Helicopter. Okay.
+Speaker 1 | 25:26
+ Okay, here we go.
+Speaker 2 | 25:30
+ I think the best Christmas present is an experience. For example, my parents decided to bring me to Disneyland and I spent the whole day with them. Riding roller coasters and taking photos with with the mascots and spending time together with family rather than getting an item for example an iphone i can buy iphone at any time but the time with family and the time spending time happily with family is better.
+Speaker 1 | 26:08
+ So my reply to that is Disneyland is for babies. No, I'm joking. You can go.
+Speaker 2 | 26:15
+ To Universal Studios.
+Speaker 1 | 26:16
+ Yeah, yeah, yeah. Sorry. While experiences are very nice, they only last as long as your relationships do. I'm sure that when you, if you saw your relationship with a loved one or a close friend, then it also ruins that experience. Whereas the object has a monetary value and it can be sold in case you do fall out of love or friendship and also objects have a ongoing use.
+Speaker 2 | 26:55
+ Yeah, right.
+Speaker 1 | 26:59
+ Damn these memories.
+Speaker 2 | 27:02
+ Yes, because if experience, if it is an experience and, you know, you don't like that person anymore, you can just delete your experience. It takes time, but the object you can just throw it away or you sell it.
+Speaker 1 | 27:17
+ Do you have experience that you found hard to get out of your mind?
+Speaker 2 | 27:25
+ I get out of I get it out of my mind really, really fast. I forget things really fast.
+Speaker 1 | 27:34
+ Oh, now is that true? Is that true that you forget things very fast? Yes. So may I ask, so say you have, you have an experience with someone and then you don't like them. Do you immediately forget that experience?
+Speaker 2 | 27:53
+ Like one month, it takes one month.
+Speaker 1 | 27:55
+ Oh, really? Yes.
+Speaker 2 | 28:01
+ Yes.
+Speaker 1 | 28:02
+ I'll be honest, I meet people and they tell me this and I'm like, huh? I'm like, I don't understand because is it because you don't want to think about it or your brain actually remembers?
+Speaker 2 | 28:16
+ At first, I don't really want to think about it. Then after that, when I look back, it just feels like it just feels like something that has passed.
+Speaker 1 | 28:30
+ Oh, okay. Are you saying you don't actually remember? You don't actually.
+Speaker 2 | 28:34
+ Remember? It was pretty vague. And if I try not to remember it for some time, after some time, after a few months, I don't actually remember it. For example, like the experience when I was in my teenage years, my friend remembers what happened in the school, but I don't. Until he showed me the photo and said, oh, I joined this before.
+Speaker 1 | 29:06
+ May I ask you two questions? The first one, what's your earliest memory? You don't have to share if you don't want to, if it's too personal. My.
+Speaker 2 | 29:14
+ Earliest memory, I got scolded by my mom. My mom hit me with a cane. Fair enough. Trying to complain to complain to my brother, but he pretended that he didn't see it. My brother is just 3 years older than me.
+Speaker 1 | 29:38
+ How old were you?
+Speaker 2 | 29:39
+ I think 5.
+Speaker 1 | 29:42
+ That's really old for a first memory, I feel.
+Speaker 2 | 29:45
+ Okay.
+Speaker 1 | 29:46
+ Okay, interesting, interesting. And do you know that some women's memories, they get worse when they're older? Like my mother. She could hardly remember my name. No, I'm joking. No, no. Yeah, but it does happen. My mother's memory but she's happier now. She's happier.
+ 
+Yeah, it's quite interesting. What is your fond? Oh, no, that's too personal. What is a memory that makes you laugh?
+Speaker 2 | 30:22
+ That makes me.
+Speaker 1 | 30:24
+ Laugh, giggle, like when you look back on it, it's very funny.
+Speaker 2 | 30:34
+ When I got my first Zelda game.
+ 
+I was so happy. When I played it, I was so happy. Oh, what a nice game.
+Speaker 1 | 30:50
+ Which one? Breath of the.
+Speaker 2 | 30:52
+ Wild. Breath of the Wild, yes. Then I quit my, I quit my mobile games.
+Speaker 1 | 31:01
+ Yeah, yeah, yeah. Well done, well done. I think console games are way better.
+Speaker 2 | 31:07
+ Yes.
+Speaker 1 | 31:07
+ Yeah, yeah. I, oh, just a side note, one project that I've done is I've turned my, my Preply computer into a remote play. So I can stream my indie games from the computer to direct Wi-Fi, router Wi-Fi, and then cellular and also outside other people's routers.
+ 
+And it's amazing. It's so good. Yeah, yeah. It's called Apollo. Maybe, I don't know if you, for example, if you like playing Zelda, but you have a Switch. So it's okay. Yeah, I have a Switch. Yeah, yeah, yeah. I only have a Switch 1. I don't have a Switch 2. You need a Switch 2 for Zelda, I take it, right? It has to be.
+Speaker 2 | 32:03
+ I have Switch 2.
+Speaker 1 | 32:05
+ Yeah, yeah, yeah, yeah. Yeah, yeah. And when did you get your Switch 2?
+Speaker 2 | 32:13
+ Just before I went to Tokyo. And at Tokyo, I bought two other Switch 2 games.
+Speaker 1 | 32:22
+ Were you thinking, were you like, should I buy my Switch 2 in Japan or in Singapore?
+Speaker 2 | 32:29
+ Oh, I couldn't because the Switch 2 in Japan is region locked. It has only Japanese. I cannot use it. No.
+Speaker 1 | 32:39
+ Way. The Switch 1 is not like that.
+Speaker 2 | 32:41
+ Switch 1 is not, but Switch 2, yes.
+Speaker 1 | 32:45
+ Why do you think?
+Speaker 2 | 32:48
+ Slightly cheaper than the international version.
+Speaker 1 | 32:51
+ Exactly. Yeah, yeah. Sony did something similar. They region locked their new PlayStation 5 model. Yeah. That's okay, because I will never buy a PlayStation again. Never. Or.
+Speaker 2 | 33:04
+ A GTA 6 is on PlayStation.
+Speaker 1 | 33:08
+ It's on PC as well.
+Speaker 2 | 33:12
+ No. No.
+Speaker 1 | 33:15
+ Yeah, so I'm part of that community for years. Yeah, yeah. So, it's been, I haven't played it yet. I haven't played it yet. I have just, how can I say, been part of that, what's gone on a little bit, a little bit, but it's just a lot too much.
+ 
+But yes, I will wait until there are some more updates on the PC version. So probably tomorrow. No, I'm joking. But I'll wait until after Christmas. And then I will play Grand Theft Auto. Have you played Grand Theft Auto yet?
+Speaker 2 | 33:58
+ No.
+Speaker 1 | 33:59
+ No, no.
+Speaker 2 | 34:00
+ No. I'm a fan of Ocarina of Time. I don't play GTA. No.
+Speaker 1 | 34:05
+ But I will also play Ocarina of Time on PC. Yeah, yeah. I'll wait to see how December goes. But at the moment, I am playing Mini the Hollower. Mini the Hollower.
+Speaker 2 | 34:24
+ They say it is really like Zelda, is it?
+Speaker 1 | 34:28
+ Yeah, kind of. It's like Zelda, but Dark Souls.
+Speaker 2 | 34:33
+ Ah, okay.
+Speaker 1 | 34:34
+ Okay. Yeah, yeah, yeah. It's good, it's good. Yeah, yeah. But I play it on my phone, but with the controller. So the, and then I play it in a cafe. Yeah, yeah. Okay, okay. So do you know what Christmas crackers are? No.
+ 
+So in England, when we have Christmas dinner, before we have it, we have like this cardboard nice thing and you can snap them. So you give one half to another person and you pull it and it makes a bang.
+ 
+It's got like a strip of, I don't know, something to make it, you know, explode. And inside, sorry, and it's 50-50. You might get the side with the toy in, or you get nothing. And it's not just a toy, it's a hat, and you wear the hat, and it's also a joke. As well, a joke.
+ 
+And the jokes are very bad, very bad, okay, really terrible jokes. So we have eight crackers, and please can you choose a cracker, and then can you guess the punchline of the joke? It's not too important, but then afterwards, even if you don't, you couldn't guess it, which is, again, not a problem, try to explain the joke, okay, try to explain the joke.
+ 
+So which number would you like? Two. Two. For Tuesday. Is it Tuesday? No, it's Wednesday. No, it's Tuesday. Okay, so what.
+Speaker 2 | 36:21
+ Sent us? Sent us little helpers. Vindies?
+Speaker 1 | 36:31
+ No, no, no, no, no, no, no. They're elves, they're elves. Vindies aren't his little helpers, but here's the punchline because this is a bit of a weird one, but I think you may get it. I think you can explain it. Subordinate clauses. Do you know what a subordinate clause is?
+Speaker 2 | 37:00
+ No.
+Speaker 1 | 37:01
+ Don't worry, they're not all like this. This is just the weird one. It's a group of words. Or a subject that cannot stand as a complete sentence alone. Okay? So it's a phrase that can't, like, whom? That. Which. Woes.
+ 
+Okay? They can't stand on their own. Because, although, if, since. They need more meaning, kind of, right? But it's also in programming, right? I believe. For sure, right? I think it's a program itself. Oh, no, no, no, no, no.
+ 
+It's just in English. Okay, okay. Here we go. Right, that one's a difficult one. The others are quite easy. So which one would you like next?
+Speaker 2 | 38:03
+ Eight.
+Speaker 1 | 38:05
+ Eight. What do snowmen Oh, sorry, sorry.
+Speaker 2 | 38:11
+ It's okay. What do snowmen eat for breakfast?
+Speaker 1 | 38:21
+ I don't know if you have this in Singapore. I'm not too sure.
+Speaker 2 | 38:26
+ But snowman doesn't have a mouth.
+Speaker 1 | 38:29
+ Yeah, yeah, yeah, yeah, yeah. Yeah.
+ 
+It depends really, if you get this, they would have this in Japan in the supermarkets.
+Speaker 2 | 38:51
+ Ginger breadman.
+Speaker 1 | 38:52
+ That's a good guess. It's a good guess.
+Speaker 2 | 38:55
+ Frosties.
+Speaker 1 | 38:57
+ Do you know what frosties are?
+Speaker 2 | 38:59
+ No.
+Speaker 1 | 39:00
+ So, frosties. No, it's cereal. Do you know.
+Speaker 2 | 39:04
+ Corn? Ah.
+Speaker 1 | 39:05
+ Okay. Corn flakes.
+Speaker 2 | 39:07
+ Corn flakes. It's the... But why frosties?
+Speaker 1 | 39:11
+ Because there's a famous snowman called Frosty. Frosty the snowman. Frosty the snowman. It's very bad, very bad, very bad, very bad. Okay, which number would you like next?
+Speaker 2 | 39:23
+ Three.
+Speaker 1 | 39:24
+ Three.
+Speaker 2 | 39:27
+ What do you get if you cross a bell with a skull? You will get smelly.
+Speaker 1 | 39:38
+ Nearly. Nearly. You're close.
+Speaker 2 | 39:47
+ We'll meet.
+Speaker 1 | 39:48
+ It's a rhyme. It's a, the answer is a rhyme. Ish. It has smell. What smells?
+Speaker 2 | 40:09
+ Treshy.
+Speaker 1 | 40:11
+ No, I think you're thinking too much of the skunk and not enough about Christmas. So, yeah, no Christmas smells, but something think of Belle.
+Speaker 2 | 40:23
+ Jingle Bell.
+Speaker 1 | 40:24
+ Mm-hmm. Jingle.
+Speaker 2 | 40:32
+ Jingle Skunk.
+Speaker 1 | 40:33
+ No, Jingle Smells. No. Jingle Skunk.
+Speaker 2 | 40:44
+ Okay. Okay, okay. I get the geese.
+Speaker 1 | 40:47
+ Okay. Yeah, yeah. Okay. Which one would you like next? Four. Four. Here we go. Oh, have you seen Star Wars before?
+Speaker 2 | 40:57
+ Yes. Okay. Yes. Darth Vader know what you got for Christmas.
+Speaker 1 | 41:04
+ What's your favorite Star Wars movie?
+Speaker 2 | 41:08
+ I can't remember. I was quite small. I was a child at that time. Okay. I just remember I'm your father.
+Speaker 1 | 41:18
+ Well, it is something that Darth Vader says in episode 4.
+Speaker 2 | 41:23
+ Oh my god.
+Speaker 1 | 41:27
+ Maybe in other ones as well. It's got to do with something at Christmas.
+Speaker 2 | 41:34
+ Christmas.
+Speaker 1 | 41:36
+ What do they use in Star Wars? What do they use?
+Speaker 2 | 41:39
+ Like saber.
+Speaker 1 | 41:41
+ Yeah, not the lightsabers, the magic. They use like magic. Force. Yes, and what does Darth Vader say about the force? What can he do with it? He has a son. Kind of, kind of. He. He felt your presence. He felt your presence.
+ 
+So why is this funny? Why is this funny? The present.
+Speaker 2 | 42:11
+ Is presence, right?
+Speaker 1 | 42:12
+ Yeah. Yeah.
+Speaker 2 | 42:15
+ Okay, okay, I got this. Yeah.
+Speaker 1 | 42:17
+ Yeah. Which one would you like next? Five. Number five, Journey 5.
+Speaker 2 | 42:25
+ Why is it always so cold at Christmas? Because it's winter.
+Speaker 1 | 42:30
+ Yes, yes, that's quite, that's literally, well, for most countries it's true, yeah.
+Speaker 2 | 42:40
+ Because.
+Speaker 1 | 42:43
+ It's a joke, so it's got a, how can I say, I'll reveal it because it's quite, a weird one. Okay.
+Speaker 2 | 42:56
+ The, the, why December.
+Speaker 1 | 43:02
+ So why is it why is it funny?
+Speaker 2 | 43:10
+ Because it's the guy is shivering.
+Speaker 1 | 43:14
+ Yes, very good, very good, good, good, good, good. Good answer. Yeah, the guy is shivering. Yeah, yeah. Okay. I love that in your in your head, right, in your where you make the idea, the model. Is it a guy? Is it a girl? Is it.
+Speaker 2 | 43:34
+ It was an old man.
+Speaker 1 | 43:38
+ You could have been anyone, you know, like an old man. It's in your head. Okay, okay. Which one would you like next? Which number? Number.
+Speaker 2 | 43:50
+ Six.
+Speaker 1 | 43:50
+ Number six. What's Santa's favorite I was so sorry about reading it.
+Speaker 2 | 43:57
+ No, no, no, it's okay, it's okay. Because I was also reading. Favorite type of music. Yes.
+Speaker 1 | 44:10
+ Why jazz?
+Speaker 2 | 44:12
+ Because jazz has this very festive moods.
+Speaker 1 | 44:17
+ True, very true, very true. But what other types of music are there? What other popular types of music?
+Speaker 2 | 44:27
+ Popular types of music. Classical.
+Speaker 1 | 44:34
+ Classical.
+Speaker 2 | 44:35
+ Because Santa is old.
+Speaker 1 | 44:38
+ True, true. What else? What else? What other types of music?
+Speaker 2 | 44:43
+ Pop music.
+Speaker 1 | 44:44
+ Yeah, pop music. Any others? Very popular in America. Very popular around the world as well.
+Speaker 2 | 44:59
+ But Michael Jackson.
+Speaker 1 | 45:00
+ No, no. Kind of closer though.
+Speaker 2 | 45:06
+ Justin Bieber.
+Speaker 1 | 45:08
+ He doesn't do that. I'm sure he can do it. I'm sure he has done it. But he's not famous. Yes, yes.
+Speaker 2 | 45:16
+ Why is Santa likes to rap?
+Speaker 1 | 45:19
+ Why? Why do you think Santa likes rap music?
+Speaker 2 | 45:26
+ Because he has to be fast. He has to send all the presents during Christmas. I'll show you. There's way too many presents.
+Speaker 1 | 45:34
+ I'll show you the punch line. Why is it funny? Why is it funny?
+Speaker 2 | 45:51
+ Okay, okay, he's busy wrapping the presents, not wrapping.
+Speaker 1 | 45:55
+ Yeah, yeah, yeah, exactly. Which number would you like next?
+Speaker 2 | 46:00
+ The first one.
+Speaker 1 | 46:02
+ Number one.
+Speaker 2 | 46:04
+ Why did Turkey join the band?
+ 
+Because Turkey is interested.
+Speaker 1 | 46:17
+ Turkey.
+Speaker 2 | 46:18
+ Is happy.
+Speaker 1 | 46:24
+ What do you eat on Christmas Day? What do you eat?
+Speaker 2 | 46:30
+ I know you guys eat turkey, but we eat pizza.
+ 
+We always have pizza.
+Speaker 1 | 46:47
+ I could understand KFC, like in Japan.
+Speaker 2 | 46:51
+ KFC also sometimes.
+Speaker 1 | 46:54
+ Oh, that's good. That's good. That's good. Okay, why pizza?
+Speaker 2 | 47:01
+ Because we like pizza.
+Speaker 1 | 47:03
+ How much pizza? How much pizza do you buy?
+Speaker 2 | 47:07
+ We buy for the whole family. Like a few.
+Speaker 1 | 47:10
+ Yeah. Pizzas. Okay. What do you do? Okay, okay. Sorry. What do turkeys have? Turkeys have something in the meat. Part of them might help them to be in a band. So what are the parts of a turkey?
+Speaker 2 | 47:24
+ Wings. Legs. Legs.
+Speaker 1 | 47:33
+ Legs. So we have a special word for the legs of a turkey. And they're musical. Claw. No, no, no, no. Drumsticks. Because they have the drumsticks.
+Speaker 2 | 47:55
+ Oh my god. Yeah, dangerous.
+Speaker 1 | 48:02
+ I like that word. That was pretty good.
+Speaker 2 | 48:05
+ Okay, okay. Never thought it was dead, dead turkeys.
+Speaker 1 | 48:09
+ Oh, I love turkey, but I won't have it this year. Unfortunately, unfortunately. Okay. Oh, this is great, this one.
+Speaker 2 | 48:18
+ When there is no ice. Vindia. No eye. Vindia.
+Speaker 1 | 48:26
+ You're close. You nearly said it.
+Speaker 2 | 48:31
+ Sorry?
+Speaker 1 | 48:32
+ You nearly said it. You nearly, you axed, you accidentally unknowingly nearly said the answer.
+Speaker 2 | 48:40
+ Vindia. Vindia.
+Speaker 1 | 48:42
+ What do you call a reindeer with no eyes? You said most of it.
+Speaker 2 | 48:53
+ Reindeer.
+Speaker 1 | 48:54
+ But what is it? A reindeer is a deer, right? I'm sure it is, right? It's a deer.
+Speaker 2 | 49:00
+ Deer, yes.
+Speaker 1 | 49:01
+ So what's a... So what do you think it is? The answer. Deer.
+Speaker 2 | 49:09
+ Deer.
+Speaker 1 | 49:18
+ Random. Oh, no. You nearly said it in the beginning.
+ 
+Why is it funny? It's really great. Yeah, yeah, this was great. No idea. Yeah, no idea. Yes. Have you done your Christmas shopping? No. Oh, but you were just in Japan. How can you not done your Christmas shopping? What?
+ 
+That's crazy.
+Speaker 2 | 49:53
+ What do you mean by Christmas shopping?
+Speaker 1 | 49:55
+ Oh, so in England, it's very common that if you're outside of the country, you would do your Christmas shopping in that country. For example, when I was younger, it was very cheap and fast to fly to America. It would take, I think, four hours to fly to America from England because we had Concorde, right, the supersonic jet.
+ 
+And people would go to America to do their Christmas shopping, or they would go to France to do their Christmas shopping because the pound was so strong. And the yen is so affordable. Right? It's tanking. When you were there, it's probably the best it's going to be. For a while because the Americans are about to buy Japanese yen to push the price up. To help Japan.
+Speaker 2 | 50:46
+ If you mean shopping, that I did a lot of shopping.
+Speaker 1 | 50:51
+ What did you buy? What did you buy in Japan? Two games.
+Speaker 2 | 50:55
+ Two games and a few animes, merchandise, and jeans, T-shirts, and snacks. Chocolates, cakes, and Pokemon plushies.
+Speaker 1 | 51:14
+ Oh, yes, good, good, good, good. Let's start with the games. What two games did you buy?
+Speaker 2 | 51:21
+ Zelda, Tears of the Kingdom for Switch 2, and Pokeopia.
+Speaker 1 | 51:29
+ Oh, nice, nice. In Tears of the Kingdom, where are you in Tears of the Kingdom?
+Speaker 2 | 51:35
+ I haven't started yet because I was playing Ocarina of Time and.
+Speaker 1 | 51:40
+ Fair enough, fair enough. And then what anime did you buy? What anime merchandise did you buy?
+Speaker 2 | 51:46
+ Fiery's keychain.
+Speaker 1 | 51:49
+ Which one?
+Speaker 2 | 51:55
+ Fiery. Yeah, Fiery Beyond Journey's End. It's a pretty recent one.
+Speaker 1 | 52:05
+ Oh, okay.
+Speaker 2 | 52:06
+ And another one I bought for the spy family, if you know.
+Speaker 1 | 52:11
+ I have all this. I have all the books.
+Speaker 2 | 52:14
+ I have all the books. Ah, Spy Family. But that was really cute.
+Speaker 1 | 52:18
+ Yeah, the little girl, so I have my girlfriend has a niece. And it was her birthday and each book, she loves Spy Family, but she doesn't have the books. And so I bought the books for her in Vietnamese, they're in Vietnamese, right?
+ 
+And they were $2 each, brand new, yeah, very cheap. And so I bought them all, all of them. Here you go. And then I went, hang on a minute, I'm going to go and buy, oh, no, no, no, no, that's not what happened. We visited her house and I saw one of the spy books was destroyed. Absolutely destroyed.
+ 
+And I was like, it's only $2, I'll go, when I go to the, the, the shop, I will, um, replace it. I'll replace it. And then when I got to the shop, I was like, I'm just going to buy them all again. And, um, going to translate them.
+ 
+So when I was studying Vietnamese in the beginning, I was translating Spy Family. Yeah, it was pretty good. But, uh, so you really like it. You really like Spy Family.
+Speaker 2 | 53:35
+ Yes, yes, yes.
+Speaker 1 | 53:37
+ Did you buy any actual anime?
+Speaker 2 | 53:40
+ Anime, no, I can't really in Japanese. I can't really read Japanese, so I didn't buy.
+Speaker 1 | 53:48
+ Okay, and did you, what was your favorite shop? Oh, no, no, no, no, what Pokemon plushies did you buy?
+Speaker 2 | 53:57
+ Oh, I bought a... Slivion. Eevee's new evolution. And... Oh my god, I can't remember.
+Speaker 1 | 54:16
+ Jirachi?
+Speaker 2 | 54:17
+ Yes.
+Speaker 1 | 54:18
+ Oh, I don't know, which Pokemon is that? Giovanni or Giovanni?
+Speaker 2 | 54:22
+ Jirachi. No, no, no, no, Giovanni. Jirachi is a Pokemon from, I think, Emerald. Is it Emerald? Jirachi.
+Speaker 1 | 54:32
+ Jirachi. Jirachi. Pokemon. What's your favorite Pokemon game?
+Speaker 2 | 54:41
+ My favorite Pokemon game is Sword and Shield.
+Speaker 1 | 54:49
+ Fair enough, fair enough, fair enough. I was the first wave, so red, blue, yellow, and then black and white or gold and silver, I can't remember which.
+Speaker 2 | 55:00
+ One. Black and white is nice.
+Speaker 1 | 55:04
+ But unfortunately, now Pokemon has not evolved. Enough. For myself. It's but I understand it's staying the same. It's quite okay. It's okay. I understand. It can't. It can't be like Final Fantasy, which is a complete mess of a game. I sit there and I think, what has happened to Final Fantasy? What is a complete mess? I don't think they know what's going on in that building in Japan, in Tokyo. I don't think they know what's...
+ 
+Yeah, yeah, I think they're... But it's okay. It's okay. I still play them. Okay, so what do you have planned for the rest of the week?
+Speaker 2 | 55:49
+ I will be going to Malaysia, um, for shopping. The end, uh, on, on Saturday, I will go to Johor, Johor is just above Singapore. I will cross the border and go to Johor to, to shopping.
+Speaker 1 | 56:05
+ For Christmas shopping?
+Speaker 2 | 56:07
+ Uh, for shopping in general. Goodbye. Dubai, the, the, Dubai, instant noodles. Biscuits, stuff like that.
+Speaker 1 | 56:19
+ Before we go, do you have a recommendation? I've just discovered Korean. Instant noodles and some.
+Speaker 2 | 56:26
+ Young you must try some young.
+Speaker 1 | 56:28
+ Some young okay some young which any particular some young.
+Speaker 2 | 56:34
+ The most basic one the spiciest the spicy one moderately spicy one okay.
+Speaker 1 | 56:41
+ Okay okay i don't do basic no i'm joking i'm joking you.
+Speaker 2 | 56:45
+ Can get the you can get the twice spiciness two times spicy one or three times i'm not sure i don't remember but i always get the basic.
+Speaker 1 | 56:56
+ You always get the basic do you add anything to your super noodles super noodles do you add anything to the noodles.
+Speaker 2 | 57:04
+ Vegetables eggs whatever you want.
+Speaker 1 | 57:09
+ I went to a noodle shop two days ago this and it was very late at night and i i went into the shop and the girls because they they don't speak any english and they were like this and i was very gosh.
+Speaker 2 | 57:29
+ I.
+Speaker 1 | 57:30
+ Don't know they're just laughing at me like you know in vietnamese where are you from where are you from and i was like um i said to them it means i'm from england and they went and i was like what is going on.
+Speaker 2 | 57:48
+ They are shocked that you can speak vietnamese.
+Speaker 1 | 57:51
+ Yeah yeah yeah yeah for sure for sure so i think i'm gonna go there next i haven't eaten today i've been on a diet so i'm gonna go and have some chicken some protein but then go buy some super noodles for later yeah yeah but enjoy your shopping spree in malaysia.

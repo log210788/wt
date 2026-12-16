@@ -11783,5 +11783,2086 @@ window.WEI_JING_TRANSCRIPTS = [
         "text": "Thank you..."
       }
     ]
-  }
+  },
+  {
+  "id": "lesson-06",
+  "number": "Lesson 06",
+  "date": "December 16, 2026",
+  "duration": "59.5 min",
+  "title": "Tokyo Return, AI Careers & Christmas Cracker Jokes",
+  "studyPage": "index.html?lesson=lesson-06",
+  "studyLabel": "Open Lesson 06 Full Sanctuary Notes",
+  "turns": [
+    {
+      "speaker": "Lewis",
+      "time": "00:00",
+      "part": "",
+      "text": "Hey, hello, how are you doing today?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "00:01",
+      "part": "",
+      "text": "Hi, sir, I'm doing great today."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "00:04",
+      "part": "",
+      "text": "Good, good, good, good. And what have you been up to? Sorry? What have you been up to?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "00:13",
+      "part": "",
+      "text": "Oh, I had, I went to Tokyo last week. It was really great. It was really a nice place."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "00:20",
+      "part": "",
+      "text": "Oh, very nice, very nice. And what did you do with your family?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "00:26",
+      "part": "",
+      "text": "We visited many places. For example, the shrines Yeah, and Disneyland. Yeah, and Shibuya. And a lot of other places."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "00:44",
+      "part": "",
+      "text": "And what was your favorite?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "00:47",
+      "part": "",
+      "text": "Oh, my favorite was the... The Meiji Shrine. Because we happened to see wedding ceremonies there. So it was really... It was really... Amazing. Their culture was really amazing. Yes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "01:06",
+      "part": "",
+      "text": "Very nice, very nice. So it was a very pleasant trip. There wasn't any problems or anything like that."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "01:12",
+      "part": "",
+      "text": "There wasn't really any problem. Other than it was raining the whole day. During when we are, when we are queuing for rides in Disneyland."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "01:25",
+      "part": "",
+      "text": "Oh, wow, wow, wow. Yeah, it's not ideal. It's not ideal. And how is work? How is going back to work?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "01:37",
+      "part": "",
+      "text": "Work is fine because my boss is on leave this whole week. So work is happy. Yay."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "01:46",
+      "part": "",
+      "text": "Hey, okay, very good, very good. And what's on your schedule for this week? What's on your schedule for this week?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "01:54",
+      "part": "",
+      "text": "I have to fix a few bugs leftover bugs. Most of the main features were already implemented, so I'm just fixing the small bugs."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "02:06",
+      "part": "",
+      "text": "Okay, very good. And so looking back at the year, how has it been? Sorry, how long have you been at this company now?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "02:18",
+      "part": "",
+      "text": "It has been one year and a half."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "02:21",
+      "part": "",
+      "text": "Oh, okay. So how has the how has the last year been?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "02:28",
+      "part": "",
+      "text": "It has been pretty hectic. Yes, the projects are the projects are new. And everyone does not have experience because we are doing we are doing radar chip right now. It is a new project in our company. So no one has an idea of what's going on. Eventually, we figure it out and we came We came to the position we are right now."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "02:59",
+      "part": "",
+      "text": "You're building, sorry, is this correct? Sorry about my ignorance or naivety. Are you doing radar chips for radar?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "03:10",
+      "part": "",
+      "text": "Yes, but we are doing short range radar. For example, sensors for smart home, like your Alexa, Alexa detects that you are coming in and it decides to do something, things like that, short range radar."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "03:27",
+      "part": "",
+      "text": "Very nice, very nice. So I imagine, have you had your end of year I don't know if you have it though, do you have an end of year party, do you have an end of year meeting, as such?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "03:43",
+      "part": "",
+      "text": "We have end of year buffet lunch. But I happen to be in Tokyo on that day, so I didn't join. But we will have an annual dinner in January next year."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "04:06",
+      "part": "",
+      "text": "And what is the forecast for your company for next year? Not the financial forecast, what's the outlook?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "04:23",
+      "part": "",
+      "text": "I will be working on this project until around March next year. So after March, I'm not aware of the plan yet. I do not have the information."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "04:37",
+      "part": "",
+      "text": "I think I have some people in the chip manufacturing sector and they are beyond capacity."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "04:49",
+      "part": "",
+      "text": "Beyond capacity? What do you mean?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "04:51",
+      "part": "",
+      "text": "So for what they can actually produce, they are way above it. So their orders exceed their capacity to manufacture."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "05:02",
+      "part": "",
+      "text": "I see, I see."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "05:05",
+      "part": "",
+      "text": "And is that echoing into yourself as well, into your company? Are you seeing the same how can I say, follow on? No, you don't get to."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "05:20",
+      "part": "",
+      "text": "See. Yeah, I don't because right now the project that I'm doing, we are still doing the test chip. So it's some sort of like beta version, still the beta beta version. It's not going on to mass production yet."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "05:35",
+      "part": "",
+      "text": "So you're not privy, you're not privy to how much volume is being yes, I think I think you it's going to be I know you do development, right? R&D and development. So I think outside of that, the demand is crazy all absolutely crazy. It's what I'm hearing."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "06:01",
+      "part": "",
+      "text": "It's what I'm hearing. That's great. Because I feel a bit weird because the management didn't really tell us how well it sells or it doesn't sell at all."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "06:14",
+      "part": "",
+      "text": "Yeah, yeah. It's a good industry at the moment. Everything is booming. And yeah, yeah."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "06:25",
+      "part": "",
+      "text": "Because I heard that things will be replaced by AI. I'm not sure how far ahead am I or will I be replaced by AI in the next year, next few years. So I'm not sure."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "06:40",
+      "part": "",
+      "text": "What's your sorry, what do you think? So that's BBC News. I."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "06:45",
+      "part": "",
+      "text": "Know, I know."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "06:48",
+      "part": "",
+      "text": "Someone's left the front door open. It's so silly news on BBC News, on the UK, on the UK section. It's terrible. Yeah. And sorry, what was I about to, what was I saying? Sorry, I was saying, how do you feel about your job position and AI?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "07:09",
+      "part": "",
+      "text": "I feel that I can be replaced really soon. Because my job is the, the front end engineer. So I wrote codes. I think, I think this kind of job scope is really easily replaceable by AI. Especially the codes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "07:27",
+      "part": "",
+      "text": "Not sure. Do you think you're on the front, you're on the front of, how can I say, riding the wave? For example, I have many students and they're interviewing for new jobs, but they are not going for, because they don't have a job, they have a have a job programming, but they're now getting, they got the jobs, they got the jobs for, how can I say, monitoring the new AI functions."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "08:02",
+      "part": "",
+      "text": "I see, I see."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "08:04",
+      "part": "",
+      "text": "So do you think that you are now in a position where because people behind you, they will be too far behind? Right. Do you think you're lucky and you're in the industry at the right moment?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "08:18",
+      "part": "",
+      "text": "I think I'm luckier than the fresh graduates because at least I have time to build up my skills and right now if I am working together with AI, I'm able to I'm able to differentiate the output whether the output is the right output or hallucination but but if you are the fresh graduate and you happen to monitor AI, you wouldn't know if the AI is giving you garbage. You wouldn't know."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "08:51",
+      "part": "",
+      "text": "And so your work heavily is it incentivize you to use AI?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "09:00",
+      "part": "",
+      "text": "Currently, not so much. I think my company is not so keen in using AI yet, maybe because of the cost. But it is improving."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "09:14",
+      "part": "",
+      "text": "And so does your company pay for your personal AI?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "09:19",
+      "part": "",
+      "text": "Yes, yes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "09:20",
+      "part": "",
+      "text": "Oh, wow, wow, that's so good."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "09:22",
+      "part": "",
+      "text": "Personal AI, do you mean the company's AI?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "09:27",
+      "part": "",
+      "text": "Well, yeah, is it a proprietary company's AI that they use? Yes, yes."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "09:31",
+      "part": "",
+      "text": "Yes, local, they have their local server, I guess, because it's like copyright stuff."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "09:37",
+      "part": "",
+      "text": "Yeah, yeah. And do you have your own AI model? Do you pay for your own AI model? No. No, oh, that's crazy. Oh, wow. But you have the company's model."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "09:49",
+      "part": "",
+      "text": "Yes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "09:50",
+      "part": "",
+      "text": "Yes. Yeah, yeah, yeah. Oh, right. Wow, wow, wow. Oh, okay, very good. And do you have any projects? Do you have any projects outside of work at the moment for AI? Are you just too busy?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "10:02",
+      "part": "",
+      "text": "No, should I try one? I'm not sure what should I focus on right now."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "10:07",
+      "part": "",
+      "text": "Well, I'll be very honest. So people that are programmers, they have a few, like, actually not a few, maybe one project that it's less than I thought they would have, but they seem to have a personal pet project at the moment. So, for example, one student is I showed him how to sideload, you know, he didn't know about sideloading apps onto your iPhone. I don't know if you know this."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "10:43",
+      "part": "",
+      "text": "No, I have no."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "10:44",
+      "part": "",
+      "text": "Idea. You can put your own apps on your iPhone. Since then, he's been making his own apps. To put on the iPhone, and he's making scheduling apps, you know, obviously it works for him, but the main thing is, is because he used to pay a lot for a scheduling app, but now he doesn't, now he's re-engineered it for free, so I think it's more to save money. Yes, yes. But if there is one thing that you could improve in your life, what is one thing that you would improve? Software, technology-wise, maybe you want electronic roller skates or something. What would improve your life?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "11:35",
+      "part": "",
+      "text": "Improve my life. More money."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "11:39",
+      "part": "",
+      "text": "More money."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "11:40",
+      "part": "",
+      "text": "Retire."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "11:41",
+      "part": "",
+      "text": "Yeah, but you don't have a problem in your life. Like, I always once a month I look at the problems that I have and I write them down. And then, sorry, throughout the month and at the end of the month, I have a Sunday and I just go over my problems. Technical problems and see how I can improve them. Do you ever have?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "12:06",
+      "part": "",
+      "text": "Yes, it is not about  technical problems, but right now I am trying to learn Japanese, so I think that's considered one of the problems. I lose motivation. All the time. But yeah."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "12:23",
+      "part": "",
+      "text": "How do you study? How do you? Oh, sorry."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "12:27",
+      "part": "",
+      "text": "Yeah, yeah. By watching anime. Because when I try to read Japanese novels, right, when I come across words that I don't know, I have to pause and search the dictionary, and it makes me lose my motivation."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "12:47",
+      "part": "",
+      "text": "Well, why don't you, do you know what Anki is? Anki?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "12:52",
+      "part": "",
+      "text": "Ah, I know, but I don't have. Yeah, I think I need to put."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "12:56",
+      "part": "",
+      "text": "It. Yeah, so what I like to do is when I watch Vietnamese movies, I have Anki connected to an AI model, and the AI model can see what's being played, and then I just say to the AI model, capture that scene and make it into flashcards, and it does it, boom, and uploads it onto my mobile phone. And then done. I did nothing."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "13:19",
+      "part": "",
+      "text": "Oh, amazing."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "13:20",
+      "part": "",
+      "text": "Yeah."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "13:21",
+      "part": "",
+      "text": "Oh, this is amazing. Okay, I will try this. Yeah."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "13:24",
+      "part": "",
+      "text": "So Anki works in the terminal. So you can control it with AI, easy peasy. Do you have an iPhone or do you have a... No."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "13:37",
+      "part": "",
+      "text": "I just have Android phone."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "13:40",
+      "part": "",
+      "text": "Thank God. Thank you so much. It's so much fun. I have an iPhone. I hate it. I absolutely hate it. Because you have everything is so expensive and you have to pay for Anki. I see, I see. But not on Android. Not on Android. But I don't pay because I sideloaded it on to my iPhone. So it's okay. But yeah, have the AI just be aware of what you're watching. And then if you don't know a word, say to the AI to push it to your Anki. And then your Anki, it will create the flashcards. Yeah, super, super easy. Super, super."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "14:21",
+      "part": "",
+      "text": "Easy. What AI? Do you mean exactly?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "14:25",
+      "part": "",
+      "text": "Oh, yeah, yes. So, well, I was using Gemini because before for a long time because it was $5 a month. And for the coding, and I didn't need such extreme use case. However, I now have an extreme use case I teach I used to I'm teaching 30 Thai children in one class ish. In a video game. So it had to create the world. So I could then have the excuse to buy, purchase Claude. And now but my Gemini works with Anki completely. I see. Yeah."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "15:12",
+      "part": "",
+      "text": "I will try it out."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "15:12",
+      "part": "",
+      "text": "Yeah. Yeah. Okay. I have some vocabulary for you. I'm sure you know most of it. All of it, to be fair. But let's just have a little look. Here we go. Oh, how was the food in Japan?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "15:31",
+      "part": "",
+      "text": "Oh, the ramen, sushi, are really nice. Better than what we have in Singapore. Real authentic ramen."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "15:44",
+      "part": "",
+      "text": "You're making me hungry. I should have asked. Okay, so have a little exercise here. I'm sure you know all these, but could you connect the word on the left to the meaning, if that's okay?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "16:00",
+      "part": "",
+      "text": "Okay. Wind down. To slow down gradually before a break."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "16:10",
+      "part": "",
+      "text": "Good, very good."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "16:12",
+      "part": "",
+      "text": "Take turns. To do something one after another."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "16:17",
+      "part": "",
+      "text": "Good. Good, good."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "16:21",
+      "part": "",
+      "text": "Rule out. Rule out. Rule out. Rule out. To say something is not possible."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "16:29",
+      "part": "",
+      "text": "Very good."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "16:31",
+      "part": "",
+      "text": "Settle in. To get comfortable in a new place."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "16:38",
+      "part": "",
+      "text": "Okay, very good. Nice."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "16:42",
+      "part": "",
+      "text": "Put my money on. To bet that something will succeed."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "16:46",
+      "part": "",
+      "text": "Good, good. Super. Bet that something will."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "16:49",
+      "part": "",
+      "text": "Succeed. The last one."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "16:51",
+      "part": "",
+      "text": "Thank you so much. Get ahead."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "16:53",
+      "part": "",
+      "text": "Get. Get ahead of. Get ahead of. Can you scroll a little bit on top? To do something earlier than needed."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "17:05",
+      "part": "",
+      "text": "Good, good."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "17:06",
+      "part": "",
+      "text": "Good. Meet the deadline to finish on time."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "17:10",
+      "part": "",
+      "text": "Good, very good."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "17:12",
+      "part": "",
+      "text": "The grass is greener. Yeah, the last one. Other places always seem better."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "17:16",
+      "part": "",
+      "text": "Very good, very good. So you're absolutely smashed it. So the next one. Is hot takes. You smash through that, okay? So what's going to happen is I'm going to give you a topic, and please can you defend it? Please can you defend it? And then I will rebuttal it, right? I will say something back and then defend that. But you only have 40, we only have 45 seconds, okay? We only have 45 seconds. But obviously I'll let you think first. Okay, so, oh, let's change this to astronomical. That's a good word. Okay, here we go."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "18:22",
+      "part": "",
+      "text": "Yeah, am I supposed to rooster?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "18:24",
+      "part": "",
+      "text": "Yeah, let me know when you want to start. Or just start speaking. You've got 45 seconds."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "18:27",
+      "part": "",
+      "text": "Ah, okay."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "18:28",
+      "part": "",
+      "text": "Okay. And then defend this position."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "18:30",
+      "part": "",
+      "text": "Learning a language is easier  on holiday than in the classroom. On holiday, do you mean going to that country? Yeah. Ah, okay. Yeah, yeah. Yes, learning a language is easier on holiday because you get the chance to actually use a language. Rather than reading them in the textbook, it is more realistic."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "18:56",
+      "part": "",
+      "text": "Is that it? You don't want to talk for a little bit longer?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "18:59",
+      "part": "",
+      "text": "Because you speak to real life person, you get the response and you would know whether what you speak is correct or not. Then you will get a deeper impression and you will learn better."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "19:15",
+      "part": "",
+      "text": "Okay, okay."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "19:17",
+      "part": "",
+      "text": "Then, uh, you can also listen to how other native speak naturally. So you don't speak, so you can speak better."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "19:29",
+      "part": "",
+      "text": "Okay, so my rebuttal to that is that while yes, you can hear the accent and you can practice what you know, the error correction often is, is, uh, not, um, uh, suitable for actually learning. So, for example, if you are studying how to say, can I have a, uh, bowl of ramen, please, the person may just turn around and look at you dumbfounded. Because they are not incentivized to give you the error correction and you may be left feeling embarrassed and demotivated."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "20:13",
+      "part": "",
+      "text": "But most of the time in a classroom, you may not have enough chance to speak at all. For example, in a classroom with 20 people, and the lesson is one hour, maybe you will just get five minutes of speaking in the class. And most of the time, you are just reading from the text, and you don't get response. And when you are reading from the text, you don't get to use it in real life. For example, you are reading a history text on a textbook, but in real life, you won't be using all the difficult words at all. You are more likely to use casual conversational words that you use in real life."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "20:54",
+      "part": "",
+      "text": "True, very true, very good, very good, very good. And what Japanese words did you learn while in Japan?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "21:02",
+      "part": "",
+      "text": "Irasshaimase (いらっしゃいませ) ."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "21:05",
+      "part": "",
+      "text": "What does it mean? I mean, thank you or."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "21:07",
+      "part": "",
+      "text": "Something? It means, no, it means welcome."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "21:09",
+      "part": "",
+      "text": "Oh, welcome, welcome. Did you make any friends?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "21:15",
+      "part": "",
+      "text": "No."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "21:17",
+      "part": "",
+      "text": "What?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "21:17",
+      "part": "",
+      "text": "What?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "21:24",
+      "part": "",
+      "text": "Why? Did you want to make friends?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "21:30",
+      "part": "",
+      "text": "I'm not sure. You're."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "21:32",
+      "part": "",
+      "text": "Not sure?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "21:32",
+      "part": "",
+      "text": "I don't know how to make friends in Japan."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "21:36",
+      "part": "",
+      "text": "Oh, alcohol unfortunately. Yes. So when I we used to work with Japanese cocktail bars when I used to live in England. And so we had a good relationship. And so when I first went to Japan, would go out with some of the owners of those bars. And we had a first of all, we're making friends with the love of alcohol, but also when we go to bars, Japanese people, they love to talk. They just love it. They absolutely come out of their shell. I think after one night out, there was about 20 of us. So we started three of us and we grew to a group of 20, going from bar to bar. And I was like, I don't understand. Japan is so sociable. But it's not a fair comparison. It's not a fair comparison. I think that I'm just unique. With my in the way that I approach the problem if I was to just go out normally in Japan to a cafe I don't think I would make any friends yeah but I remember one gentleman was we went to his house and he showed us his drums he had traditional Japanese drums yeah crazy crazy crazy."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "23:17",
+      "part": "",
+      "text": "Amazing."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "23:18",
+      "part": "",
+      "text": "Yeah good experience but it's not normal I think alcohol I think alcohol really chills Japanese people they not chills them out that's the wrong way to say it makes them more what's the word it lowers their social inhibitions okay it lowers their inhibitions right they're very happy to talk and and such okay okay the best Christmas is an experience not an object. Okay, are you ready? Yeah. Okay, here you go."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "24:21",
+      "part": "",
+      "text": "I think that the best Christmas present is an experience because because I feel happier if I'm spending Christmas with my family members than we are we are we are sitting around and chatting and celebrating having a great meal and exchanging present what is in the present itself is not important it can be something cheap it can It can be just a candy and stuff, but the time that we are spending together is really a very priceless experience compared to whether I get an iPhone or not as a present."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "24:59",
+      "part": "",
+      "text": "I think the question is, Would they mean experience? They mean like, oh, I got a helicopter ride for my Christmas present. Okay."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "25:12",
+      "part": "",
+      "text": "Okay. Yeah."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "25:13",
+      "part": "",
+      "text": "Yeah, yeah. Do you want a moment to think? Yeah."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "25:18",
+      "part": "",
+      "text": "Yeah, let me think."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "25:19",
+      "part": "",
+      "text": "Yeah, yeah, yeah."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "25:23",
+      "part": "",
+      "text": "Helicopter. Okay."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "25:26",
+      "part": "",
+      "text": "Okay, here we go."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "25:30",
+      "part": "",
+      "text": "I think the best Christmas present is an experience. For example, my parents decided to bring me to Disneyland and I spent the whole day with them. Riding roller coasters and taking photos with with the mascots and spending time together with family rather than getting an item for example an iphone i can buy iphone at any time but the time with family and the time spending time happily with family is better."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "26:08",
+      "part": "",
+      "text": "So my reply to that is Disneyland is for babies. No, I'm joking. You can go."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "26:15",
+      "part": "",
+      "text": "To Universal Studios."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "26:16",
+      "part": "",
+      "text": "Yeah, yeah, yeah. Sorry. While experiences are very nice, they only last as long as your relationships do. I'm sure that when you, if you sour your relationship  with a loved one or a close friend, then it also ruins that experience. Whereas the object has a monetary value and it can be sold in case you do fall out of love or friendship and also objects have a ongoing use."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "26:55",
+      "part": "",
+      "text": "Yeah, right."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "26:59",
+      "part": "",
+      "text": "Damn these memories."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "27:02",
+      "part": "",
+      "text": "Yes, because if experience, if it is an experience and, you know, you don't like that person anymore, you can just delete your experience. It takes time, but the object you can just throw it away or you sell it."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "27:17",
+      "part": "",
+      "text": "Do you have experience that you found hard to get out of your mind?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "27:25",
+      "part": "",
+      "text": "I get out of I get it out of my mind really, really fast. I forget things really fast."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "27:34",
+      "part": "",
+      "text": "Oh, now is that true? Is that true that you forget things very fast? Yes. So may I ask, so say you have, you have an experience with someone and then you don't like them. Do you immediately forget that experience?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "27:53",
+      "part": "",
+      "text": "Like one month, it takes one month."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "27:55",
+      "part": "",
+      "text": "Oh, really? Yes."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "28:01",
+      "part": "",
+      "text": "Yes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "28:02",
+      "part": "",
+      "text": "I'll be honest, I meet people and they tell me this and I'm like, huh? I'm like, I don't understand because is it because you don't want to think about it or your brain actually remembers?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "28:16",
+      "part": "",
+      "text": "At first, I don't really want to think about it. Then after that, when I look back, it just feels like it just feels like something that has passed."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "28:30",
+      "part": "",
+      "text": "Oh, okay. Are you saying you don't actually remember? You don't actually."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "28:34",
+      "part": "",
+      "text": "Remember? It was pretty vague. And if I try not to remember it for some time, after some time, after a few months, I don't actually remember it. For example, like the experience when I was in my teenage years, my friend remembers what happened in the school, but I don't. Until he showed me the photo and said, oh, I joined this before."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "29:06",
+      "part": "",
+      "text": "May I ask you two questions? The first one, what's your earliest memory? You don't have to share if you don't want to, if it's too personal. My."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "29:14",
+      "part": "",
+      "text": "Earliest memory, I got scolded by my mom. My mom hit me with a cane. Fair enough. Trying to complain to complain to my brother, but he pretended that he didn't see it. My brother is just 3 years older than me."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "29:38",
+      "part": "",
+      "text": "How old were you?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "29:39",
+      "part": "",
+      "text": "I think 5."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "29:42",
+      "part": "",
+      "text": "That's really old for a first memory, I feel."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "29:45",
+      "part": "",
+      "text": "Okay."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "29:46",
+      "part": "",
+      "text": "Okay, interesting, interesting. And do you know that some women's memories, they get worse when they're older? Like my mother. She could hardly remember my name. No, I'm joking. No, no. Yeah, but it does happen. My mother's memory but she's happier now. She's happier. Yeah, it's quite interesting. What is your fond? Oh, no, that's too personal. What is a memory that makes you laugh?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "30:22",
+      "part": "",
+      "text": "That makes me."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "30:24",
+      "part": "",
+      "text": "Laugh, giggle, like when you look back on it, it's very funny."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "30:34",
+      "part": "",
+      "text": "When I got my first Zelda game. I was so happy. When I played it, I was so happy. Oh, what a nice game."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "30:50",
+      "part": "",
+      "text": "Which one? Breath of the."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "30:52",
+      "part": "",
+      "text": "Wild. Breath of the Wild, yes. Then I quit my, I quit my mobile games."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "31:01",
+      "part": "",
+      "text": "Yeah, yeah, yeah. Well done, well done. I think console games are way better."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "31:07",
+      "part": "",
+      "text": "Yes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "31:07",
+      "part": "",
+      "text": "Yeah, yeah. I, oh, just a side note, one project that I've done is I've turned my, my Preply computer into a remote play. So I can stream my indie games from the computer to direct Wi-Fi, router Wi-Fi, and then cellular and also outside other people's routers. And it's amazing. It's so good. Yeah, yeah. It's called Apollo. Maybe, I don't know if you, for example, if you like playing Zelda, but you have a Switch. So it's okay. Yeah, I have a Switch. Yeah, yeah, yeah. I only have a Switch 1. I don't have a Switch 2. You need a Switch 2 for Zelda, I take it, right? It has to be."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "32:03",
+      "part": "",
+      "text": "I have Switch 2."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "32:05",
+      "part": "",
+      "text": "Yeah, yeah, yeah, yeah. Yeah, yeah. And when did you get your Switch 2?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "32:13",
+      "part": "",
+      "text": "Just before I went to Tokyo. And at Tokyo, I bought two other Switch 2 games."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "32:22",
+      "part": "",
+      "text": "Were you thinking, were you like, should I buy my Switch 2 in Japan or in Singapore?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "32:29",
+      "part": "",
+      "text": "Oh, I couldn't because the Switch 2 in Japan is region locked. It has only Japanese. I cannot use it. No."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "32:39",
+      "part": "",
+      "text": "Way. The Switch 1 is not like that."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "32:41",
+      "part": "",
+      "text": "Switch 1 is not, but Switch 2, yes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "32:45",
+      "part": "",
+      "text": "Why do you think?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "32:48",
+      "part": "",
+      "text": "Slightly cheaper than the international version."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "32:51",
+      "part": "",
+      "text": "Exactly. Yeah, yeah. Sony did something similar. They region locked their new PlayStation 5 model. Yeah. That's okay, because I will never buy a PlayStation again. Never. Or."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "33:04",
+      "part": "",
+      "text": "A GTA 6 is on PlayStation."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "33:08",
+      "part": "",
+      "text": "It's on PC as well."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "33:12",
+      "part": "",
+      "text": "No. No."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "33:15",
+      "part": "",
+      "text": "Yeah, so I'm part of that community for years. Yeah, yeah. So, it's been, I haven't played it yet. I haven't played it yet. I have just, how can I say, been part of that, what's gone on a little bit, a little bit, but it's just a lot too much. But yes, I will wait until there are some more updates on the PC version. So probably tomorrow. No, I'm joking. But I'll wait until after Christmas. And then I will play Grand Theft Auto. Have you played Grand Theft Auto yet?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "33:58",
+      "part": "",
+      "text": "No."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "33:59",
+      "part": "",
+      "text": "No, no."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "34:00",
+      "part": "",
+      "text": "No. I'm a fan of Ocarina of Time. I don't play GTA. No."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "34:05",
+      "part": "",
+      "text": "But I will also play Ocarina of Time on PC. Yeah, yeah. I'll wait to see how December goes. But at the moment, I am playing Mini the Hollower. Mini the Hollower."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "34:24",
+      "part": "",
+      "text": "They say it is really like Zelda, is it?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "34:28",
+      "part": "",
+      "text": "Yeah, kind of. It's like Zelda, but Dark Souls."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "34:33",
+      "part": "",
+      "text": "Ah, okay."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "34:34",
+      "part": "",
+      "text": "Okay. Yeah, yeah, yeah. It's good, it's good. Yeah, yeah. But I play it on my phone, but with the controller. So the, and then I play it in a cafe. Yeah, yeah. Okay, okay. So do you know what Christmas crackers are? No. So in England, when we have Christmas dinner, before we have it, we have like this cardboard nice thing and you can snap them. So you give one half to another person and you pull it and it makes a bang. It's got like a strip of, I don't know, something to make it, you know, explode. And inside, sorry, and it's 50-50. You might get the side with the toy in, or you get nothing. And it's not just a toy, it's a hat, and you wear the hat, and it's also a joke. As well, a joke. And the jokes are very bad, very bad, okay, really terrible jokes. So we have eight crackers, and please can you choose a cracker, and then can you guess the punchline of the joke? It's not too important, but then afterwards, even if you don't, you couldn't guess it, which is, again, not a problem, try to explain the joke, okay, try to explain the joke. So which number would you like? Two. Two. For Tuesday. Is it Tuesday? No, it's Wednesday. No, it's Tuesday. Okay, so what."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "36:21",
+      "part": "",
+      "text": "Santa's? Santa's little helpers. Reindeer?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "36:31",
+      "part": "",
+      "text": "No, no, no, no, no, no, no. They're elves, they're elves. Vindies aren't his little helpers, but here's the punchline because this is a bit of a weird one, but I think you may get it. I think you can explain it. Subordinate clauses. Do you know what a subordinate clause is?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "37:00",
+      "part": "",
+      "text": "No."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "37:01",
+      "part": "",
+      "text": "Don't worry, they're not all like this. This is just the weird one. It's a group of words. Or a subject that cannot stand as a complete sentence alone. Okay? So it's a phrase that can't, like, whom? That. Which. Woes. Okay? They can't stand on their own. Because, although, if, since. They need more meaning, kind of, right? But it's also in programming, right? I believe. For sure, right? I think it's a program itself. Oh, no, no, no, no, no. It's just in English. Okay, okay. Here we go. Right, that one's a difficult one. The others are quite easy. So which one would you like next?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "38:03",
+      "part": "",
+      "text": "Eight."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "38:05",
+      "part": "",
+      "text": "Eight. What do snowmen Oh, sorry, sorry."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "38:11",
+      "part": "",
+      "text": "It's okay. What do snowmen eat for breakfast?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "38:21",
+      "part": "",
+      "text": "I don't know if you have this in Singapore. I'm not too sure."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "38:26",
+      "part": "",
+      "text": "But snowman doesn't have a mouth."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "38:29",
+      "part": "",
+      "text": "Yeah, yeah, yeah, yeah, yeah. Yeah. It depends really, if you get this, they would have this in Japan in the supermarkets."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "38:51",
+      "part": "",
+      "text": "Ginger breadman."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "38:52",
+      "part": "",
+      "text": "That's a good guess. It's a good guess."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "38:55",
+      "part": "",
+      "text": "Frosties."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "38:57",
+      "part": "",
+      "text": "Do you know what frosties are?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "38:59",
+      "part": "",
+      "text": "No."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "39:00",
+      "part": "",
+      "text": "So, frosties. No, it's cereal. Do you know."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "39:04",
+      "part": "",
+      "text": "Corn? Ah."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "39:05",
+      "part": "",
+      "text": "Okay. Corn flakes."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "39:07",
+      "part": "",
+      "text": "Corn flakes. It's the... But why frosties?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "39:11",
+      "part": "",
+      "text": "Because there's a famous snowman called Frosty. Frosty the snowman. Frosty the snowman. It's very bad, very bad, very bad, very bad. Okay, which number would you like next?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "39:23",
+      "part": "",
+      "text": "Three."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "39:24",
+      "part": "",
+      "text": "Three."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "39:27",
+      "part": "",
+      "text": "What do you get if you cross a bell with a skunk?  You will get smelly."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "39:38",
+      "part": "",
+      "text": "Nearly. Nearly. You're close."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "39:47",
+      "part": "",
+      "text": "We'll meet."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "39:48",
+      "part": "",
+      "text": "It's a rhyme. It's a, the answer is a rhyme. Ish. It has smell. What smells?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "40:09",
+      "part": "",
+      "text": "Treshy."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "40:11",
+      "part": "",
+      "text": "No, I think you're thinking too much of the skunk and not enough about Christmas. So, yeah, no Christmas smells, but something think of bell."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "40:23",
+      "part": "",
+      "text": "Jingle Bell."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "40:24",
+      "part": "",
+      "text": "Mm-hmm. Jingle."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "40:32",
+      "part": "",
+      "text": "Jingle Skunk."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "40:33",
+      "part": "",
+      "text": "No, Jingle Smells. No. Jingle Skunk."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "40:44",
+      "part": "",
+      "text": "Okay. Okay, okay. I get the jokes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "40:47",
+      "part": "",
+      "text": "Okay. Yeah, yeah. Okay. Which one would you like next? Four. Four. Here we go. Oh, have you seen Star Wars before?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "40:57",
+      "part": "",
+      "text": "Yes. Okay. Yes. How did Darth Vader know what Luke got for Christmas?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "41:04",
+      "part": "",
+      "text": "What's your favorite Star Wars movie?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "41:08",
+      "part": "",
+      "text": "I can't remember. I was quite small. I was a child at that time. Okay. I just remember I'm your father."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "41:18",
+      "part": "",
+      "text": "Well, it is something that Darth Vader says in episode 4."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "41:23",
+      "part": "",
+      "text": "Oh my god."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "41:27",
+      "part": "",
+      "text": "Maybe in other ones as well. It's got to do with something at Christmas."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "41:34",
+      "part": "",
+      "text": "Christmas."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "41:36",
+      "part": "",
+      "text": "What do they use in Star Wars? What do they use?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "41:39",
+      "part": "",
+      "text": "Like saber."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "41:41",
+      "part": "",
+      "text": "Yeah, not the lightsabers, the magic. They use like magic. Force. Yes, and what does Darth Vader say about the force? What can he do with it? He has a son. Kind of, kind of. He. He felt your presence. He felt your presence. So why is this funny? Why is this funny? The present."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "42:11",
+      "part": "",
+      "text": "Is presence, right?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "42:12",
+      "part": "",
+      "text": "Yeah. Yeah."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "42:15",
+      "part": "",
+      "text": "Okay, okay, I got this. Yeah."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "42:17",
+      "part": "",
+      "text": "Yeah. Which one would you like next? Five. Number five, joke number 5."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "42:25",
+      "part": "",
+      "text": "Why is it always so cold at Christmas? Because it's winter."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "42:30",
+      "part": "",
+      "text": "Yes, yes, that's quite, that's literally, well, for most countries it's true, yeah."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "42:40",
+      "part": "",
+      "text": "Because."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "42:43",
+      "part": "",
+      "text": "It's a joke, so it's got a, how can I say, I'll reveal it because it's quite, a weird one. Okay."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "42:56",
+      "part": "",
+      "text": "Decem-brrrr!"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "43:02",
+      "part": "",
+      "text": "So why is it why is it funny?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "43:10",
+      "part": "",
+      "text": "Because it's the guy is shivering."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "43:14",
+      "part": "",
+      "text": "Yes, very good, very good, good, good, good, good. Good answer. Yeah, the guy is shivering. Yeah, yeah. Okay. I love that in your in your head, right, in your where you make the idea, the model. Is it a guy? Is it a girl? Is it."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "43:34",
+      "part": "",
+      "text": "It was an old man."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "43:38",
+      "part": "",
+      "text": "You could have been anyone, you know, like an old man. It's in your head. Okay, okay. Which one would you like next? Which number? Number."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "43:50",
+      "part": "",
+      "text": "Six."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "43:50",
+      "part": "",
+      "text": "Number six. What's Santa's favorite I was so sorry about reading it."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "43:57",
+      "part": "",
+      "text": "No, no, no, it's okay, it's okay. Because I was also reading. Favorite type of music. Yes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "44:10",
+      "part": "",
+      "text": "Why jazz?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "44:12",
+      "part": "",
+      "text": "Because jazz has this very festive moods."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "44:17",
+      "part": "",
+      "text": "True, very true, very true. But what other types of music are there? What other popular types of music?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "44:27",
+      "part": "",
+      "text": "Popular types of music. Classical."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "44:34",
+      "part": "",
+      "text": "Classical."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "44:35",
+      "part": "",
+      "text": "Because Santa is old."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "44:38",
+      "part": "",
+      "text": "True, true. What else? What else? What other types of music?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "44:43",
+      "part": "",
+      "text": "Pop music."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "44:44",
+      "part": "",
+      "text": "Yeah, pop music. Any others? Very popular in America. Very popular around the world as well."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "44:59",
+      "part": "",
+      "text": "But Michael Jackson."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "45:00",
+      "part": "",
+      "text": "No, no. Kind of closer though."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "45:06",
+      "part": "",
+      "text": "Justin Bieber."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "45:08",
+      "part": "",
+      "text": "He doesn't do that. I'm sure he can do it. I'm sure he has done it. But he's not famous. Yes, yes."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "45:16",
+      "part": "",
+      "text": "Why does Santa like rap?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "45:19",
+      "part": "",
+      "text": "Why? Why do you think Santa likes rap music?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "45:26",
+      "part": "",
+      "text": "Because he has to be fast. He has to send all the presents during Christmas. I'll show you. There's way too many presents."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "45:34",
+      "part": "",
+      "text": "I'll show you the punch line. Why is it funny? Why is it funny?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "45:51",
+      "part": "",
+      "text": "Okay, okay, he's busy wrapping the presents, not wrapping."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "45:55",
+      "part": "",
+      "text": "Yeah, yeah, yeah, exactly. Which number would you like next?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "46:00",
+      "part": "",
+      "text": "The first one."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "46:02",
+      "part": "",
+      "text": "Number one."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "46:04",
+      "part": "",
+      "text": "Why did Turkey join the band? Because it had the drumsticks?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "46:17",
+      "part": "",
+      "text": "Turkey."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "46:18",
+      "part": "",
+      "text": "Is happy."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "46:24",
+      "part": "",
+      "text": "What do you eat on Christmas Day? What do you eat?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "46:30",
+      "part": "",
+      "text": "I know you guys eat turkey, but we eat pizza. We always have pizza."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "46:47",
+      "part": "",
+      "text": "I could understand KFC, like in Japan."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "46:51",
+      "part": "",
+      "text": "KFC also sometimes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "46:54",
+      "part": "",
+      "text": "Oh, that's good. That's good. That's good. Okay, why pizza?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "47:01",
+      "part": "",
+      "text": "Because we like pizza."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "47:03",
+      "part": "",
+      "text": "How much pizza? How much pizza do you buy?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "47:07",
+      "part": "",
+      "text": "We buy for the whole family. Like a few."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "47:10",
+      "part": "",
+      "text": "Yeah. Pizzas. Okay. What do you do? Okay, okay. Sorry. What do turkeys have? Turkeys have something in the meat. Part of them might help them to be in a band. So what are the parts of a turkey?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "47:24",
+      "part": "",
+      "text": "Wings. Legs. Legs."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "47:33",
+      "part": "",
+      "text": "Legs. So we have a special word for the legs of a turkey. And they're musical. Claw. No, no, no, no. Drumsticks. Because they have the drumsticks."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "47:55",
+      "part": "",
+      "text": "Oh my god. Yeah, dangerous."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "48:02",
+      "part": "",
+      "text": "I like that word. That was pretty good."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "48:05",
+      "part": "",
+      "text": "Okay, okay. Never thought it was dead, dead turkeys."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "48:09",
+      "part": "",
+      "text": "Oh, I love turkey, but I won't have it this year. Unfortunately, unfortunately. Okay. Oh, this is great, this one."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "48:18",
+      "part": "",
+      "text": "When there is no eyes... reindeer... no eye... reindeer..."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "48:26",
+      "part": "",
+      "text": "You're close. You nearly said it."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "48:31",
+      "part": "",
+      "text": "Sorry?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "48:32",
+      "part": "",
+      "text": "You nearly said it. You nearly, you axed, you accidentally unknowingly nearly said the answer."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "48:40",
+      "part": "",
+      "text": "Vindia. Vindia."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "48:42",
+      "part": "",
+      "text": "What do you call a reindeer with no eyes? You said most of it."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "48:53",
+      "part": "",
+      "text": "Reindeer."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "48:54",
+      "part": "",
+      "text": "But what is it? A reindeer is a deer, right? I'm sure it is, right? It's a deer."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "49:00",
+      "part": "",
+      "text": "Deer, yes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "49:01",
+      "part": "",
+      "text": "So what's a... So what do you think it is? The answer. Deer."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "49:09",
+      "part": "",
+      "text": "Deer."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "49:18",
+      "part": "",
+      "text": "Random. Oh, no. You nearly said it in the beginning. Why is it funny? It's really great. Yeah, yeah, this was great. No idea. Yeah, no idea. Yes. Have you done your Christmas shopping? No. Oh, but you were just in Japan. How can you not done your Christmas shopping? What? That's crazy."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "49:53",
+      "part": "",
+      "text": "What do you mean by Christmas shopping?"
+    },
+    {
+      "speaker": "Lewis",
+      "time": "49:55",
+      "part": "",
+      "text": "Oh, so in England, it's very common that if you're outside of the country, you would do your Christmas shopping in that country. For example, when I was younger, it was very cheap and fast to fly to America. It would take, I think, four hours to fly to America from England because we had Concorde, right, the supersonic jet. And people would go to America to do their Christmas shopping, or they would go to France to do their Christmas shopping because the pound was so strong. And the yen is so affordable. Right? It's tanking. When you were there, it's probably the best it's going to be. For a while because the Americans are about to buy Japanese yen to push the price up. To help Japan."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "50:46",
+      "part": "",
+      "text": "If you mean shopping, that I did a lot of shopping."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "50:51",
+      "part": "",
+      "text": "What did you buy? What did you buy in Japan? Two games."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "50:55",
+      "part": "",
+      "text": "Two games and a few animes, merchandise, and jeans, T-shirts, and snacks. Chocolates, cakes, and Pokemon plushies."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "51:14",
+      "part": "",
+      "text": "Oh, yes, good, good, good, good. Let's start with the games. What two games did you buy?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "51:21",
+      "part": "",
+      "text": "Zelda, Tears of the Kingdom for Switch 2, and Pokémon Pokopia ."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "51:29",
+      "part": "",
+      "text": "Oh, nice, nice. In Tears of the Kingdom, where are you in Tears of the Kingdom?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "51:35",
+      "part": "",
+      "text": "I haven't started yet because I was playing Ocarina of Time and."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "51:40",
+      "part": "",
+      "text": "Fair enough, fair enough. And then what anime did you buy? What anime merchandise did you buy?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "51:46",
+      "part": "",
+      "text": "Frieren keychain ."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "51:49",
+      "part": "",
+      "text": "Which one?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "51:55",
+      "part": "",
+      "text": "Fiery. Yeah, Frieren: Beyond Journey's End . It's a pretty recent one."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "52:05",
+      "part": "",
+      "text": "Oh, okay."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "52:06",
+      "part": "",
+      "text": "And another one I bought for SPY×FAMILY , if you know."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "52:11",
+      "part": "",
+      "text": "I have all this. I have all the books."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "52:14",
+      "part": "",
+      "text": "I have all the books. Ah, Spy Family. But that was really cute."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "52:18",
+      "part": "",
+      "text": "Yeah, the little girl, so I have my girlfriend has a niece. And it was her birthday and each book, she loves Spy Family, but she doesn't have the books. And so I bought the books for her in Vietnamese, they're in Vietnamese, right? And they were $2 each, brand new, yeah, very cheap. And so I bought them all, all of them. Here you go. And then I went, hang on a minute, I'm going to go and buy, oh, no, no, no, no, that's not what happened. We visited her house and I saw one of the spy books was destroyed. Absolutely destroyed. And I was like, it's only $2, I'll go, when I go to the, the, the shop, I will, um, replace it. I'll replace it. And then when I got to the shop, I was like, I'm just going to buy them all again. And, um, going to translate them. So when I was studying Vietnamese in the beginning, I was translating Spy Family. Yeah, it was pretty good. But, uh, so you really like it. You really like Spy Family."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "53:35",
+      "part": "",
+      "text": "Yes, yes, yes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "53:37",
+      "part": "",
+      "text": "Did you buy any actual anime?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "53:40",
+      "part": "",
+      "text": "Anime, no, I can't really in Japanese. I can't really read Japanese, so I didn't buy."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "53:48",
+      "part": "",
+      "text": "Okay, and did you, what was your favorite shop? Oh, no, no, no, no, what Pokemon plushies did you buy?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "53:57",
+      "part": "",
+      "text": "Oh, I bought a... Sylveon . Eevee's new evolution. And... Oh my god, I can't remember."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "54:16",
+      "part": "",
+      "text": "Jirachi?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "54:17",
+      "part": "",
+      "text": "Yes."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "54:18",
+      "part": "",
+      "text": "Oh, I don't know, which Pokemon is that? Giovanni or Giovanni?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "54:22",
+      "part": "",
+      "text": "Jirachi. No, no, no, no, Giovanni. Jirachi is a Pokemon from, I think, Emerald. Is it Emerald? Jirachi."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "54:32",
+      "part": "",
+      "text": "Jirachi. Jirachi. Pokemon. What's your favorite Pokemon game?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "54:41",
+      "part": "",
+      "text": "My favorite Pokemon game is Sword and Shield."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "54:49",
+      "part": "",
+      "text": "Fair enough, fair enough, fair enough. I was the first wave, so red, blue, yellow, and then black and white or gold and silver, I can't remember which."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "55:00",
+      "part": "",
+      "text": "One. Black and white is nice."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "55:04",
+      "part": "",
+      "text": "But unfortunately, now Pokemon has not evolved. Enough. For myself. It's but I understand it's staying the same. It's quite okay. It's okay. I understand. It can't. It can't be like Final Fantasy, which is a complete mess of a game. I sit there and I think, what has happened to Final Fantasy? What is a complete mess? I don't think they know what's going on in that building in Japan, in Tokyo. I don't think they know what's... Yeah, yeah, I think they're... But it's okay. It's okay. I still play them. Okay, so what do you have planned for the rest of the week?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "55:49",
+      "part": "",
+      "text": "I will be going to Malaysia, um, for shopping. The end, uh, on, on Saturday, I will go to Johor, Johor is just above Singapore. I will cross the border and go to Johor to, to shopping."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "56:05",
+      "part": "",
+      "text": "For Christmas shopping?"
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "56:07",
+      "part": "",
+      "text": "Uh, for shopping in general. Goodbye. Dubai, the, the, Dubai, instant noodles. Biscuits, stuff like that."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "56:19",
+      "part": "",
+      "text": "Before we go, do you have a recommendation? I've just discovered Korean. Instant noodles and some."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "56:26",
+      "part": "",
+      "text": "Samyang! You must try some Samyang ."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "56:28",
+      "part": "",
+      "text": "Some young okay some young which any particular some young."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "56:34",
+      "part": "",
+      "text": "The most basic one the spiciest the spicy one moderately spicy one okay."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "56:41",
+      "part": "",
+      "text": "Okay okay i don't do basic no i'm joking i'm joking you."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "56:45",
+      "part": "",
+      "text": "Can get the you can get the twice spiciness two times spicy one or three times i'm not sure i don't remember but i always get the basic."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "56:56",
+      "part": "",
+      "text": "You always get the basic do you add anything to your super noodles super noodles do you add anything to the noodles."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "57:04",
+      "part": "",
+      "text": "Vegetables eggs whatever you want."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "57:09",
+      "part": "",
+      "text": "I went to a noodle shop two days ago this and it was very late at night and i i went into the shop and the girls because they they don't speak any english and they were like this and i was very gosh."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "57:29",
+      "part": "",
+      "text": "I."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "57:30",
+      "part": "",
+      "text": "Don't know they're just laughing at me like you know in vietnamese where are you from where are you from and i was like um i said to them it means i'm from england and they went and i was like what is going on."
+    },
+    {
+      "speaker": "Wei Jing",
+      "time": "57:48",
+      "part": "",
+      "text": "They are shocked that you can speak vietnamese."
+    },
+    {
+      "speaker": "Lewis",
+      "time": "57:51",
+      "part": "",
+      "text": "Yeah yeah yeah yeah for sure for sure so i think i'm gonna go there next i haven't eaten today i've been on a diet so i'm gonna go and have some chicken some protein but then go buy some super noodles for later yeah yeah but enjoy your shopping spree in malaysia."
+    }
+  ]
+}
 ];
