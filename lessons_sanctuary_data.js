@@ -22599,5 +22599,2521 @@ window.SANCTUARY_LESSONS = [
       "body": "Try connecting Anki to an AI assistant while watching anime. Report back: did it help you stay motivated? Try 'I'd put my money on…' in your answer."
     }
   ]
+},
+/*L7*/ {
+ "id": "lesson-07",
+ "shortTitle": "The Zelda Movie, Office Games & Final Fantasy X",
+ "duration": "51.8 min",
+ "LESSON_CONFIG": {
+  "studentName": "Wei Jing",
+  "lessonNumber": "Lesson 07",
+  "lessonDate": "December 23, 2026",
+  "lessonSubtitle": "The Zelda Movie • Adaptations • Office Life • Temples, Pilgrimages & Your 2027 Playlist",
+  "l1FlagAndLabel": "🇨🇳 中文释义:",
+  "heroHeadingHtml": "Merry Christmas, Wei Jing! 🎄 — <span class=\"text-autumn-700 italic font-semibold\">Lesson 07<\/span> (Dec 23) Sanctuary &amp; Full Transcript",
+  "heroIntroText": "Here is your tidied transcript from our Christmas lesson: the Zelda movie, good and bad adaptations, office life, Mario Kart champagne, the temples of Ocarina of Time, and why Final Fantasy X should be next. 42 words and expressions are highlighted, and the parts where the note-taker suddenly switched language have been put back into English.",
+  "defaultSpotlightKey": "adaptation"
+ },
+ "VOCAB_DB": {
+  "art-direction": {
+   "word": "art direction",
+   "ipa": "/ˈɑːt daɪˌrek.ʃən/",
+   "pos": "noun",
+   "level": "B2",
+   "time": "00:06",
+   "turnId": "turn-3",
+   "cat": "entertainment",
+   "def": "The visual style chosen for a film or game.",
+   "quote": "Louie (00:06): \"…Okay, I'm sorry. And what do you think about the art direction?…\"",
+   "l1": "美术风格 / 艺术指导"
+  },
+  "gloomy": {
+   "word": "gloomy",
+   "ipa": "/ˈɡluː.mi/",
+   "pos": "adjective",
+   "level": "B2",
+   "time": "00:36",
+   "turnId": "turn-6",
+   "cat": "entertainment",
+   "def": "Dark and a little sad.",
+   "quote": "Wei Jing (00:36): \"…My first impression is that the scenery looked really gloomy. I think it matches with the darkness in Hyrule, if that's…\"",
+   "l1": "阴沉的；昏暗的"
+  },
+  "vibe": {
+   "word": "vibe",
+   "ipa": "/vaɪb/",
+   "pos": "noun",
+   "level": "B2",
+   "time": "00:36",
+   "turnId": "turn-6",
+   "cat": "everyday",
+   "def": "The feeling a place or thing gives you.",
+   "quote": "Wei Jing (00:36): \"…n. It's not really a cheerful... It doesn't give a cheerful vibe.…\"",
+   "l1": "氛围；感觉"
+  },
+  "live-action": {
+   "word": "live action",
+   "ipa": "/ˌlaɪv ˈæk.ʃən/",
+   "pos": "noun",
+   "level": "B2",
+   "time": "01:01",
+   "turnId": "turn-7",
+   "cat": "entertainment",
+   "def": "Made with real actors, not animation.",
+   "quote": "Louie (01:01): \"…y Zelda has a very different cartoon feel. Yes. But this is live action?…\"",
+   "l1": "真人版"
+  },
+  "wary": {
+   "word": "wary",
+   "ipa": "/ˈweə.ri/",
+   "pos": "adjective",
+   "level": "C1",
+   "time": "01:56",
+   "turnId": "turn-11",
+   "cat": "everyday",
+   "def": "Careful because you think there may be a problem.",
+   "quote": "Louie (01:56): \"…I'm wary. Very wary. At least Sony have made the movie, so it's okay…\"",
+   "l1": "谨慎的；有戒心的"
+  },
+  "adaptation": {
+   "word": "adaptation",
+   "ipa": "/ˌæd.æpˈteɪ.ʃən/",
+   "pos": "noun",
+   "level": "B2",
+   "time": "02:57",
+   "turnId": "turn-21",
+   "cat": "entertainment",
+   "def": "A film or series made from a book, comic or game.",
+   "quote": "Louie (02:57): \"…I think that is a good adaptation.…\"",
+   "l1": "改编作品"
+  },
+  "turn-out": {
+   "word": "turn out",
+   "ipa": "/tɜːn ˈaʊt/",
+   "pos": "phrasal verb",
+   "level": "B2",
+   "time": "02:29",
+   "turnId": "turn-16",
+   "cat": "everyday",
+   "def": "To end with a particular result. 'They turn out really bad(ly).'",
+   "quote": "Wei Jing (02:29): \"…hose, you know, live action movies from anime, usually they turn out really bad.…\"",
+   "l1": "结果是"
+  },
+  "resemblance": {
+   "word": "resemblance",
+   "ipa": "/rɪˈzem.bləns/",
+   "pos": "noun",
+   "level": "C1",
+   "time": "03:02",
+   "turnId": "turn-22",
+   "cat": "entertainment",
+   "def": "Similarity between two things. 'a close resemblance to the game'",
+   "quote": "Wei Jing (03:02): \"…ng and my brother told me that it's a It has a really close resemblance to the game. It follows the game's plot really well.…\"",
+   "l1": "相似；相像"
+  },
+  "storytelling": {
+   "word": "storytelling",
+   "ipa": "/ˈstɔː.riˌtel.ɪŋ/",
+   "pos": "noun",
+   "level": "B2",
+   "time": "03:02",
+   "turnId": "turn-22",
+   "cat": "entertainment",
+   "def": "The art of telling a story.",
+   "quote": "Wei Jing (03:02): \"…But I was really impressed by their storytelling and my brother told me that it's a It has a really close re…\"",
+   "l1": "叙事；讲故事"
+  },
+  "plot": {
+   "word": "plot",
+   "ipa": "/plɒt/",
+   "pos": "noun",
+   "level": "B1",
+   "time": "03:02",
+   "turnId": "turn-22",
+   "cat": "entertainment",
+   "def": "The events of a story.",
+   "quote": "Wei Jing (03:02): \"…really close resemblance to the game. It follows the game's plot really well.…\"",
+   "l1": "情节"
+  },
+  "cringe": {
+   "word": "cringe",
+   "ipa": "/krɪndʒ/",
+   "pos": "adjective",
+   "level": "C1",
+   "time": "04:58",
+   "turnId": "turn-29",
+   "cat": "everyday",
+   "def": "Slang: so embarrassing that it makes you uncomfortable.",
+   "quote": "Wei Jing (04:58): \"…e I watched was romance dramas. Yeah, stuff like that. Very cringe.…\"",
+   "l1": "尴尬的；让人起鸡皮疙瘩的"
+  },
+  "exposed-to": {
+   "word": "exposed to",
+   "ipa": "/ɪkˈspəʊzd tuː/",
+   "pos": "phrase",
+   "level": "B2",
+   "time": "04:22",
+   "turnId": "turn-28",
+   "cat": "everyday",
+   "def": "Having contact with or experience of something.",
+   "quote": "Louie (04:22): \"…I am I don't really know that many Korean... I'm not exposed to Korean dramas. I think I've seen none. But... I have seen s…\"",
+   "l1": "接触到"
+  },
+  "free-trial": {
+   "word": "free trial",
+   "ipa": "/ˌfriː ˈtraɪəl/",
+   "pos": "noun",
+   "level": "B1",
+   "time": "06:11",
+   "turnId": "turn-38",
+   "cat": "everyday",
+   "def": "Using a service for free for a short time.",
+   "quote": "Louie (06:11): \"…Do they do free trials for HBO? I'm not too sure.…\"",
+   "l1": "免费试用"
+  },
+  "he-should-know-better": {
+   "word": "he should know better",
+   "ipa": "/ʃəd nəʊ ˈbet.ər/",
+   "pos": "idiom",
+   "level": "B2",
+   "time": "07:01",
+   "turnId": "turn-44",
+   "cat": "everyday",
+   "def": "He is old enough not to make this mistake.",
+   "quote": "Louie (07:01): \"…Okay. Okay. Okay. He should know better. He should know better. He's terrible.…\"",
+   "l1": "他应该更懂事"
+  },
+  "competitive": {
+   "word": "competitive",
+   "ipa": "/kəmˈpet.ɪ.tɪv/",
+   "pos": "adjective",
+   "level": "B2",
+   "time": "12:57",
+   "turnId": "turn-77",
+   "cat": "workplace",
+   "def": "Wanting to be better than others.",
+   "quote": "Louie (12:57): \"…s my boss would figure out I've done everything. I was very competitive. It was a good strategy, very good, because all the work is…\"",
+   "l1": "好胜的；有竞争力的"
+  },
+  "work-bestie": {
+   "word": "work bestie",
+   "ipa": "/ˌwɜːk ˈbes.ti/",
+   "pos": "noun",
+   "level": "B2",
+   "time": "15:35",
+   "turnId": "turn-81",
+   "cat": "workplace",
+   "def": "Informal: your best friend at work.",
+   "quote": "Louie (15:35): \"…Okay, so first of all, you need someone you can trust. A work bestie.…\"",
+   "l1": "职场好友"
+  },
+  "tag": {
+   "word": "tag",
+   "ipa": "/tæɡ/",
+   "pos": "noun/verb",
+   "level": "B2",
+   "time": "16:29",
+   "turnId": "turn-86",
+   "cat": "everyday",
+   "def": "A children's chasing game: you touch someone and they are 'it'.",
+   "quote": "Louie (16:29): \"…So you don't tag. You're it? So it's a game, a school game. You play it at s…\"",
+   "l1": "捉人游戏"
+  },
+  "sneak-up-on": {
+   "word": "sneak up on",
+   "ipa": "/sniːk ˈʌp ɒn/",
+   "pos": "phrasal verb",
+   "level": "C1",
+   "time": "17:15",
+   "turnId": "turn-92",
+   "cat": "everyday",
+   "def": "To come near someone quietly to surprise them.",
+   "quote": "Louie (17:15): \"…le you work. Because you don't know when someone's going to Sneak up on you. You're it. You don't know. So when you're going throug…\"",
+   "l1": "悄悄靠近"
+  },
+  "bearable": {
+   "word": "bearable",
+   "ipa": "/ˈbeə.rə.bəl/",
+   "pos": "adjective",
+   "level": "C1",
+   "time": "19:20",
+   "turnId": "turn-110",
+   "cat": "workplace",
+   "def": "Not too difficult to accept. Opposite: unbearable.",
+   "quote": "Louie (19:20): \"…know, it makes fun. We want to do our work, but it makes it bearable.…\"",
+   "l1": "可以忍受的"
+  },
+  "socialize": {
+   "word": "socialize",
+   "ipa": "/ˈsəʊ.ʃəl.aɪz/",
+   "pos": "verb",
+   "level": "B2",
+   "time": "18:27",
+   "turnId": "turn-104",
+   "cat": "everyday",
+   "def": "To spend time with people for fun.",
+   "quote": "Louie (18:27): \"…any other companies in your building? Yes. Yes. Do you ever socialize with anyone?…\"",
+   "l1": "社交"
+  },
+  "candidate": {
+   "word": "candidate",
+   "ipa": "/ˈkæn.dɪ.dət/",
+   "pos": "noun",
+   "level": "B2",
+   "time": "18:03",
+   "turnId": "turn-102",
+   "cat": "workplace",
+   "def": "A person who might be chosen.",
+   "quote": "Louie (18:03): \"…Yeah. Do you have any candidates?…\"",
+   "l1": "候选人"
+  },
+  "drain": {
+   "word": "drain",
+   "ipa": "/dreɪn/",
+   "pos": "verb",
+   "level": "B2",
+   "time": "21:47",
+   "turnId": "turn-125",
+   "cat": "food",
+   "def": "To pour the water away from food.",
+   "quote": "Louie (21:47): \"…as like, why is it so bad? And then I was like, you have to drain it. You have to drain it. Okay, yeah. But I like the cheesy…\"",
+   "l1": "沥干；倒掉水"
+  },
+  "christmas-cheer": {
+   "word": "Christmas cheer",
+   "ipa": "/ˌkrɪs.məs ˈtʃɪər/",
+   "pos": "noun",
+   "level": "B2",
+   "time": "23:28",
+   "turnId": "turn-131",
+   "cat": "everyday",
+   "def": "The happy feeling at Christmas.",
+   "quote": "Louie (23:28): \"…To a shopping mall you know the christmas cheer i don't you have it.…\"",
+   "l1": "圣诞气氛"
+  },
+  "repetitive": {
+   "word": "repetitive",
+   "ipa": "/rɪˈpet.ə.tɪv/",
+   "pos": "adjective",
+   "level": "B2",
+   "time": "26:48",
+   "turnId": "turn-152",
+   "cat": "entertainment",
+   "def": "Boring because the same thing happens again and again.",
+   "quote": "Wei Jing (26:48): \"…Yes, then it became very repetitive. I got bored of it and I played Zelda instead.…\"",
+   "l1": "重复乏味的"
+  },
+  "magnum": {
+   "word": "magnum",
+   "ipa": "/ˈmæɡ.nəm/",
+   "pos": "noun",
+   "level": "C2",
+   "time": "28:48",
+   "turnId": "turn-164",
+   "cat": "food",
+   "def": "A bottle of champagne twice the normal size.",
+   "quote": "Louie (28:48): \"…cally gives the place free champagne. If you win, you get a magnum of champagne. Do you know what a magnum...…\"",
+   "l1": "大瓶（1.5升）香槟"
+  },
+  "give-the-others-a-chance": {
+   "word": "give the others a chance",
+   "ipa": "/ɡɪv ði ˈʌð.əz ə tʃɑːns/",
+   "pos": "phrase",
+   "level": "B1",
+   "time": "31:35",
+   "turnId": "turn-169",
+   "cat": "everyday",
+   "def": "Let other people win or try.",
+   "quote": "Wei Jing (31:35): \"…And, You have to give the others a chance.…\"",
+   "l1": "给别人一个机会"
+  },
+  "terrain": {
+   "word": "terrain",
+   "ipa": "/təˈreɪn/",
+   "pos": "noun",
+   "level": "C1",
+   "time": "32:55",
+   "turnId": "turn-180",
+   "cat": "entertainment",
+   "def": "The land in a place or game.",
+   "quote": "Wei Jing (32:55): \"…ith Rock Smash, you can get the blocks. You can destroy the terrain and you get blocks of the grass. Two blocks of grass and so…\"",
+   "l1": "地形"
+  },
+  "carefree": {
+   "word": "carefree",
+   "ipa": "/ˈkeə.friː/",
+   "pos": "adjective",
+   "level": "C1",
+   "time": "33:25",
+   "turnId": "turn-182",
+   "cat": "everyday",
+   "def": "Without worries. A lovely word for a cosy game.",
+   "quote": "Wei Jing (33:25): \"…It's a really carefree game You can play it anytime. It's not heavy.…\"",
+   "l1": "无忧无虑的"
+  },
+  "disguised-as": {
+   "word": "disguised as",
+   "ipa": "/dɪsˈɡaɪzd æz/",
+   "pos": "phrase",
+   "level": "C1",
+   "time": "33:43",
+   "turnId": "turn-186",
+   "cat": "entertainment",
+   "def": "Made to look like something else.",
+   "quote": "Wei Jing (33:43): \"…ty, the lens that you can see through the wall. The door is disguised as a wall. I got really impressed that it came out in the 90s.…\"",
+   "l1": "伪装成"
+  },
+  "struggle": {
+   "word": "struggle",
+   "ipa": "/ˈstrʌɡ.əl/",
+   "pos": "verb",
+   "level": "B2",
+   "time": "34:42",
+   "turnId": "turn-191",
+   "cat": "everyday",
+   "def": "To find something very difficult.",
+   "quote": "Louie (34:42): \"…Yes. We struggled a lot on the... We played it at home, we both played it at…\"",
+   "l1": "吃力；挣扎"
+  },
+  "roam-around": {
+   "word": "roam around",
+   "ipa": "/rəʊm əˈraʊnd/",
+   "pos": "phrasal verb",
+   "level": "C1",
+   "time": "35:52",
+   "turnId": "turn-199",
+   "cat": "entertainment",
+   "def": "To move around freely with no fixed plan.",
+   "quote": "Louie (35:52): \"…beasts. So in Breath of the Wild, you have the beasts that roam around, right? The elephants, Do you prefer the beasts or the temp…\"",
+   "l1": "四处游荡"
+  },
+  "dungeon": {
+   "word": "dungeon",
+   "ipa": "/ˈdʌn.dʒən/",
+   "pos": "noun",
+   "level": "C1",
+   "time": "36:33",
+   "turnId": "turn-203",
+   "cat": "entertainment",
+   "def": "In games: a closed area full of enemies and puzzles.",
+   "quote": "Louie (36:33): \"…When I finished them, I was like, that was not a dungeon. Please don't tell me that was a dungeon. Because Ocarina o…\"",
+   "l1": "地牢；迷宫"
+  },
+  "imprinted": {
+   "word": "imprinted",
+   "ipa": "/ɪmˈprɪn.tɪd/",
+   "pos": "verb",
+   "level": "C2",
+   "time": "36:33",
+   "turnId": "turn-203",
+   "cat": "everyday",
+   "def": "Fixed permanently in your mind.",
+   "quote": "Louie (36:33): \"…a game like it, right? There was nothing like it. So it has imprinted onto me what a dungeon should be. The Fire Temple is very c…\"",
+   "l1": "深深印在脑海"
+  },
+  "remake": {
+   "word": "remake",
+   "ipa": "/ˈriː.meɪk/",
+   "pos": "noun",
+   "level": "B2",
+   "time": "34:37",
+   "turnId": "turn-190",
+   "cat": "entertainment",
+   "def": "A new version of an old film or game.",
+   "quote": "Wei Jing (34:37): \"…Yeah the water... But I think they made it easier in the remake.…\"",
+   "l1": "重制版"
+  },
+  "wrap-up": {
+   "word": "wrap up",
+   "ipa": "/ræp ˈʌp/",
+   "pos": "phrasal verb",
+   "level": "B2",
+   "time": "41:59",
+   "turnId": "turn-235",
+   "cat": "workplace",
+   "def": "To finish something completely.",
+   "quote": "Louie (41:59): \"…ad moved to the Caribbean anyway. I had nothing to do I was wrapping up my business and I was about to start my next project and so…\"",
+   "l1": "收尾；完成"
+  },
+  "bite-sized": {
+   "word": "bite-sized",
+   "ipa": "/ˈbaɪt.saɪzd/",
+   "pos": "adjective",
+   "level": "C1",
+   "time": "44:17",
+   "turnId": "turn-239",
+   "cat": "everyday",
+   "def": "In small, easy pieces.",
+   "quote": "Louie (44:17): \"…ow. As you know, Persona is split into days, you know? Play bite-sized.…\"",
+   "l1": "小份的；碎片化的"
+  },
+  "side-quest": {
+   "word": "side quest",
+   "ipa": "/ˈsaɪd kwest/",
+   "pos": "noun",
+   "level": "C1",
+   "time": "45:18",
+   "turnId": "turn-245",
+   "cat": "entertainment",
+   "def": "A small extra mission. Also used about real life!",
+   "quote": "Wei Jing (45:18): \"…Time. After that I think I will move on. Pokopia is like a side quest, because you can play a little bit every day. I think I wil…\"",
+   "l1": "支线任务"
+  },
+  "pilgrimage": {
+   "word": "pilgrimage",
+   "ipa": "/ˈpɪl.ɡrɪ.mɪdʒ/",
+   "pos": "noun",
+   "level": "C1",
+   "time": "46:08",
+   "turnId": "turn-248",
+   "cat": "travel",
+   "def": "A long journey to a holy or special place.",
+   "quote": "Louie (46:08): \"…But... It's magical. It's true. Because do you know what a pilgrimage is?…\"",
+   "l1": "朝圣之旅"
+  },
+  "open-up": {
+   "word": "open up",
+   "ipa": "/ˌəʊ.pən ˈʌp/",
+   "pos": "phrasal verb",
+   "level": "B2",
+   "time": "46:30",
+   "turnId": "turn-250",
+   "cat": "everyday",
+   "def": "To start talking about your feelings.",
+   "quote": "Louie (46:30): \"…itics, the people. Slowly the people that are in your party open up. Octopath comes nowhere near.…\"",
+   "l1": "敞开心扉"
+  },
+  "nowhere-near": {
+   "word": "nowhere near",
+   "ipa": "/ˈnəʊ.weə nɪər/",
+   "pos": "phrase",
+   "level": "C1",
+   "time": "46:30",
+   "turnId": "turn-250",
+   "cat": "everyday",
+   "def": "Not even close to.",
+   "quote": "Louie (46:30): \"…y the people that are in your party open up. Octopath comes nowhere near.…\"",
+   "l1": "远远不及"
+  },
+  "turn-based": {
+   "word": "turn-based",
+   "ipa": "/ˈtɜːn beɪst/",
+   "pos": "adjective",
+   "level": "C1",
+   "time": "47:32",
+   "turnId": "turn-252",
+   "cat": "entertainment",
+   "def": "Players act one after another.",
+   "quote": "Louie (47:32): \"…Yeah, turn-based RPG, but the battle system is superior. Absolutely superior…\"",
+   "l1": "回合制的"
+  },
+  "continuation": {
+   "word": "continuation",
+   "ipa": "/kənˌtɪn.juˈeɪ.ʃən/",
+   "pos": "noun",
+   "level": "C1",
+   "time": "48:51",
+   "turnId": "turn-260",
+   "cat": "entertainment",
+   "def": "Something that follows on from what came before.",
+   "quote": "Louie (48:51): \"…y bad naming. It's very bad. Yeah, because you think it's a continuation of the story. But it's not. It's just every single one has…\"",
+   "l1": "延续；续作"
+  }
+ },
+ "TRANSCRIPT_TURNS": [
+  {
+   "id": "turn-1",
+   "chapterId": "chap-1",
+   "chapterTitle": "Chapter I • The Zelda Movie: Gloomy or Great?",
+   "speaker": "Louie",
+   "time": "00:00",
+   "html": "Yeah. Did you get kicked off as well?"
+  },
+  {
+   "id": "turn-2",
+   "speaker": "Wei Jing",
+   "time": "00:03",
+   "html": "No, I rejoin."
+  },
+  {
+   "id": "turn-3",
+   "speaker": "Louie",
+   "time": "00:06",
+   "html": "Okay, I'm sorry. And what do you think about the <span class=\"vocab-mark\" data-vkey=\"art-direction\" onclick=\"inspectVocab('art-direction')\">art direction<\/span>?"
+  },
+  {
+   "id": "turn-4",
+   "speaker": "Wei Jing",
+   "time": "00:13",
+   "html": "I think it's pretty good. Yeah, the cinematics look beautiful."
+  },
+  {
+   "id": "turn-5",
+   "speaker": "Louie",
+   "time": "00:20",
+   "html": "Would you, do you think they chose the right direction?"
+  },
+  {
+   "id": "turn-6",
+   "speaker": "Wei Jing",
+   "time": "00:36",
+   "html": "My first impression is that the scenery looked really <span class=\"vocab-mark\" data-vkey=\"gloomy\" onclick=\"inspectVocab('gloomy')\">gloomy<\/span>. I think it matches with the darkness in Hyrule, if that's what you mean. It's not really a cheerful... It doesn't give a cheerful <span class=\"vocab-mark\" data-vkey=\"vibe\" onclick=\"inspectVocab('vibe')\">vibe<\/span>."
+  },
+  {
+   "id": "turn-7",
+   "speaker": "Louie",
+   "time": "01:01",
+   "html": "True. Yeah, true. I'm just a bit concerned because... How can I say? Zelda has a unique look. A Studio Ghibli look. Every Zelda has a very different cartoon feel. Yes. But this is <span class=\"vocab-mark\" data-vkey=\"live-action\" onclick=\"inspectVocab('live-action')\">live action<\/span>?"
+  },
+  {
+   "id": "turn-8",
+   "speaker": "Wei Jing",
+   "time": "01:24",
+   "html": "Yeah."
+  },
+  {
+   "id": "turn-9",
+   "speaker": "Louie",
+   "time": "01:26",
+   "html": "And the biggest worry I had is that I don't think they have enough time. In the movie."
+  },
+  {
+   "id": "turn-10",
+   "speaker": "Wei Jing",
+   "time": "01:36",
+   "html": "Yes, from the trailer I see they mix all the timelines, from what I can tell. I think they have the Triforce, and I think the timeline is..."
+  },
+  {
+   "id": "turn-11",
+   "speaker": "Louie",
+   "time": "01:56",
+   "html": "I'm <span class=\"vocab-mark\" data-vkey=\"wary\" onclick=\"inspectVocab('wary')\">wary<\/span>. Very wary. At least Sony have made the movie, so it's okay."
+  },
+  {
+   "id": "turn-12",
+   "speaker": "Wei Jing",
+   "time": "02:04",
+   "html": "Yes. If it's Disney..."
+  },
+  {
+   "id": "turn-13",
+   "speaker": "Louie",
+   "time": "02:14",
+   "html": "And When did you find out about it? Did you know?"
+  },
+  {
+   "id": "turn-14",
+   "speaker": "Wei Jing",
+   "time": "02:19",
+   "html": "A few days ago I saw the trailer on social media."
+  },
+  {
+   "id": "turn-15",
+   "speaker": "Louie",
+   "time": "02:26",
+   "html": "I saw it yesterday. Sorry, yesterday."
+  },
+  {
+   "id": "turn-16",
+   "speaker": "Wei Jing",
+   "time": "02:29",
+   "html": "But usually I wouldn't place much hopes on <span class=\"vocab-mark\" data-vkey=\"live-action\" onclick=\"inspectVocab('live-action')\">live action<\/span> movies, especially Those, you know, live action movies from anime, usually they <span class=\"vocab-mark\" data-vkey=\"turn-out\" onclick=\"inspectVocab('turn-out')\">turn out<\/span> really bad."
+  },
+  {
+   "id": "turn-17",
+   "speaker": "Louie",
+   "time": "02:45",
+   "html": "I would prefer if it was a TV series."
+  },
+  {
+   "id": "turn-18",
+   "speaker": "Wei Jing",
+   "time": "02:48",
+   "html": "Yes."
+  },
+  {
+   "id": "turn-19",
+   "chapterId": "chap-2",
+   "chapterTitle": "Chapter II • Adaptations, K-Dramas & Horror",
+   "speaker": "Louie",
+   "time": "02:50",
+   "html": "Have you seen Fallout?"
+  },
+  {
+   "id": "turn-20",
+   "speaker": "Wei Jing",
+   "time": "02:55",
+   "html": "Yes. Yes Yes, that was really good."
+  },
+  {
+   "id": "turn-21",
+   "speaker": "Louie",
+   "time": "02:57",
+   "html": "I think that is a good <span class=\"vocab-mark\" data-vkey=\"adaptation\" onclick=\"inspectVocab('adaptation')\">adaptation<\/span>."
+  },
+  {
+   "id": "turn-22",
+   "speaker": "Wei Jing",
+   "time": "03:02",
+   "html": "I have never played Fallout before <span class=\"asr-fix-pill\" title=\"Note-taker mishearing\">✨ Fixed <span class=\"text-stone-400\">(note-taker wrote: \"I have never played 4W before\")<\/span><\/span> But I was really impressed by their <span class=\"vocab-mark\" data-vkey=\"storytelling\" onclick=\"inspectVocab('storytelling')\">storytelling<\/span> and my brother told me that it's a It has a really close <span class=\"vocab-mark\" data-vkey=\"resemblance\" onclick=\"inspectVocab('resemblance')\">resemblance<\/span> to the game. It follows the game's <span class=\"vocab-mark\" data-vkey=\"plot\" onclick=\"inspectVocab('plot')\">plot<\/span> really well."
+  },
+  {
+   "id": "turn-23",
+   "speaker": "Louie",
+   "time": "03:19",
+   "html": "Yes. I agree. I agree. I like Fallout. I like the Fallout TV show more than the game. Okay. I think it's a great TV show."
+  },
+  {
+   "id": "turn-24",
+   "speaker": "Louie",
+   "time": "03:38",
+   "html": "And so what is your favorite <span class=\"vocab-mark\" data-vkey=\"adaptation\" onclick=\"inspectVocab('adaptation')\">adaptation<\/span>?"
+  },
+  {
+   "id": "turn-25",
+   "speaker": "Wei Jing",
+   "time": "03:46",
+   "html": "To TV show."
+  },
+  {
+   "id": "turn-26",
+   "speaker": "Louie",
+   "time": "03:47",
+   "html": "Yes, the TV show to movie. What do you think has been a very good <span class=\"vocab-mark\" data-vkey=\"adaptation\" onclick=\"inspectVocab('adaptation')\">adaptation<\/span>?"
+  },
+  {
+   "id": "turn-27",
+   "speaker": "Wei Jing",
+   "time": "03:57",
+   "html": "Usually it was bad. There was once There was a Korean drama that was adapted from That's it. It was a romance TV series but it came out really well. But it's a Korean drama, I don't think you watch it. Yeah, but I really enjoyed it."
+  },
+  {
+   "id": "turn-28",
+   "speaker": "Louie",
+   "time": "04:22",
+   "html": "I am I don't really know that many Korean... I'm not <span class=\"vocab-mark\" data-vkey=\"exposed-to\" onclick=\"inspectVocab('exposed-to')\">exposed to<\/span> Korean dramas. I think I've seen none. But... I have seen some Korean TV programs, obviously Squid Games, obviously. But then... Parasite, I'm sure we talked before about it. But what would you recommend as a Korean drama? What would you recommend?"
+  },
+  {
+   "id": "turn-29",
+   "speaker": "Wei Jing",
+   "time": "04:58",
+   "html": "Korean drama to you.  Bye. It's the only thing I would recommend you cover in drama because the... The one I watched was romance dramas. Yeah, stuff like that. Very <span class=\"vocab-mark\" data-vkey=\"cringe\" onclick=\"inspectVocab('cringe')\">cringe<\/span>."
+  },
+  {
+   "id": "turn-30",
+   "speaker": "Louie",
+   "time": "05:31",
+   "html": "Horror movies."
+  },
+  {
+   "id": "turn-31",
+   "speaker": "Wei Jing",
+   "time": "05:33",
+   "html": "I don't... I generally don't watch horror movies. I cannot take horror stuff. I cannot take horror elements. My heart is too weak."
+  },
+  {
+   "id": "turn-32",
+   "chapterId": "chap-3",
+   "chapterTitle": "Chapter III • HBO, Disney Plus & Brothers",
+   "speaker": "Louie",
+   "time": "05:43",
+   "html": "Fair enough. I don't mean to not watch horror, but I just started to watch classic horror movies. Just started to watch classic horror movies. Okay. Harry Potter is coming out in two days."
+  },
+  {
+   "id": "turn-33",
+   "speaker": "Wei Jing",
+   "time": "05:58",
+   "html": "Yes."
+  },
+  {
+   "id": "turn-34",
+   "speaker": "Louie",
+   "time": "05:59",
+   "html": "Is it?"
+  },
+  {
+   "id": "turn-35",
+   "speaker": "Wei Jing",
+   "time": "06:01",
+   "html": "It on HBO?"
+  },
+  {
+   "id": "turn-36",
+   "speaker": "Louie",
+   "time": "06:04",
+   "html": "It's on HBO."
+  },
+  {
+   "id": "turn-37",
+   "speaker": "Wei Jing",
+   "time": "06:05",
+   "html": "I see. I don't have HBO subscription."
+  },
+  {
+   "id": "turn-38",
+   "speaker": "Louie",
+   "time": "06:11",
+   "html": "Do they do <span class=\"vocab-mark\" data-vkey=\"free-trial\" onclick=\"inspectVocab('free-trial')\">free trials<\/span> for HBO? I'm not too sure."
+  },
+  {
+   "id": "turn-39",
+   "speaker": "Wei Jing",
+   "time": "06:16",
+   "html": "I'm not sure."
+  },
+  {
+   "id": "turn-40",
+   "speaker": "Louie",
+   "time": "06:20",
+   "html": "Would it stop you?"
+  },
+  {
+   "id": "turn-41",
+   "speaker": "Wei Jing",
+   "time": "06:24",
+   "html": "No. I think I will give it a try. I will subscribe and take a look. Yeah."
+  },
+  {
+   "id": "turn-42",
+   "speaker": "Louie",
+   "time": "06:31",
+   "html": "I think I will use my sister's account."
+  },
+  {
+   "id": "turn-43",
+   "speaker": "Wei Jing",
+   "time": "06:34",
+   "html": "I see, because my brother just subscribed to Disney Plus. I don't know why he subscribed to Disney Plus. There aren't many titles to watch on Disney Plus. But he said he wants to watch Ahsoka, so okay, fine."
+  },
+  {
+   "id": "turn-44",
+   "speaker": "Louie",
+   "time": "07:01",
+   "html": "Okay. Okay. Okay. <span class=\"vocab-mark\" data-vkey=\"he-should-know-better\" onclick=\"inspectVocab('he-should-know-better')\">He should know better<\/span>. He should know better. He's terrible."
+  },
+  {
+   "id": "turn-45",
+   "speaker": "Louie",
+   "time": "07:10",
+   "html": "In England, previously, if you signed up for Disney, you would get HBO."
+  },
+  {
+   "id": "turn-46",
+   "speaker": "Wei Jing",
+   "time": "07:21",
+   "html": "That's."
+  },
+  {
+   "id": "turn-47",
+   "speaker": "Louie",
+   "time": "07:23",
+   "html": "<em class=\"text-stone-500\">(A short part of our conversation is not included here.)<\/em>"
+  },
+  {
+   "id": "turn-48",
+   "chapterId": "chap-4",
+   "chapterTitle": "Chapter IV • Work, Buses & Being Early",
+   "speaker": "Wei Jing",
+   "time": "09:31",
+   "html": "I still need to work tomorrow."
+  },
+  {
+   "id": "turn-49",
+   "speaker": "Louie",
+   "time": "09:39",
+   "html": "And What time do you finish work tomorrow?"
+  },
+  {
+   "id": "turn-50",
+   "speaker": "Wei Jing",
+   "time": "09:43",
+   "html": "Tomorrow I can go off earlier at 4pm The end."
+  },
+  {
+   "id": "turn-51",
+   "speaker": "Louie",
+   "time": "09:48",
+   "html": "Okay, what time do you normally finish? Thanks. Okay. That's okay. What time do you start, if I may ask?"
+  },
+  {
+   "id": "turn-52",
+   "speaker": "Wei Jing",
+   "time": "09:57",
+   "html": "Online Around nine. Around 9. Usually it will be later, a bit later."
+  },
+  {
+   "id": "turn-53",
+   "speaker": "Louie",
+   "time": "10:10",
+   "html": "I'm"
+  },
+  {
+   "id": "turn-54",
+   "speaker": "Wei Jing",
+   "time": "10:11",
+   "html": "Not the latest."
+  },
+  {
+   "id": "turn-55",
+   "speaker": "Louie",
+   "time": "10:16",
+   "html": "When I worked for someone else, I was so scared to be late, I would come to work an hour early."
+  },
+  {
+   "id": "turn-56",
+   "speaker": "Wei Jing",
+   "time": "10:25",
+   "html": "No way I'm going to work an hour earlier, no way. No."
+  },
+  {
+   "id": "turn-57",
+   "speaker": "Louie",
+   "time": "10:30",
+   "html": "Way. Sometimes I would sleep at work. To make sure if I because I used to in London we work from I used to work from about 7:30 to 11 o'clock at night. And if we had to work later."
+  },
+  {
+   "id": "turn-58",
+   "speaker": "Wei Jing",
+   "time": "10:57",
+   "html": "My god, that's tough."
+  },
+  {
+   "id": "turn-59",
+   "speaker": "Louie",
+   "time": "11:00",
+   "html": "Yeah, it was okay. It's okay now. It's over. But I like it because When I used to do that, I used to read all the work."
+  },
+  {
+   "id": "turn-60",
+   "speaker": "Wei Jing",
+   "time": "11:08",
+   "html": "My god."
+  },
+  {
+   "id": "turn-61",
+   "speaker": "Louie",
+   "time": "11:17",
+   "html": "So there's nothing to do so I would learn everything. I just work. But yeah... Yeah. And how do you get to work?"
+  },
+  {
+   "id": "turn-62",
+   "speaker": "Wei Jing",
+   "time": "11:27",
+   "html": "I take the bus."
+  },
+  {
+   "id": "turn-63",
+   "speaker": "Louie",
+   "time": "11:30",
+   "html": "Do you like getting the bus?"
+  },
+  {
+   "id": "turn-64",
+   "speaker": "Wei Jing",
+   "time": "11:33",
+   "html": "I have no other choice. I don't have a car."
+  },
+  {
+   "id": "turn-65",
+   "speaker": "Louie",
+   "time": "11:37",
+   "html": "How far away is your work."
+  },
+  {
+   "id": "turn-66",
+   "speaker": "Wei Jing",
+   "time": "11:41",
+   "html": "Quite close. So it takes around 20 minutes. By bus."
+  },
+  {
+   "id": "turn-67",
+   "speaker": "Louie",
+   "time": "11:45",
+   "html": "Okay, 20 minutes by bus. Okay. And what do you do on the bus?"
+  },
+  {
+   "id": "turn-68",
+   "speaker": "Wei Jing",
+   "time": "11:54",
+   "html": "On my cell phone."
+  },
+  {
+   "id": "turn-69",
+   "speaker": "Louie",
+   "time": "11:56",
+   "html": "OK OK Yeah  Yeah. On the bus, I do not use my phone. I don't like to use my phone on the bus. I like to look out the window."
+  },
+  {
+   "id": "turn-70",
+   "speaker": "Wei Jing",
+   "time": "12:09",
+   "html": "I see."
+  },
+  {
+   "id": "turn-71",
+   "speaker": "Louie",
+   "time": "12:11",
+   "html": "Interesting. And will you do anything special tomorrow? Do you have anything... ‫ It's the end of the year."
+  },
+  {
+   "id": "turn-72",
+   "speaker": "Wei Jing",
+   "time": "12:23",
+   "html": "Not really."
+  },
+  {
+   "id": "turn-73",
+   "speaker": "Louie",
+   "time": "12:29",
+   "html": "Okay."
+  },
+  {
+   "id": "turn-74",
+   "speaker": "Wei Jing",
+   "time": "12:35",
+   "html": "Have one day holiday on 25th. Then I'll have to work on Monday."
+  },
+  {
+   "id": "turn-75",
+   "speaker": "Louie",
+   "time": "12:41",
+   "html": "Fair enough, because Christmas is not like in Vietnam, there is no Christmas. So it's good that you have one day off. It's good In England, what I would do is, I would work so hard."
+  },
+  {
+   "id": "turn-76",
+   "speaker": "Wei Jing",
+   "time": "12:49",
+   "html": "That you have one day off."
+  },
+  {
+   "id": "turn-77",
+   "speaker": "Louie",
+   "time": "12:57",
+   "html": "Say a project, a new project's coming, I would do all my work before the project started. All of it. I'd worked so hard. And then the project starts. So when my boss goes, \"Hey Lewis, can you get me that? I need this by six o'clock.\" I'm like, \"Yes, I'll try.\" But I've already done it. And slowly what happens is my boss would figure out I've done everything. I was very <span class=\"vocab-mark\" data-vkey=\"competitive\" onclick=\"inspectVocab('competitive')\">competitive<\/span>. It was a good strategy, very good, because all the work is done and I look very competent against my co-workers. Because they would go out in the evenings before the project and have a social life. But then now I can be relaxed with the boss."
+  },
+  {
+   "id": "turn-78",
+   "speaker": "Wei Jing",
+   "time": "14:26",
+   "html": "Yes."
+  },
+  {
+   "id": "turn-79",
+   "speaker": "Louie",
+   "time": "14:28",
+   "html": "<em class=\"text-stone-500\">(A short part of our conversation is not included here.)<\/em>"
+  },
+  {
+   "id": "turn-80",
+   "chapterId": "chap-5",
+   "chapterTitle": "Chapter V • Office Games & Work Besties",
+   "speaker": "Wei Jing",
+   "time": "15:32",
+   "html": "Like how? How to play office games?"
+  },
+  {
+   "id": "turn-81",
+   "speaker": "Louie",
+   "time": "15:35",
+   "html": "Okay, so first of all, you need someone you can trust. A <span class=\"vocab-mark\" data-vkey=\"work-bestie\" onclick=\"inspectVocab('work-bestie')\">work bestie<\/span>."
+  },
+  {
+   "id": "turn-82",
+   "speaker": "Louie",
+   "time": "15:41",
+   "html": "<em class=\"text-stone-500\">(A short part of our conversation is not included here.)<\/em>"
+  },
+  {
+   "id": "turn-83",
+   "speaker": "Wei Jing",
+   "time": "16:05",
+   "html": "Yes."
+  },
+  {
+   "id": "turn-84",
+   "speaker": "Louie",
+   "time": "16:06",
+   "html": "It's difficult, I know. It's difficult. Yeah. Who you can trust. And then what I do in England is my <span class=\"vocab-mark\" data-vkey=\"work-bestie\" onclick=\"inspectVocab('work-bestie')\">work bestie<\/span> What would we do? We would play games. So for example, you play 'it' Do you know it?"
+  },
+  {
+   "id": "turn-85",
+   "speaker": "Wei Jing",
+   "time": "16:28",
+   "html": "No."
+  },
+  {
+   "id": "turn-86",
+   "speaker": "Louie",
+   "time": "16:29",
+   "html": "So you don't <span class=\"vocab-mark\" data-vkey=\"tag\" onclick=\"inspectVocab('tag')\">tag<\/span>. You're it? So it's a game, a school game. You play it at school and you chase each other. And you tap the person."
+  },
+  {
+   "id": "turn-87",
+   "speaker": "Wei Jing",
+   "time": "16:42",
+   "html": "Okay. Okay."
+  },
+  {
+   "id": "turn-88",
+   "speaker": "Louie",
+   "time": "16:45",
+   "html": "But at work we used to play off the floor it. Off the floor. So you can only <span class=\"vocab-mark\" data-vkey=\"tag\" onclick=\"inspectVocab('tag')\">tag<\/span> someone if they're on the floor standing, sitting or standing on the floor, right? But if they're off the floor, they're not touching the floor, you can't tag them."
+  },
+  {
+   "id": "turn-89",
+   "speaker": "Wei Jing",
+   "time": "17:02",
+   "html": "Next slide."
+  },
+  {
+   "id": "turn-90",
+   "speaker": "Louie",
+   "time": "17:04",
+   "html": "No, so they're sitting on a printer. If they're sitting on a chair, not touching the floor. If they're in the air."
+  },
+  {
+   "id": "turn-91",
+   "speaker": "Wei Jing",
+   "time": "17:14",
+   "html": "But."
+  },
+  {
+   "id": "turn-92",
+   "speaker": "Louie",
+   "time": "17:15",
+   "html": "Why it's fun is you can play it while you work. Because you don't know when someone's going to <span class=\"vocab-mark\" data-vkey=\"sneak-up-on\" onclick=\"inspectVocab('sneak-up-on')\">Sneak up on<\/span> you. You're it. You don't know. So when you're going through the office, it's funny because maybe you're it and your friend is walking with the boss and you go, can't react, right?"
+  },
+  {
+   "id": "turn-93",
+   "speaker": "Wei Jing",
+   "time": "17:36",
+   "html": "He."
+  },
+  {
+   "id": "turn-94",
+   "speaker": "Louie",
+   "time": "17:38",
+   "html": "Because he has to be professional. He or she has to be professional. And so they're like, pants."
+  },
+  {
+   "id": "turn-95",
+   "speaker": "Wei Jing",
+   "time": "17:43",
+   "html": "I'm in my boss."
+  },
+  {
+   "id": "turn-96",
+   "speaker": "Louie",
+   "time": "17:45",
+   "html": "I can't do it because I work with the Yeah. So we would play games like that. Office games."
+  },
+  {
+   "id": "turn-97",
+   "speaker": "Wei Jing",
+   "time": "17:52",
+   "html": "Okay."
+  },
+  {
+   "id": "turn-98",
+   "speaker": "Louie",
+   "time": "17:54",
+   "html": "Have you ever played an office game?"
+  },
+  {
+   "id": "turn-99",
+   "speaker": "Wei Jing",
+   "time": "17:56",
+   "html": "No."
+  },
+  {
+   "id": "turn-100",
+   "speaker": "Louie",
+   "time": "18:00",
+   "html": "You need a new <span class=\"vocab-mark\" data-vkey=\"work-bestie\" onclick=\"inspectVocab('work-bestie')\">work bestie<\/span>."
+  },
+  {
+   "id": "turn-101",
+   "speaker": "Wei Jing",
+   "time": "18:02",
+   "html": "Yeah. Yeah."
+  },
+  {
+   "id": "turn-102",
+   "speaker": "Louie",
+   "time": "18:03",
+   "html": "Yeah. Do you have any <span class=\"vocab-mark\" data-vkey=\"candidate\" onclick=\"inspectVocab('candidate')\">candidates<\/span>?"
+  },
+  {
+   "id": "turn-103",
+   "speaker": "Wei Jing",
+   "time": "18:07",
+   "html": "No. Usually, there are only four persons that I talk to in the office. There are only three girls in the office. I usually talk to them. And all three of them are very busy."
+  },
+  {
+   "id": "turn-104",
+   "speaker": "Louie",
+   "time": "18:27",
+   "html": "Fair enough. That's a shame. Are there any other companies in your building? Yes. Yes. Do you ever <span class=\"vocab-mark\" data-vkey=\"socialize\" onclick=\"inspectVocab('socialize')\">socialize<\/span> with anyone?"
+  },
+  {
+   "id": "turn-105",
+   "speaker": "Wei Jing",
+   "time": "18:41",
+   "html": "From outside the company? No, Yes, I'm allowed to but I didn't really have the chance to meet them."
+  },
+  {
+   "id": "turn-106",
+   "speaker": "Louie",
+   "time": "18:46",
+   "html": "No. Are you allowed to? In England, it's very common. It's very common to <span class=\"vocab-mark\" data-vkey=\"socialize\" onclick=\"inspectVocab('socialize')\">socialize<\/span> with people even if they're in a different company. We would go out and have coffee, We would talk, invite them to the office and go to their Okay."
+  },
+  {
+   "id": "turn-107",
+   "speaker": "Wei Jing",
+   "time": "19:10",
+   "html": "Office."
+  },
+  {
+   "id": "turn-108",
+   "speaker": "Louie",
+   "time": "19:13",
+   "html": "And when we become friends, we will play games office to office."
+  },
+  {
+   "id": "turn-109",
+   "speaker": "Wei Jing",
+   "time": "19:19",
+   "html": "I see."
+  },
+  {
+   "id": "turn-110",
+   "speaker": "Louie",
+   "time": "19:20",
+   "html": "Yeah. Because, you know, it makes fun. We want to do our work, but it makes it <span class=\"vocab-mark\" data-vkey=\"bearable\" onclick=\"inspectVocab('bearable')\">bearable<\/span>."
+  },
+  {
+   "id": "turn-111",
+   "speaker": "Wei Jing",
+   "time": "19:28",
+   "html": "Yes."
+  },
+  {
+   "id": "turn-112",
+   "speaker": "Louie",
+   "time": "19:29",
+   "html": "<em class=\"text-stone-500\">(A short part of our conversation is not included here.)<\/em>"
+  },
+  {
+   "id": "turn-113",
+   "chapterId": "chap-6",
+   "chapterTitle": "Chapter VI • Noodles, Pizza & Christmas Cheer",
+   "speaker": "Louie",
+   "time": "20:26",
+   "html": "And how are you doing in Singapore? I know you're a very busy person, but are you enjoying Singapore?"
+  },
+  {
+   "id": "turn-114",
+   "speaker": "Wei Jing",
+   "time": "20:33",
+   "html": "Yeah, I enjoy Singapore. I like my job. Yeah."
+  },
+  {
+   "id": "turn-115",
+   "speaker": "Louie",
+   "time": "20:38",
+   "html": "But socially, do you get to <span class=\"vocab-mark\" data-vkey=\"socialize\" onclick=\"inspectVocab('socialize')\">socialize<\/span> at all?"
+  },
+  {
+   "id": "turn-116",
+   "speaker": "Wei Jing",
+   "time": "20:44",
+   "html": "No! No, I didn't really make many friends in Singapore other than my co-workers. Period."
+  },
+  {
+   "id": "turn-117",
+   "speaker": "Louie",
+   "time": "20:53",
+   "html": "And did you go shopping in Malaysia the other week?"
+  },
+  {
+   "id": "turn-118",
+   "speaker": "Wei Jing",
+   "time": "20:57",
+   "html": "Yeah, I went to Malaysia to buy... groceries, shampoos."
+  },
+  {
+   "id": "turn-119",
+   "speaker": "Louie",
+   "time": "21:07",
+   "html": "Okay. Did you tell me to eat instant noodles? I think you did."
+  },
+  {
+   "id": "turn-120",
+   "speaker": "Wei Jing",
+   "time": "21:12",
+   "html": "Yes, I told you to get the spiciest noodles."
+  },
+  {
+   "id": "turn-121",
+   "speaker": "Louie",
+   "time": "21:17",
+   "html": "I think They're great. I've been eating them all week.  I've been going to... Korean noodle shop right you go there and they can make the noodles for i'm too scared i don't know what i don't know what's going on so i take it home and cook it at home."
+  },
+  {
+   "id": "turn-122",
+   "speaker": "Wei Jing",
+   "time": "21:30",
+   "html": "You yes but."
+  },
+  {
+   "id": "turn-123",
+   "speaker": "Louie",
+   "time": "21:40",
+   "html": "I didn't realize that you have to Get all the water out."
+  },
+  {
+   "id": "turn-124",
+   "speaker": "Wei Jing",
+   "time": "21:46",
+   "html": "Yes."
+  },
+  {
+   "id": "turn-125",
+   "speaker": "Louie",
+   "time": "21:47",
+   "html": "Yes. Yeah, because I'm so used to the broth. And I was like, the first one, I was like, why is it so bad? And then I was like, you have to <span class=\"vocab-mark\" data-vkey=\"drain\" onclick=\"inspectVocab('drain')\">drain<\/span> it. You have to drain it. Okay, yeah. But I like the cheesy ones."
+  },
+  {
+   "id": "turn-126",
+   "speaker": "Wei Jing",
+   "time": "22:05",
+   "html": "Okay. Is it spicy?"
+  },
+  {
+   "id": "turn-127",
+   "speaker": "Louie",
+   "time": "22:08",
+   "html": "You can add spice, yes. Yes, it's spicy. But I like spicy noodles. Yeah..."
+  },
+  {
+   "id": "turn-128",
+   "speaker": "Wei Jing",
+   "time": "22:19",
+   "html": "No"
+  },
+  {
+   "id": "turn-129",
+   "speaker": "Louie",
+   "time": "22:21",
+   "html": "And so what are you doing with your family on Christmas Day? You're having, let me try to remember, pizza. Are you ordering..."
+  },
+  {
+   "id": "turn-130",
+   "speaker": "Wei Jing",
+   "time": "23:04",
+   "html": "Pizza? Yeah, maybe. Because my family members are in Malaysia. I am only living with my brother. Only two of us, maybe we will just... have a meal at a shopping mall, or maybe we will buy pizza. Haven't decided yet."
+  },
+  {
+   "id": "turn-131",
+   "speaker": "Louie",
+   "time": "23:28",
+   "html": "To a shopping mall you know the <span class=\"vocab-mark\" data-vkey=\"christmas-cheer\" onclick=\"inspectVocab('christmas-cheer')\">christmas cheer<\/span> i don't you have it."
+  },
+  {
+   "id": "turn-132",
+   "speaker": "Wei Jing",
+   "time": "23:32",
+   "html": "Don't know yeah i know yes we have it."
+  },
+  {
+   "id": "turn-133",
+   "speaker": "Louie",
+   "time": "23:37",
+   "html": "We have the <span class=\"vocab-mark\" data-vkey=\"christmas-cheer\" onclick=\"inspectVocab('christmas-cheer')\">Christmas cheer<\/span>. Yes. In Vietnam, there is no Christmas cheer. But I will bring it. I'll be in China tomorrow."
+  },
+  {
+   "id": "turn-134",
+   "speaker": "Wei Jing",
+   "time": "23:55",
+   "html": "See."
+  },
+  {
+   "id": "turn-135",
+   "speaker": "Louie",
+   "time": "24:00",
+   "html": "And I'm going to eat duck.  I have no idea, yeah. And did you buy anyone presents? Did you buy your brother a."
+  },
+  {
+   "id": "turn-136",
+   "speaker": "Wei Jing",
+   "time": "24:12",
+   "html": "Present? No!! No, should I? No. I don't think so. He didn't buy me presents. I don't need to buy him presents as well. It's fine. We just have a meal."
+  },
+  {
+   "id": "turn-137",
+   "speaker": "Louie",
+   "time": "24:30",
+   "html": "<em class=\"text-stone-500\">(A short part of our conversation is not included here.)<\/em>"
+  },
+  {
+   "id": "turn-138",
+   "chapterId": "chap-7",
+   "chapterTitle": "Chapter VII • Board Games, Pokémon Go & Mario Kart Champagne",
+   "speaker": "Wei Jing",
+   "time": "24:48",
+   "html": "Because I'm always at home. I didn't go out and <span class=\"vocab-mark\" data-vkey=\"socialize\" onclick=\"inspectVocab('socialize')\">socialize<\/span>."
+  },
+  {
+   "id": "turn-139",
+   "speaker": "Louie",
+   "time": "24:56",
+   "html": "Do you like... You'll see like Zelda and video games, but do you like board games card games? I Would you like to play board games in Singapore?"
+  },
+  {
+   "id": "turn-140",
+   "speaker": "Wei Jing",
+   "time": "25:06",
+   "html": "I used to play board games with my friends in Malaysia. I have to meet many people I don't know. It's really stressful."
+  },
+  {
+   "id": "turn-141",
+   "speaker": "Louie",
+   "time": "25:25",
+   "html": "For example, even in Vietnam. We have board game cafes And I go to them, but now I know the people that before I didn't."
+  },
+  {
+   "id": "turn-142",
+   "speaker": "Wei Jing",
+   "time": "25:31",
+   "html": "Yes. Same here."
+  },
+  {
+   "id": "turn-143",
+   "speaker": "Louie",
+   "time": "25:41",
+   "html": "And it's great fun. And then after we go out for dinner."
+  },
+  {
+   "id": "turn-144",
+   "speaker": "Wei Jing",
+   "time": "25:46",
+   "html": "Yeah."
+  },
+  {
+   "id": "turn-145",
+   "speaker": "Louie",
+   "time": "25:47",
+   "html": "Which is really good. It's near my university so everyone is quite young. It's very interesting because it's very strange because I go to another board games club but everyone is my age. Everybody is my age and there's way more people, you know, yeah. But I don't like that one. I really don't like it."
+  },
+  {
+   "id": "turn-146",
+   "speaker": "Wei Jing",
+   "time": "26:16",
+   "html": "I joined a Pokémon Go club before <span class=\"asr-fix-pill\" title=\"Note-taker mishearing\">✨ Fixed <span class=\"text-stone-400\">(note-taker wrote: \"I joined the Pokemon Go a clock before\")<\/span><\/span> I went there and played and catch Pokemon catch the legendary Pokemon during events But they are all above my age. Yes. Yes, he wasn't really as fun. Yeah."
+  },
+  {
+   "id": "turn-147",
+   "speaker": "Louie",
+   "time": "26:39",
+   "html": "Do you still play Pokemon Go?"
+  },
+  {
+   "id": "turn-148",
+   "speaker": "Wei Jing",
+   "time": "26:41",
+   "html": "No."
+  },
+  {
+   "id": "turn-149",
+   "speaker": "Louie",
+   "time": "26:43",
+   "html": "So."
+  },
+  {
+   "id": "turn-150",
+   "speaker": "Wei Jing",
+   "time": "26:44",
+   "html": "I think."
+  },
+  {
+   "id": "turn-151",
+   "speaker": "Louie",
+   "time": "26:45",
+   "html": "It was amazing when it first came out."
+  },
+  {
+   "id": "turn-152",
+   "speaker": "Wei Jing",
+   "time": "26:48",
+   "html": "Yes, then it became very <span class=\"vocab-mark\" data-vkey=\"repetitive\" onclick=\"inspectVocab('repetitive')\">repetitive<\/span>. I got bored of it and I played Zelda instead."
+  },
+  {
+   "id": "turn-153",
+   "speaker": "Louie",
+   "time": "26:53",
+   "html": "Yes. So But Do you ever go to... Video game like, how can I say? Competitions."
+  },
+  {
+   "id": "turn-154",
+   "speaker": "Wei Jing",
+   "time": "27:10",
+   "html": "No."
+  },
+  {
+   "id": "turn-155",
+   "speaker": "Louie",
+   "time": "27:13",
+   "html": "Okay. In England, We had There was a chef's league. So you could only enter if you're a chef. I'm not a chef. And it was for Mario Kart. And it was sponsored by Moet. Do you know Moet, the champagne company?"
+  },
+  {
+   "id": "turn-156",
+   "speaker": "Wei Jing",
+   "time": "27:36",
+   "html": "But what does champagne have to do with Mario Kart?"
+  },
+  {
+   "id": "turn-157",
+   "speaker": "Louie",
+   "time": "27:41",
+   "html": "Question. I'll show you. In Mario Kart, in the first ever one, winner screen... Mario Kart. One. I think Mario Kart 1 is the best Mario Kart, by the way."
+  },
+  {
+   "id": "turn-158",
+   "speaker": "Wei Jing",
+   "time": "28:00",
+   "html": "From... From Vee."
+  },
+  {
+   "id": "turn-159",
+   "speaker": "Louie",
+   "time": "28:04",
+   "html": "No. From the Super Nintendo."
+  },
+  {
+   "id": "turn-160",
+   "speaker": "Wei Jing",
+   "time": "28:11",
+   "html": "Wait, what is Super Nintendo? Game Boy?"
+  },
+  {
+   "id": "turn-161",
+   "speaker": "Louie",
+   "time": "28:13",
+   "html": "No. It's... You'll see. You'll see. You'll see. Okay. Okay. So this is it loaded? Here we go. So this is the victory when you win."
+  },
+  {
+   "id": "turn-162",
+   "speaker": "Louie",
+   "time": "28:30",
+   "html": "Do you have champagne?"
+  },
+  {
+   "id": "turn-163",
+   "speaker": "Wei Jing",
+   "time": "28:45",
+   "html": "Yeah, I got it."
+  },
+  {
+   "id": "turn-164",
+   "speaker": "Louie",
+   "time": "28:48",
+   "html": "The champagne. So what they do in London is they have a chef's league. And so once a month, they go to a different cocktail bar or restaurant, and Moët basically gives the place free champagne. If you win, you get a <span class=\"vocab-mark\" data-vkey=\"magnum\" onclick=\"inspectVocab('magnum')\">magnum<\/span> of champagne. Do you know what a magnum..."
+  },
+  {
+   "id": "turn-165",
+   "speaker": "Wei Jing",
+   "time": "29:23",
+   "html": "Is?"
+  },
+  {
+   "id": "turn-166",
+   "speaker": "Louie",
+   "time": "29:25",
+   "html": "A <span class=\"vocab-mark\" data-vkey=\"magnum\" onclick=\"inspectVocab('magnum')\">Magnum<\/span> is a giant bottle of champagne. So each... Each Magnum of Moe Here we go. And That's a normal size and it's just bigger. They have bigger sizes, but they give you a Magnum. And me and my brother, we are amazing at Mario Kart. Absolutely amazing. And So good. And every month, So they do it up to Christmas, just before Christmas. Every month is a different Mario Kart game. Okay, so the first one is Super Mario Kart. Then Super Mario 64. Double dash We Mario Kart 8 And that's all they had then. That's all they had. And so, every month If you win, you get points, like a league. And at the end, you get a Jeff Rivera. A gerberin, that's the next size up of champagne, so it's even bigger than the bigger bottle. Every month Me and my brother wanted."
+  },
+  {
+   "id": "turn-167",
+   "speaker": "Wei Jing",
+   "time": "30:40",
+   "html": "Wow."
+  },
+  {
+   "id": "turn-168",
+   "speaker": "Louie",
+   "time": "30:45",
+   "html": "We won the league. And we won the league. We got the big bottle. We took... All the bottles home to my mum. My mum collects champagne. She collects bottles of champagne. And so we said, here you go, mom. Here... Yeah. Here is the... Here's what we want all year for you. Here's what we want all yet. And, And then my mom was like, thank you so much. Thank you. Thank you. And then my mom went to sleep. And me and my brother, we drunk them all. We had to buy them. We had to buy all of them again. But... At the competition, they said, me and my brother, we're back."
+  },
+  {
+   "id": "turn-169",
+   "speaker": "Wei Jing",
+   "time": "31:35",
+   "html": "And, You have to <span class=\"vocab-mark\" data-vkey=\"give-the-others-a-chance\" onclick=\"inspectVocab('give-the-others-a-chance')\">give the others a chance<\/span>."
+  },
+  {
+   "id": "turn-170",
+   "speaker": "Wei Jing",
+   "time": "31:41",
+   "html": "Yeah."
+  },
+  {
+   "id": "turn-171",
+   "speaker": "Louie",
+   "time": "31:42",
+   "html": "We destroyed them. Absolutely destroyed them. At one of the events, someone stole our bottle of champagne, but we got it back. We chased after them. Yeah. Yeah. So do you ever have any social events for video games? No."
+  },
+  {
+   "id": "turn-172",
+   "speaker": "Louie",
+   "time": "32:05",
+   "html": "<em class=\"text-stone-500\">(A short part of our conversation is not included here.)<\/em>"
+  },
+  {
+   "id": "turn-173",
+   "chapterId": "chap-8",
+   "chapterTitle": "Chapter VIII • Pokopia & Ocarina of Time",
+   "speaker": "Louie",
+   "time": "32:17",
+   "html": "You have a Switch 2. Have you moved over to... He's in the kingdom yet?"
+  },
+  {
+   "id": "turn-174",
+   "speaker": "Wei Jing",
+   "time": "32:24",
+   "html": "I bought it. I haven't started because I started Pokopia."
+  },
+  {
+   "id": "turn-175",
+   "speaker": "Louie",
+   "time": "32:31",
+   "html": "I was Pokopia..."
+  },
+  {
+   "id": "turn-176",
+   "speaker": "Wei Jing",
+   "time": "32:33",
+   "html": "It was similar to... Minecraft. With Pokemon. Yes. It was really nice."
+  },
+  {
+   "id": "turn-177",
+   "speaker": "Louie",
+   "time": "32:42",
+   "html": "It's like Minecraft?"
+  },
+  {
+   "id": "turn-178",
+   "speaker": "Wei Jing",
+   "time": "32:43",
+   "html": "Yes, you can extract all the blocks and you can build whatever you want."
+  },
+  {
+   "id": "turn-179",
+   "speaker": "Louie",
+   "time": "32:50",
+   "html": "I misunderstood. I thought you were Ditto."
+  },
+  {
+   "id": "turn-180",
+   "speaker": "Wei Jing",
+   "time": "32:55",
+   "html": "You are a Ditto. You can learn a few abilities like Water Gun and Rock Smash and stuff. With Rock Smash, you can get the blocks. You can destroy the <span class=\"vocab-mark\" data-vkey=\"terrain\" onclick=\"inspectVocab('terrain')\">terrain<\/span> and you get blocks of the grass. Two blocks of grass and so on, and then you can build something. I think it's nice."
+  },
+  {
+   "id": "turn-181",
+   "speaker": "Louie",
+   "time": "33:17",
+   "html": "Okay. And What would you rate it? Do you think it's good?"
+  },
+  {
+   "id": "turn-182",
+   "speaker": "Wei Jing",
+   "time": "33:25",
+   "html": "It's a really <span class=\"vocab-mark\" data-vkey=\"carefree\" onclick=\"inspectVocab('carefree')\">carefree<\/span> game You can play it anytime. It's not heavy."
+  },
+  {
+   "id": "turn-183",
+   "speaker": "Louie",
+   "time": "33:32",
+   "html": "Okay, and so I guess that Legend of Zelda is your favorite game of the year."
+  },
+  {
+   "id": "turn-184",
+   "speaker": "Wei Jing",
+   "time": "33:37",
+   "html": "Yeah. Yes."
+  },
+  {
+   "id": "turn-185",
+   "speaker": "Louie",
+   "time": "33:39",
+   "html": "Okay, that's... I think that's the best game ever made, right? I."
+  },
+  {
+   "id": "turn-186",
+   "speaker": "Wei Jing",
+   "time": "33:43",
+   "html": "Think. Yes, I got really impressed at the Shadow Temple. Yeah, Shadow Temple, you get the ability, the lens that you can see through the wall. The door is <span class=\"vocab-mark\" data-vkey=\"disguised-as\" onclick=\"inspectVocab('disguised-as')\">disguised as<\/span> a wall. I got really impressed that it came out in the 90s. It was really creative."
+  },
+  {
+   "id": "turn-187",
+   "speaker": "Louie",
+   "time": "34:08",
+   "html": "I remember playing it when it came out I was about eight years old, old."
+  },
+  {
+   "id": "turn-188",
+   "speaker": "Wei Jing",
+   "time": "34:14",
+   "html": "Nine years."
+  },
+  {
+   "id": "turn-189",
+   "speaker": "Louie",
+   "time": "34:17",
+   "html": "And me and my friend, we spent days fishing <span class=\"asr-fix-pill\" title=\"Note-taker mishearing\">✨ Fixed <span class=\"text-stone-400\">(note-taker wrote: \"Danes fishing\")<\/span><\/span>. Days just fishing in zelda we'd never seen it before We've never seen fishing in a game <span class=\"asr-fix-pill\" title=\"Note-taker mishearing\">✨ Fixed <span class=\"text-stone-400\">(note-taker wrote: \"We've never seen pushing in a game\")<\/span><\/span> like this. But, yes... The hardest level for us was the water temple."
+  },
+  {
+   "id": "turn-190",
+   "speaker": "Wei Jing",
+   "time": "34:37",
+   "html": "Yeah the water... But I think they made it easier in the <span class=\"vocab-mark\" data-vkey=\"remake\" onclick=\"inspectVocab('remake')\">remake<\/span>."
+  },
+  {
+   "id": "turn-191",
+   "speaker": "Louie",
+   "time": "34:42",
+   "html": "Yes. We <span class=\"vocab-mark\" data-vkey=\"struggle\" onclick=\"inspectVocab('struggle')\">struggled<\/span> a lot on the... We played it at home, we both played it at home, but then we would play together as well. So we had our own save file and we played together. Yeah. But the lens of truth is amazing."
+  },
+  {
+   "id": "turn-192",
+   "speaker": "Wei Jing",
+   "time": "35:02",
+   "html": "Yeah, it's really original."
+  },
+  {
+   "id": "turn-193",
+   "speaker": "Louie",
+   "time": "35:05",
+   "html": "Yeah. How did you feel about Zora's Domain <span class=\"asr-fix-pill\" title=\"Note-taker mishearing\">✨ Fixed <span class=\"text-stone-400\">(note-taker wrote: \"So rose the maid\")<\/span><\/span>."
+  },
+  {
+   "id": "turn-194",
+   "speaker": "Wei Jing",
+   "time": "35:20",
+   "html": "I think that Zoro's domain in Ocarina of Time is not as pretty as in Breath of the Wild. I still like the Breath of the Wild whilst version better."
+  },
+  {
+   "id": "turn-195",
+   "speaker": "Louie",
+   "time": "35:35",
+   "html": "Wow I prefer Jabu Jabu's palace. Is it Jabu? It's And you're inside him, right?"
+  },
+  {
+   "id": "turn-196",
+   "speaker": "Wei Jing",
+   "time": "35:42",
+   "html": "Really huge."
+  },
+  {
+   "id": "turn-197",
+   "speaker": "Louie",
+   "time": "35:46",
+   "html": "You're inside him and..."
+  },
+  {
+   "id": "turn-198",
+   "speaker": "Wei Jing",
+   "time": "35:49",
+   "html": "Yeah. Yeah."
+  },
+  {
+   "id": "turn-199",
+   "speaker": "Louie",
+   "time": "35:52",
+   "html": "So do you prefer the beasts. So in Breath of the Wild, you have the beasts that <span class=\"vocab-mark\" data-vkey=\"roam-around\" onclick=\"inspectVocab('roam-around')\">roam around<\/span>, right? The elephants, Do you prefer the beasts or the temples in Ocarina of Time?"
+  },
+  {
+   "id": "turn-200",
+   "speaker": "Wei Jing",
+   "time": "36:01",
+   "html": "The... Yeah, yes. The... I think I like them both. Yeah, different. Yeah, they are different. They are just different. Why? Is."
+  },
+  {
+   "id": "turn-201",
+   "speaker": "Louie",
+   "time": "36:20",
+   "html": "It... I think the... Me personally, I think the beasts were too easy. Really? I"
+  },
+  {
+   "id": "turn-202",
+   "speaker": "Wei Jing",
+   "time": "36:27",
+   "html": "<span class=\"vocab-mark\" data-vkey=\"struggle\" onclick=\"inspectVocab('struggle')\">Struggle<\/span> so much."
+  },
+  {
+   "id": "turn-203",
+   "speaker": "Louie",
+   "time": "36:33",
+   "html": "When I finished them, I was like, that was not a <span class=\"vocab-mark\" data-vkey=\"dungeon\" onclick=\"inspectVocab('dungeon')\">dungeon<\/span>. Please don't tell me that was a dungeon. Because Ocarina of Time was obviously my first experience. There was never a game like it, right? There was nothing like it. So it has <span class=\"vocab-mark\" data-vkey=\"imprinted\" onclick=\"inspectVocab('imprinted')\">imprinted<\/span> onto me what a dungeon should be. The Fire Temple is very cruel, the atmosphere is unique. The ghost house of the Forest Temple, you know, you feel like you're there. And now the beasts were all the same."
+  },
+  {
+   "id": "turn-204",
+   "speaker": "Wei Jing",
+   "time": "37:22",
+   "html": "Yes. Yes, the beasts are all the same. You're right."
+  },
+  {
+   "id": "turn-205",
+   "speaker": "Louie",
+   "time": "37:26",
+   "html": "Yeah. I don't know. I think I did the water beast first. I don't know. I think. And I think that's the hardest one."
+  },
+  {
+   "id": "turn-206",
+   "speaker": "Wei Jing",
+   "time": "37:35",
+   "html": "Yes, I would agree."
+  },
+  {
+   "id": "turn-207",
+   "speaker": "Louie",
+   "time": "37:38",
+   "html": "And so everything else was getting so much easier. And the final boss was very easy."
+  },
+  {
+   "id": "turn-208",
+   "speaker": "Wei Jing",
+   "time": "37:46",
+   "html": "I didn't beat Ganon yet."
+  },
+  {
+   "id": "turn-209",
+   "speaker": "Louie",
+   "time": "37:52",
+   "html": "He's quite easy because you... You damage him. The beasts, they shoot it."
+  },
+  {
+   "id": "turn-210",
+   "speaker": "Wei Jing",
+   "time": "37:58",
+   "html": "Yeah, yes. Yes."
+  },
+  {
+   "id": "turn-211",
+   "speaker": "Louie",
+   "time": "38:01",
+   "html": "But in... In It was quite hard to do the  reflecting In the Forest Temple, when you reflect, you knock back the thing."
+  },
+  {
+   "id": "turn-212",
+   "speaker": "Wei Jing",
+   "time": "38:16",
+   "html": "Yeah."
+  },
+  {
+   "id": "turn-213",
+   "speaker": "Louie",
+   "time": "38:17",
+   "html": "Yeah. Yeah, but then..."
+  },
+  {
+   "id": "turn-214",
+   "speaker": "Wei Jing",
+   "time": "38:21",
+   "html": "Yeah. The Forest Temple, there are a few paintings that the ghost or something came out of, right? Yeah. That was really... A really nice environment. I was really impressed about that."
+  },
+  {
+   "id": "turn-215",
+   "speaker": "Louie",
+   "time": "38:41",
+   "html": "Did you... When it was happening for the first time, did you realize they're coming out of the pictures?"
+  },
+  {
+   "id": "turn-216",
+   "speaker": "Wei Jing",
+   "time": "38:49",
+   "html": "I kind of guessed that, but I died. I had to repeat again."
+  },
+  {
+   "id": "turn-217",
+   "speaker": "Louie",
+   "time": "38:56",
+   "html": "Yeah. It was super difficult, I think."
+  },
+  {
+   "id": "turn-218",
+   "speaker": "Wei Jing",
+   "time": "39:00",
+   "html": "Yes."
+  },
+  {
+   "id": "turn-219",
+   "speaker": "Louie",
+   "time": "39:01",
+   "html": "Yeah. And I remember like, what's that noise? What's going on? Why is nothing going on? And then he comes out. And I was like..."
+  },
+  {
+   "id": "turn-220",
+   "speaker": "Wei Jing",
+   "time": "39:09",
+   "html": "Yeah. And you have to reflect it, right? On the first try, I didn't know. I just do whatever I can and I died. Okay, on the second time, I knew that, okay, I need to reflect. I can reflect."
+  },
+  {
+   "id": "turn-221",
+   "speaker": "Louie",
+   "time": "39:23",
+   "html": "Thank you. I think it's a perfect game. Perfect game. And I think... I haven't played the <span class=\"vocab-mark\" data-vkey=\"remake\" onclick=\"inspectVocab('remake')\">remake<\/span> yet. I'm going to wait until... I don't know. I'm going to wait until I have an exam coming up."
+  },
+  {
+   "id": "turn-222",
+   "speaker": "Wei Jing",
+   "time": "39:39",
+   "html": "Yeah."
+  },
+  {
+   "id": "turn-223",
+   "speaker": "Louie",
+   "time": "39:41",
+   "html": "Exam. Yeah, I need to pass this exam. So I've been studying more and I've got another tutor... It's going well, but when I pass the exam, then I will play... Ocarina of Time."
+  },
+  {
+   "id": "turn-224",
+   "speaker": "Wei Jing",
+   "time": "39:58",
+   "html": "But according to the old players <span class=\"asr-fix-pill\" title=\"Note-taker mishearing\">✨ Fixed <span class=\"text-stone-400\">(note-taker wrote: \"according to the old failures\")<\/span><\/span>, they said that it was too easy for them."
+  },
+  {
+   "id": "turn-225",
+   "speaker": "Louie",
+   "time": "40:04",
+   "html": "That's okay for me because I finished Ocarina of Time so many times. I played it many times on the N64. Then I played it on the 3DS, they remade it on the 3DS, and that was great, to have Zelda in your pocket. And so I don't need the challenge. I know the game, right? There's no surprises. But I would love to experience how beautiful it can be. It was so magical. I tried not to see too much, but the visuals look beautiful."
+  },
+  {
+   "id": "turn-226",
+   "speaker": "Wei Jing",
+   "time": "40:55",
+   "html": "Yes."
+  },
+  {
+   "id": "turn-227",
+   "speaker": "Louie",
+   "time": "40:57",
+   "html": "And when I was a child, I used to love running around Hyrule Castle and playing the mini games. You know, I just do that."
+  },
+  {
+   "id": "turn-228",
+   "speaker": "Wei Jing",
+   "time": "41:05",
+   "html": "Probably."
+  },
+  {
+   "id": "turn-229",
+   "speaker": "Louie",
+   "time": "41:08",
+   "html": "Play the mini games. The bomb thing, you know, when you put the bomb in it goes... I."
+  },
+  {
+   "id": "turn-230",
+   "speaker": "Wei Jing",
+   "time": "41:15",
+   "html": "Think I have not played it yet. I only played the... I only played the... The one that you have to shoot the targets."
+  },
+  {
+   "id": "turn-231",
+   "chapterId": "chap-9",
+   "chapterTitle": "Chapter IX • Persona, Streaming & Side Quests",
+   "speaker": "Louie",
+   "time": "41:23",
+   "html": "Yes yeah yeah so i can't wait but i have a bigger game coming up so i've I've never played Persona 4."
+  },
+  {
+   "id": "turn-232",
+   "speaker": "Wei Jing",
+   "time": "41:32",
+   "html": "Yes Persona 4. Yeah, I know that. I played a bit before, but it was not my thing, so I just gave up."
+  },
+  {
+   "id": "turn-233",
+   "speaker": "Louie",
+   "time": "41:46",
+   "html": "So I owned Persona 4. But I didn't like it. And then when I sold my company, I had nothing to do, right?"
+  },
+  {
+   "id": "turn-234",
+   "speaker": "Wei Jing",
+   "time": "41:57",
+   "html": "Wait, your own persona for? No."
+  },
+  {
+   "id": "turn-235",
+   "speaker": "Louie",
+   "time": "41:59",
+   "html": "No. In England, I had a company and before I left England, I sold it. And so, While selling the business, it takes about eight months. So when selling it, you have to get You have to have someone analyze your business. It has to be wrapped up. You have to make sure that I'm the only shareholder, right? So, yeah. You have to make sure that there's no problems. It costs like $8,000 to do, right? And you have to do it. So I had moved to the Caribbean anyway. I had nothing to do I was <span class=\"vocab-mark\" data-vkey=\"wrap-up\" onclick=\"inspectVocab('wrap-up')\">wrapping up<\/span> my business and I was about to start my next project and so I played Persona 5 Royal my gosh I Yeah. I had nothing to Incredible."
+  },
+  {
+   "id": "turn-236",
+   "speaker": "Wei Jing",
+   "time": "42:52",
+   "html": "Do. It was bad or it was good? Okay. Incredible. What's the last five?"
+  },
+  {
+   "id": "turn-237",
+   "speaker": "Louie",
+   "time": "43:00",
+   "html": "Persona 5, yes. How I used to play it was I would stream the game to my iPad. So I played Persona 5 on my iPad, on the beach in the Caribbean. It was fantastic. Now they are remaking Persona 4. It comes out in February or March. So I have spent my time perfecting my game streaming. And when it comes out I will do Persona 4, but it's like 140 hours, 150 hours. I think it's best to play when having a coffee."
+  },
+  {
+   "id": "turn-238",
+   "speaker": "Wei Jing",
+   "time": "44:14",
+   "html": "So it's easy to Yes."
+  },
+  {
+   "id": "turn-239",
+   "speaker": "Louie",
+   "time": "44:17",
+   "html": "I play five minutes now. As you know, Persona is split into days, you know? Play <span class=\"vocab-mark\" data-vkey=\"bite-sized\" onclick=\"inspectVocab('bite-sized')\">bite-sized<\/span>."
+  },
+  {
+   "id": "turn-240",
+   "speaker": "Wei Jing",
+   "time": "44:28",
+   "html": "Yeah, because when I play Pokopia <span class=\"asr-fix-pill\" title=\"Note-taker mishearing\">✨ Fixed <span class=\"text-stone-400\">(note-taker wrote: \"Pokopio\")<\/span><\/span> Usually I play at night. When I log into the game It is night time. I've never seen this side before."
+  },
+  {
+   "id": "turn-241",
+   "speaker": "Louie",
+   "time": "44:39",
+   "html": "Ha. Bye."
+  },
+  {
+   "id": "turn-242",
+   "speaker": "Louie",
+   "time": "44:47",
+   "html": "Can you change the Yeah."
+  },
+  {
+   "id": "turn-243",
+   "speaker": "Wei Jing",
+   "time": "44:48",
+   "html": "Time? Yeah, I think it works. I think it works. Yeah. Wow. I would see them. Every."
+  },
+  {
+   "id": "turn-244",
+   "speaker": "Louie",
+   "time": "44:56",
+   "html": "Morning. So what's on your playlist? You've got the next year coming up. Is there anything you're looking forward to or something like myself? I'm going to play Persona 4 Remade, Revival, right? Is this something that you're looking to on your wishlist bucket list for games?"
+  },
+  {
+   "id": "turn-245",
+   "speaker": "Wei Jing",
+   "time": "45:18",
+   "html": "Yes, okay, I'm still playing Ocarina of Time. After that I think I will move on. Pokopia is like a <span class=\"vocab-mark\" data-vkey=\"side-quest\" onclick=\"inspectVocab('side-quest')\">side quest<\/span>, because you can play a little bit every day. I think I will play Octopath Traveler."
+  },
+  {
+   "id": "turn-246",
+   "chapterId": "chap-10",
+   "chapterTitle": "Chapter X • Final Fantasy X: The Pilgrimage",
+   "speaker": "Louie",
+   "time": "45:48",
+   "html": "Don't play Octopath Traveler, play Final Fantasy X. And then you can thank me. After."
+  },
+  {
+   "id": "turn-247",
+   "speaker": "Wei Jing",
+   "time": "45:56",
+   "html": "Is Octopath really a bad game? So Final Fantasy is better."
+  },
+  {
+   "id": "turn-248",
+   "speaker": "Louie",
+   "time": "46:08",
+   "html": "Final Fantasy X is one of the best games. Ocarina of Time, Final Fantasy X, Metal Gear Solid, I think are the best games ever. Final Fantasy X, I don't want to spoil it for you. But... It's magical. It's true. Because do you know what a <span class=\"vocab-mark\" data-vkey=\"pilgrimage\" onclick=\"inspectVocab('pilgrimage')\">pilgrimage<\/span> is?"
+  },
+  {
+   "id": "turn-249",
+   "speaker": "Wei Jing",
+   "time": "46:28",
+   "html": "Yes."
+  },
+  {
+   "id": "turn-250",
+   "speaker": "Louie",
+   "time": "46:30",
+   "html": "So in Final Fantasy X, you are on a <span class=\"vocab-mark\" data-vkey=\"pilgrimage\" onclick=\"inspectVocab('pilgrimage')\">pilgrimage<\/span>. But you're not on your pilgrimage. You're helping someone on theirs. Yuna's pilgrimage. I will not say anything more, but it's fantastic <span class=\"vocab-mark\" data-vkey=\"storytelling\" onclick=\"inspectVocab('storytelling')\">storytelling<\/span>. You don't know the world. You're not from that world. While they are going on this pilgrimage, you are learning about this whole planet, all the cultures, the politics, the people. Slowly the people that are in your party <span class=\"vocab-mark\" data-vkey=\"open-up\" onclick=\"inspectVocab('open-up')\">open up<\/span>. Octopath comes <span class=\"vocab-mark\" data-vkey=\"nowhere-near\" onclick=\"inspectVocab('nowhere-near')\">nowhere near<\/span>."
+  },
+  {
+   "id": "turn-251",
+   "speaker": "Wei Jing",
+   "time": "47:27",
+   "html": "So it is... RPG game."
+  },
+  {
+   "id": "turn-252",
+   "speaker": "Louie",
+   "time": "47:32",
+   "html": "Yeah, <span class=\"vocab-mark\" data-vkey=\"turn-based\" onclick=\"inspectVocab('turn-based')\">turn-based<\/span> RPG, but the battle system is superior. Absolutely superior. I would say Octopath is very boring. But Final Fantasy X Remastered on your Switch is absolutely amazing. It's the best Final Fantasy."
+  },
+  {
+   "id": "turn-253",
+   "speaker": "Wei Jing",
+   "time": "48:02",
+   "html": "Is it on Steam?"
+  },
+  {
+   "id": "turn-254",
+   "speaker": "Louie",
+   "time": "48:04",
+   "html": "No? 100% yes."
+  },
+  {
+   "id": "turn-255",
+   "speaker": "Wei Jing",
+   "time": "48:06",
+   "html": "On Steam?"
+  },
+  {
+   "id": "turn-256",
+   "speaker": "Louie",
+   "time": "48:07",
+   "html": "Yeah. You can get it in the Steam sale."
+  },
+  {
+   "id": "turn-257",
+   "speaker": "Wei Jing",
+   "time": "48:13",
+   "html": "Don't know. It's okay. I can find it. It's okay."
+  },
+  {
+   "id": "turn-258",
+   "speaker": "Louie",
+   "time": "48:21",
+   "html": "Let's have a look at Steam. They always have it in the offer. And then I would say, just get Final Fantasy X. Final Fantasy Seven <span class=\"vocab-mark\" data-vkey=\"remake\" onclick=\"inspectVocab('remake')\">Remake<\/span> is very good. But it's not as good as Final Fantasy X."
+  },
+  {
+   "id": "turn-259",
+   "speaker": "Wei Jing",
+   "time": "48:45",
+   "html": "It chronological? Should I get seven first? No. I can't play ten."
+  },
+  {
+   "id": "turn-260",
+   "speaker": "Louie",
+   "time": "48:51",
+   "html": "Yeah, they're their own things. Nothing has one to do with the other. None of them. They're just, it's very bad naming. It's very bad. Yeah, because you think it's a <span class=\"vocab-mark\" data-vkey=\"continuation\" onclick=\"inspectVocab('continuation')\">continuation<\/span> of the story. But it's not. It's just every single one has new characters, new planet, new lore, new politics, new everything. And that's why Final Fantasy is so good because you go into this new world you know nothing about. And number 10 is the best version of that. The best."
+  },
+  {
+   "id": "turn-261",
+   "speaker": "Wei Jing",
+   "time": "49:27",
+   "html": "Okay, I will give it a try."
+  },
+  {
+   "id": "turn-262",
+   "speaker": "Louie",
+   "time": "49:30",
+   "html": "Pick it up in the Steam sale <span class=\"asr-fix-pill\" title=\"Note-taker mishearing\">✨ Fixed <span class=\"text-stone-400\">(note-taker wrote: \"Pick it up in the Steve sale. Pick it up in the Steve sale\")<\/span><\/span>. Yeah. Octopath Trap is okay, but I would play it on my mobile phone."
+  },
+  {
+   "id": "turn-263",
+   "speaker": "Wei Jing",
+   "time": "49:40",
+   "html": "Okay."
+  },
+  {
+   "id": "turn-264",
+   "speaker": "Louie",
+   "time": "49:41",
+   "html": "It's okay. Bravely Default is way better."
+  },
+  {
+   "id": "turn-265",
+   "speaker": "Wei Jing",
+   "time": "49:56",
+   "html": "I have never heard of this."
+  },
+  {
+   "id": "turn-266",
+   "speaker": "Louie",
+   "time": "49:59",
+   "html": "What's I'll type it here for you."
+  },
+  {
+   "id": "turn-267",
+   "speaker": "Wei Jing",
+   "time": "50:06",
+   "html": "The name again?"
+  },
+  {
+   "id": "turn-268",
+   "speaker": "Louie",
+   "time": "50:09",
+   "html": "Bravely Default. It's made by the same people that make Final Fantasy. I highly recommend this game. I play it on my mobile phone."
+  },
+  {
+   "id": "turn-269",
+   "speaker": "Louie",
+   "time": "50:36",
+   "html": "Yeah. I highly recommend it. Great story and great combat. The combat is suited for a bus ride. You know, you can do it in <span class=\"vocab-mark\" data-vkey=\"bite-sized\" onclick=\"inspectVocab('bite-sized')\">bite-sized<\/span> chunks as well. Okay. Yeah. A lovely Christmas. I hope you have a lovely Christmas."
+  },
+  {
+   "id": "turn-270",
+   "speaker": "Wei Jing",
+   "time": "51:01",
+   "html": "Yes, thank you."
+  },
+  {
+   "id": "turn-271",
+   "speaker": "Louie",
+   "time": "51:02",
+   "html": "Thank you very much. Thank you. Merry Christmas. I hope you play number 10."
+  },
+  {
+   "id": "turn-272",
+   "speaker": "Wei Jing",
+   "time": "51:08",
+   "html": "Okay. Take care. Thank you."
+  }
+ ],
+ "STUDENT_STRENGTHS": [
+  {
+   "time": "00:36",
+   "phrase": "\"My first impression is that the scenery looked really gloomy.\"",
+   "note": "'My first impression is that…' is an elegant way to begin an opinion."
+  },
+  {
+   "time": "02:29",
+   "phrase": "\"I wouldn't place much hopes on live action movies\"",
+   "note": "A sophisticated idea. Tiny fix: 'place much HOPE in'."
+  },
+  {
+   "time": "03:02",
+   "phrase": "\"I was really impressed by their storytelling\"",
+   "note": "Perfect passive with the right preposition: impressed BY."
+  },
+  {
+   "time": "03:02",
+   "phrase": "\"It follows the game's plot really well.\"",
+   "note": "Precise and natural. You could write this in a review."
+  },
+  {
+   "time": "31:35",
+   "phrase": "\"You have to give the others a chance.\"",
+   "note": "You finished Louie's sentence for him, perfectly."
+  },
+  {
+   "time": "33:25",
+   "phrase": "\"It's a really carefree game\"",
+   "note": "'Carefree' is a C1 word, and exactly right for Pokopia."
+  },
+  {
+   "time": "33:43",
+   "phrase": "\"The door is disguised as a wall.\"",
+   "note": "Excellent C1 structure: disguised AS."
+  },
+  {
+   "time": "45:18",
+   "phrase": "\"Pokopia is like a side quest\"",
+   "note": "A witty metaphor. Native speakers use 'side quest' for real life too."
+  }
+ ],
+ "GENTLE_POLISHES": [
+  {
+   "time": "00:03",
+   "topic": "gave up / rejoin",
+   "said": "No, I rejoin.",
+   "natural": "No, I rejoined.",
+   "why": "It already happened → past simple."
+  },
+  {
+   "time": "02:29",
+   "topic": "hope (uncountable)",
+   "said": "I wouldn't place much hopes on live action movies",
+   "natural": "I wouldn't have high hopes for live-action movies.",
+   "why": "The natural phrase is 'have high hopes FOR'."
+  },
+  {
+   "time": "02:29",
+   "topic": "turn out badly",
+   "said": "usually they turn out really bad",
+   "natural": "They usually turn out really badly.",
+   "why": "'turn out' + adverb, or 'turn out to be bad'."
+  },
+  {
+   "time": "05:33",
+   "topic": "can't stand",
+   "said": "I cannot take horror elements.",
+   "natural": "I can't handle horror. / I can't stand horror.",
+   "why": "'can't handle' = it's too much for me."
+  },
+  {
+   "time": "18:07",
+   "topic": "four people",
+   "said": "there are only four persons that I talk to",
+   "natural": "There are only four people I talk to in the office.",
+   "why": "The plural of 'person' is 'people'."
+  },
+  {
+   "time": "24:12",
+   "topic": "he goes → present/past",
+   "said": "He didn't buy me presents. I don't need to buy him presents as well.",
+   "natural": "He didn't buy me a present, so I don't need to buy him one either.",
+   "why": "After a negative use 'either', not 'as well'."
+  },
+  {
+   "time": "26:16",
+   "topic": "an event in the past",
+   "said": "played and catch Pokemon",
+   "natural": "I went there, played and caught Pokémon.",
+   "why": "Keep all the verbs in the past: catch → caught."
+  },
+  {
+   "time": "26:16",
+   "topic": "not as fun",
+   "said": "he wasn't really as fun",
+   "natural": "It wasn't really as fun.",
+   "why": "Use 'it' for the event."
+  },
+  {
+   "time": "32:33",
+   "topic": "it was similar",
+   "said": "It was similar to... Minecraft. With Pokemon.",
+   "natural": "It's similar to Minecraft, but with Pokémon.",
+   "why": "Link the two ideas with 'but'."
+  },
+  {
+   "time": "33:43",
+   "topic": "come out",
+   "said": "I got really impressed that it came out in the 90s.",
+   "natural": "I was really impressed that it came out in the 90s.",
+   "why": "'was impressed', not 'got impressed'."
+  },
+  {
+   "time": "39:09",
+   "topic": "I just did",
+   "said": "I just do whatever I can and I died.",
+   "natural": "I just did whatever I could, and I died.",
+   "why": "Past story → did / could / died."
+  },
+  {
+   "time": "48:45",
+   "topic": "chronological",
+   "said": "Should I get seven first?",
+   "natural": "Should I play VII first? Are they in chronological order?",
+   "why": "A useful full question for any series."
+  }
+ ],
+ "ASR_FIXES": [
+  {
+   "time": "03:02",
+   "speaker": "Wei Jing",
+   "wrong": "I have never played 4W before",
+   "right": "I have never played Fallout before",
+   "note": "Fallout, the game behind the TV show."
+  },
+  {
+   "time": "26:16",
+   "speaker": "Wei Jing",
+   "wrong": "I joined the Pokemon Go a clock before",
+   "right": "I joined a Pokémon Go club before",
+   "note": "'club', not 'clock'. ⏰"
+  },
+  {
+   "time": "34:17",
+   "speaker": "Louie",
+   "wrong": "We've never seen pushing in a game",
+   "right": "We've never seen fishing in a game",
+   "note": "The famous Ocarina of Time fishing pond."
+  },
+  {
+   "time": "34:17",
+   "speaker": "Louie",
+   "wrong": "Danes fishing",
+   "right": "days fishing",
+   "note": "No people from Denmark were involved. 🇩🇰"
+  },
+  {
+   "time": "35:05",
+   "speaker": "Louie",
+   "wrong": "So rose the maid",
+   "right": "Zora's Domain",
+   "note": "The best mishearing of the night!"
+  },
+  {
+   "time": "39:58",
+   "speaker": "Wei Jing",
+   "wrong": "according to the old failures",
+   "right": "according to the old players",
+   "note": "Older fans said the remake was too easy."
+  },
+  {
+   "time": "44:28",
+   "speaker": "Wei Jing",
+   "wrong": "Pokopio",
+   "right": "Pokopia",
+   "note": "The Pokémon building game."
+  },
+  {
+   "time": "49:30",
+   "speaker": "Louie",
+   "wrong": "Pick it up in the Steve sale. Pick it up in the Steve sale",
+   "right": "Pick it up in the Steam sale",
+   "note": "Steam, the game shop. Sorry, Steve."
+  }
+ ],
+ "CULTURAL_PLACES": [
+  {
+   "meta": "00:06 – 05:33",
+   "badge": "Film & TV",
+   "title": "1. When adaptations work",
+   "desc": "Fallout works because of its storytelling and its close resemblance to the game. Most live-action anime films do not. Louie is wary about Zelda, but hopeful.",
+   "quote": "\"It has a really close resemblance to the game.\"",
+   "tags": [
+    "adaptation",
+    "resemblance",
+    "wary"
+   ]
+  },
+  {
+   "meta": "15:23 – 18:03",
+   "badge": "Office Culture",
+   "title": "2. Off-the-floor tag",
+   "desc": "In Louie's London office, friends played tag while they worked. The secret: you must not react when you are with the boss! Your mission for 2027: find a new work bestie.",
+   "quote": "\"It makes it bearable.\"",
+   "tags": [
+    "work-bestie",
+    "tag",
+    "sneak-up-on"
+   ]
+  },
+  {
+   "meta": "27:13 – 31:56",
+   "badge": "London",
+   "title": "3. The Mario Kart chefs' league",
+   "desc": "A monthly Mario Kart competition for restaurant people, with champagne for the winners. Why champagne? Look at the winner's screen in Super Mario Kart.",
+   "quote": "\"You have to give the others a chance.\"",
+   "tags": [
+    "magnum"
+   ]
+  },
+  {
+   "meta": "33:43 – 40:55",
+   "badge": "Games",
+   "title": "4. Ocarina of Time: temples vs beasts",
+   "desc": "You loved the Shadow Temple and the paintings in the Forest Temple. Louie struggled with the Water Temple and thinks the Divine Beasts were too easy.",
+   "quote": "\"The door is disguised as a wall.\"",
+   "tags": [
+    "dungeon",
+    "disguised-as",
+    "imprinted"
+   ]
+  },
+  {
+   "meta": "45:48 – 49:41",
+   "badge": "Games",
+   "title": "5. Final Fantasy X",
+   "desc": "You join Yuna's pilgrimage and learn about a whole new world with her. You don't need to play the others first: every numbered game has a new story.",
+   "quote": "\"you are on a pilgrimage\"",
+   "tags": [
+    "pilgrimage",
+    "turn-based",
+    "continuation"
+   ]
+  }
+ ],
+ "FLASHCARD_KEYS": [
+  "adaptation",
+  "wary",
+  "resemblance",
+  "gloomy",
+  "turn-out",
+  "work-bestie",
+  "bearable",
+  "carefree",
+  "disguised-as",
+  "imprinted",
+  "side-quest",
+  "pilgrimage",
+  "nowhere-near",
+  "bite-sized"
+ ],
+ "QUIZ_QUESTIONS": [
+  {
+   "q": "1. Fallout is a TV show made from a game. It is a good ______.",
+   "options": [
+    "adaptation",
+    "resemblance",
+    "continuation"
+   ],
+   "correct": 0,
+   "explain": "An adaptation is made from a book, comic or game."
+  },
+  {
+   "q": "2. \"I'm not sure about the Zelda film. I'm a bit ______.\"",
+   "options": [
+    "gloomy",
+    "wary",
+    "carefree"
+   ],
+   "correct": 1,
+   "explain": "wary = careful because there may be a problem."
+  },
+  {
+   "q": "3. The secret door is disguised ______ a wall.",
+   "options": [
+    "like",
+    "by",
+    "as"
+   ],
+   "correct": 2,
+   "explain": "disguised AS."
+  },
+  {
+   "q": "4. Which sentence is natural?",
+   "options": [
+    "He didn't buy me one, so I won't buy him one either.",
+    "He didn't buy me one, so I won't buy him one as well.",
+    "He didn't buy me one, so I won't buy him one too."
+   ],
+   "correct": 0,
+   "explain": "After a negative: either."
+  },
+  {
+   "q": "5. Octopath is good, but it's ______ as good as Final Fantasy X.",
+   "options": [
+    "near nowhere",
+    "nowhere near",
+    "not nowhere"
+   ],
+   "correct": 1,
+   "explain": "nowhere near = not even close."
+  },
+  {
+   "q": "6. You can play it on the bus in ______ chunks.",
+   "options": [
+    "carefree",
+    "wary",
+    "bite-sized"
+   ],
+   "correct": 2,
+   "explain": "bite-sized = small and easy."
+  }
+ ],
+ "REFLECTION_PROMPTS": [
+  {
+   "badge": "Prompt 01 • Side Quest 🎮",
+   "title": "Review a Game",
+   "body": "Review Pokopia or Ocarina of Time in 5 sentences. Use 'My first impression is that…', 'carefree' and 'disguised as'."
+  },
+  {
+   "badge": "Prompt 02 • Work Bestie 🏢",
+   "title": "Find Your Candidate",
+   "body": "Describe the perfect work bestie. Who are your candidates for 2027, and what office game would you play?"
+  },
+  {
+   "badge": "Prompt 03 • The Pilgrimage ⛩️",
+   "title": "Final Fantasy X",
+   "body": "If you start Final Fantasy X over Christmas, tell Louie your first impression of the world. No spoilers needed: he knows the ending!"
+  }
+ ]
 }
 ];

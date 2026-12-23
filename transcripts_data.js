@@ -13864,5 +13864,1648 @@ window.WEI_JING_TRANSCRIPTS = [
       "text": "Yeah yeah yeah yeah for sure for sure so i think i'm gonna go there next i haven't eaten today i've been on a diet so i'm gonna go and have some chicken some protein but then go buy some super noodles for later yeah yeah but enjoy your shopping spree in malaysia."
     }
   ]
+},
+/*L7*/ {
+ "id": "lesson-07",
+ "number": "Lesson 07",
+ "date": "December 23, 2026",
+ "duration": "51.8 min",
+ "title": "The Zelda Movie, Office Games & Final Fantasy X",
+ "studyPage": "index.html?lesson=lesson-07",
+ "studyLabel": "Open Lesson 07 Full Sanctuary Notes",
+ "turns": [
+  {
+   "speaker": "Lewis",
+   "time": "00:00",
+   "part": "",
+   "text": "Yeah. Did you get kicked off as well?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "00:03",
+   "part": "",
+   "text": "No, I rejoin."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "00:06",
+   "part": "",
+   "text": "Okay, I'm sorry. And what do you think about the art direction?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "00:13",
+   "part": "",
+   "text": "I think it's pretty good. Yeah, the cinematics look beautiful."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "00:20",
+   "part": "",
+   "text": "Would you, do you think they chose the right direction?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "00:36",
+   "part": "",
+   "text": "My first impression is that the scenery looked really gloomy. I think it matches with the darkness in Hyrule, if that's what you mean. It's not really a cheerful... It doesn't give a cheerful vibe."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "01:01",
+   "part": "",
+   "text": "True. Yeah, true. I'm just a bit concerned because... How can I say? Zelda has a unique look. A Studio Ghibli look. Every Zelda has a very different cartoon feel. Yes. But this is live action?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "01:24",
+   "part": "",
+   "text": "Yeah."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "01:26",
+   "part": "",
+   "text": "And the biggest worry I had is that I don't think they have enough time. In the movie."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "01:36",
+   "part": "",
+   "text": "Yes, from the trailer I see they mix all the timelines, from what I can tell. I think they have the Triforce, and I think the timeline is..."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "01:56",
+   "part": "",
+   "text": "I'm wary. Very wary. At least Sony have made the movie, so it's okay."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "02:04",
+   "part": "",
+   "text": "Yes. If it's Disney..."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "02:14",
+   "part": "",
+   "text": "And When did you find out about it? Did you know?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "02:19",
+   "part": "",
+   "text": "A few days ago I saw the trailer on social media."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "02:26",
+   "part": "",
+   "text": "I saw it yesterday. Sorry, yesterday."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "02:29",
+   "part": "",
+   "text": "But usually I wouldn't place much hopes on live action movies, especially Those, you know, live action movies from anime, usually they turn out really bad."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "02:45",
+   "part": "",
+   "text": "I would prefer if it was a TV series."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "02:48",
+   "part": "",
+   "text": "Yes."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "02:50",
+   "part": "",
+   "text": "Have you seen Fallout?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "02:55",
+   "part": "",
+   "text": "Yes. Yes Yes, that was really good."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "02:57",
+   "part": "",
+   "text": "I think that is a good adaptation."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "03:02",
+   "part": "",
+   "text": "I have never played Fallout before But I was really impressed by their storytelling and my brother told me that it's a It has a really close resemblance to the game. It follows the game's plot really well."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "03:19",
+   "part": "",
+   "text": "Yes. I agree. I agree. I like Fallout. I like the Fallout TV show more than the game. Okay. I think it's a great TV show."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "03:38",
+   "part": "",
+   "text": "And so what is your favorite adaptation?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "03:46",
+   "part": "",
+   "text": "To TV show."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "03:47",
+   "part": "",
+   "text": "Yes, the TV show to movie. What do you think has been a very good adaptation?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "03:57",
+   "part": "",
+   "text": "Usually it was bad. There was once There was a Korean drama that was adapted from That's it. It was a romance TV series but it came out really well. But it's a Korean drama, I don't think you watch it. Yeah, but I really enjoyed it."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "04:22",
+   "part": "",
+   "text": "I am I don't really know that many Korean... I'm not exposed to Korean dramas. I think I've seen none. But... I have seen some Korean TV programs, obviously Squid Games, obviously. But then... Parasite, I'm sure we talked before about it. But what would you recommend as a Korean drama? What would you recommend?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "04:58",
+   "part": "",
+   "text": "Korean drama to you. Bye. It's the only thing I would recommend you cover in drama because the... The one I watched was romance dramas. Yeah, stuff like that. Very cringe."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "05:31",
+   "part": "",
+   "text": "Horror movies."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "05:33",
+   "part": "",
+   "text": "I don't... I generally don't watch horror movies. I cannot take horror stuff. I cannot take horror elements. My heart is too weak."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "05:43",
+   "part": "",
+   "text": "Fair enough. I don't mean to not watch horror, but I just started to watch classic horror movies. Just started to watch classic horror movies. Okay. Harry Potter is coming out in two days."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "05:58",
+   "part": "",
+   "text": "Yes."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "05:59",
+   "part": "",
+   "text": "Is it?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "06:01",
+   "part": "",
+   "text": "It on HBO?"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "06:04",
+   "part": "",
+   "text": "It's on HBO."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "06:05",
+   "part": "",
+   "text": "I see. I don't have HBO subscription."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "06:11",
+   "part": "",
+   "text": "Do they do free trials for HBO? I'm not too sure."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "06:16",
+   "part": "",
+   "text": "I'm not sure."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "06:20",
+   "part": "",
+   "text": "Would it stop you?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "06:24",
+   "part": "",
+   "text": "No. I think I will give it a try. I will subscribe and take a look. Yeah."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "06:31",
+   "part": "",
+   "text": "I think I will use my sister's account."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "06:34",
+   "part": "",
+   "text": "I see, because my brother just subscribed to Disney Plus. I don't know why he subscribed to Disney Plus. There aren't many titles to watch on Disney Plus. But he said he wants to watch Ahsoka, so okay, fine."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "07:01",
+   "part": "",
+   "text": "Okay. Okay. Okay. He should know better. He should know better. He's terrible."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "07:10",
+   "part": "",
+   "text": "In England, previously, if you signed up for Disney, you would get HBO."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "07:21",
+   "part": "",
+   "text": "That's."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "07:23",
+   "part": "",
+   "text": "(A short part of our conversation is not included here.)"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "09:31",
+   "part": "",
+   "text": "I still need to work tomorrow."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "09:39",
+   "part": "",
+   "text": "And What time do you finish work tomorrow?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "09:43",
+   "part": "",
+   "text": "Tomorrow I can go off earlier at 4pm The end."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "09:48",
+   "part": "",
+   "text": "Okay, what time do you normally finish? Thanks. Okay. That's okay. What time do you start, if I may ask?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "09:57",
+   "part": "",
+   "text": "Online Around nine. Around 9. Usually it will be later, a bit later."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "10:10",
+   "part": "",
+   "text": "I'm"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "10:11",
+   "part": "",
+   "text": "Not the latest."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "10:16",
+   "part": "",
+   "text": "When I worked for someone else, I was so scared to be late, I would come to work an hour early."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "10:25",
+   "part": "",
+   "text": "No way I'm going to work an hour earlier, no way. No."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "10:30",
+   "part": "",
+   "text": "Way. Sometimes I would sleep at work. To make sure if I because I used to in London we work from I used to work from about 7:30 to 11 o'clock at night. And if we had to work later."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "10:57",
+   "part": "",
+   "text": "My god, that's tough."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "11:00",
+   "part": "",
+   "text": "Yeah, it was okay. It's okay now. It's over. But I like it because When I used to do that, I used to read all the work."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "11:08",
+   "part": "",
+   "text": "My god."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "11:17",
+   "part": "",
+   "text": "So there's nothing to do so I would learn everything. I just work. But yeah... Yeah. And how do you get to work?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "11:27",
+   "part": "",
+   "text": "I take the bus."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "11:30",
+   "part": "",
+   "text": "Do you like getting the bus?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "11:33",
+   "part": "",
+   "text": "I have no other choice. I don't have a car."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "11:37",
+   "part": "",
+   "text": "How far away is your work."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "11:41",
+   "part": "",
+   "text": "Quite close. So it takes around 20 minutes. By bus."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "11:45",
+   "part": "",
+   "text": "Okay, 20 minutes by bus. Okay. And what do you do on the bus?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "11:54",
+   "part": "",
+   "text": "On my cell phone."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "11:56",
+   "part": "",
+   "text": "OK OK Yeah Yeah. On the bus, I do not use my phone. I don't like to use my phone on the bus. I like to look out the window."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "12:09",
+   "part": "",
+   "text": "I see."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "12:11",
+   "part": "",
+   "text": "Interesting. And will you do anything special tomorrow? Do you have anything... ‫ It's the end of the year."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "12:23",
+   "part": "",
+   "text": "Not really."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "12:29",
+   "part": "",
+   "text": "Okay."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "12:35",
+   "part": "",
+   "text": "Have one day holiday on 25th. Then I'll have to work on Monday."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "12:41",
+   "part": "",
+   "text": "Fair enough, because Christmas is not like in Vietnam, there is no Christmas. So it's good that you have one day off. It's good In England, what I would do is, I would work so hard."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "12:49",
+   "part": "",
+   "text": "That you have one day off."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "12:57",
+   "part": "",
+   "text": "Say a project, a new project's coming, I would do all my work before the project started. All of it. I'd worked so hard. And then the project starts. So when my boss goes, \"Hey Lewis, can you get me that? I need this by six o'clock.\" I'm like, \"Yes, I'll try.\" But I've already done it. And slowly what happens is my boss would figure out I've done everything. I was very competitive. It was a good strategy, very good, because all the work is done and I look very competent against my co-workers. Because they would go out in the evenings before the project and have a social life. But then now I can be relaxed with the boss."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "14:26",
+   "part": "",
+   "text": "Yes."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "14:28",
+   "part": "",
+   "text": "(A short part of our conversation is not included here.)"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "15:32",
+   "part": "",
+   "text": "Like how? How to play office games?"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "15:35",
+   "part": "",
+   "text": "Okay, so first of all, you need someone you can trust. A work bestie."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "15:41",
+   "part": "",
+   "text": "(A short part of our conversation is not included here.)"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "16:05",
+   "part": "",
+   "text": "Yes."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "16:06",
+   "part": "",
+   "text": "It's difficult, I know. It's difficult. Yeah. Who you can trust. And then what I do in England is my work bestie What would we do? We would play games. So for example, you play 'it' Do you know it?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "16:28",
+   "part": "",
+   "text": "No."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "16:29",
+   "part": "",
+   "text": "So you don't tag. You're it? So it's a game, a school game. You play it at school and you chase each other. And you tap the person."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "16:42",
+   "part": "",
+   "text": "Okay. Okay."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "16:45",
+   "part": "",
+   "text": "But at work we used to play off the floor it. Off the floor. So you can only tag someone if they're on the floor standing, sitting or standing on the floor, right? But if they're off the floor, they're not touching the floor, you can't tag them."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "17:02",
+   "part": "",
+   "text": "Next slide."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "17:04",
+   "part": "",
+   "text": "No, so they're sitting on a printer. If they're sitting on a chair, not touching the floor. If they're in the air."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "17:14",
+   "part": "",
+   "text": "But."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "17:15",
+   "part": "",
+   "text": "Why it's fun is you can play it while you work. Because you don't know when someone's going to Sneak up on you. You're it. You don't know. So when you're going through the office, it's funny because maybe you're it and your friend is walking with the boss and you go, can't react, right?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "17:36",
+   "part": "",
+   "text": "He."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "17:38",
+   "part": "",
+   "text": "Because he has to be professional. He or she has to be professional. And so they're like, pants."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "17:43",
+   "part": "",
+   "text": "I'm in my boss."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "17:45",
+   "part": "",
+   "text": "I can't do it because I work with the Yeah. So we would play games like that. Office games."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "17:52",
+   "part": "",
+   "text": "Okay."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "17:54",
+   "part": "",
+   "text": "Have you ever played an office game?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "17:56",
+   "part": "",
+   "text": "No."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "18:00",
+   "part": "",
+   "text": "You need a new work bestie."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "18:02",
+   "part": "",
+   "text": "Yeah. Yeah."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "18:03",
+   "part": "",
+   "text": "Yeah. Do you have any candidates?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "18:07",
+   "part": "",
+   "text": "No. Usually, there are only four persons that I talk to in the office. There are only three girls in the office. I usually talk to them. And all three of them are very busy."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "18:27",
+   "part": "",
+   "text": "Fair enough. That's a shame. Are there any other companies in your building? Yes. Yes. Do you ever socialize with anyone?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "18:41",
+   "part": "",
+   "text": "From outside the company? No, Yes, I'm allowed to but I didn't really have the chance to meet them."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "18:46",
+   "part": "",
+   "text": "No. Are you allowed to? In England, it's very common. It's very common to socialize with people even if they're in a different company. We would go out and have coffee, We would talk, invite them to the office and go to their Okay."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "19:10",
+   "part": "",
+   "text": "Office."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "19:13",
+   "part": "",
+   "text": "And when we become friends, we will play games office to office."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "19:19",
+   "part": "",
+   "text": "I see."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "19:20",
+   "part": "",
+   "text": "Yeah. Because, you know, it makes fun. We want to do our work, but it makes it bearable."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "19:28",
+   "part": "",
+   "text": "Yes."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "19:29",
+   "part": "",
+   "text": "(A short part of our conversation is not included here.)"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "20:26",
+   "part": "",
+   "text": "And how are you doing in Singapore? I know you're a very busy person, but are you enjoying Singapore?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "20:33",
+   "part": "",
+   "text": "Yeah, I enjoy Singapore. I like my job. Yeah."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "20:38",
+   "part": "",
+   "text": "But socially, do you get to socialize at all?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "20:44",
+   "part": "",
+   "text": "No! No, I didn't really make many friends in Singapore other than my co-workers. Period."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "20:53",
+   "part": "",
+   "text": "And did you go shopping in Malaysia the other week?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "20:57",
+   "part": "",
+   "text": "Yeah, I went to Malaysia to buy... groceries, shampoos."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "21:07",
+   "part": "",
+   "text": "Okay. Did you tell me to eat instant noodles? I think you did."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "21:12",
+   "part": "",
+   "text": "Yes, I told you to get the spiciest noodles."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "21:17",
+   "part": "",
+   "text": "I think They're great. I've been eating them all week. I've been going to... Korean noodle shop right you go there and they can make the noodles for i'm too scared i don't know what i don't know what's going on so i take it home and cook it at home."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "21:30",
+   "part": "",
+   "text": "You yes but."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "21:40",
+   "part": "",
+   "text": "I didn't realize that you have to Get all the water out."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "21:46",
+   "part": "",
+   "text": "Yes."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "21:47",
+   "part": "",
+   "text": "Yes. Yeah, because I'm so used to the broth. And I was like, the first one, I was like, why is it so bad? And then I was like, you have to drain it. You have to drain it. Okay, yeah. But I like the cheesy ones."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "22:05",
+   "part": "",
+   "text": "Okay. Is it spicy?"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "22:08",
+   "part": "",
+   "text": "You can add spice, yes. Yes, it's spicy. But I like spicy noodles. Yeah..."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "22:19",
+   "part": "",
+   "text": "No"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "22:21",
+   "part": "",
+   "text": "And so what are you doing with your family on Christmas Day? You're having, let me try to remember, pizza. Are you ordering..."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "23:04",
+   "part": "",
+   "text": "Pizza? Yeah, maybe. Because my family members are in Malaysia. I am only living with my brother. Only two of us, maybe we will just... have a meal at a shopping mall, or maybe we will buy pizza. Haven't decided yet."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "23:28",
+   "part": "",
+   "text": "To a shopping mall you know the christmas cheer i don't you have it."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "23:32",
+   "part": "",
+   "text": "Don't know yeah i know yes we have it."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "23:37",
+   "part": "",
+   "text": "We have the Christmas cheer. Yes. In Vietnam, there is no Christmas cheer. But I will bring it. I'll be in China tomorrow."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "23:55",
+   "part": "",
+   "text": "See."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "24:00",
+   "part": "",
+   "text": "And I'm going to eat duck. I have no idea, yeah. And did you buy anyone presents? Did you buy your brother a."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "24:12",
+   "part": "",
+   "text": "Present? No!! No, should I? No. I don't think so. He didn't buy me presents. I don't need to buy him presents as well. It's fine. We just have a meal."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "24:30",
+   "part": "",
+   "text": "(A short part of our conversation is not included here.)"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "24:48",
+   "part": "",
+   "text": "Because I'm always at home. I didn't go out and socialize."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "24:56",
+   "part": "",
+   "text": "Do you like... You'll see like Zelda and video games, but do you like board games card games? I Would you like to play board games in Singapore?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "25:06",
+   "part": "",
+   "text": "I used to play board games with my friends in Malaysia. I have to meet many people I don't know. It's really stressful."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "25:25",
+   "part": "",
+   "text": "For example, even in Vietnam. We have board game cafes And I go to them, but now I know the people that before I didn't."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "25:31",
+   "part": "",
+   "text": "Yes. Same here."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "25:41",
+   "part": "",
+   "text": "And it's great fun. And then after we go out for dinner."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "25:46",
+   "part": "",
+   "text": "Yeah."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "25:47",
+   "part": "",
+   "text": "Which is really good. It's near my university so everyone is quite young. It's very interesting because it's very strange because I go to another board games club but everyone is my age. Everybody is my age and there's way more people, you know, yeah. But I don't like that one. I really don't like it."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "26:16",
+   "part": "",
+   "text": "I joined a Pokémon Go club before I went there and played and catch Pokemon catch the legendary Pokemon during events But they are all above my age. Yes. Yes, he wasn't really as fun. Yeah."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "26:39",
+   "part": "",
+   "text": "Do you still play Pokemon Go?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "26:41",
+   "part": "",
+   "text": "No."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "26:43",
+   "part": "",
+   "text": "So."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "26:44",
+   "part": "",
+   "text": "I think."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "26:45",
+   "part": "",
+   "text": "It was amazing when it first came out."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "26:48",
+   "part": "",
+   "text": "Yes, then it became very repetitive. I got bored of it and I played Zelda instead."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "26:53",
+   "part": "",
+   "text": "Yes. So But Do you ever go to... Video game like, how can I say? Competitions."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "27:10",
+   "part": "",
+   "text": "No."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "27:13",
+   "part": "",
+   "text": "Okay. In England, We had There was a chef's league. So you could only enter if you're a chef. I'm not a chef. And it was for Mario Kart. And it was sponsored by Moet. Do you know Moet, the champagne company?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "27:36",
+   "part": "",
+   "text": "But what does champagne have to do with Mario Kart?"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "27:41",
+   "part": "",
+   "text": "Question. I'll show you. In Mario Kart, in the first ever one, winner screen... Mario Kart. One. I think Mario Kart 1 is the best Mario Kart, by the way."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "28:00",
+   "part": "",
+   "text": "From... From Vee."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "28:04",
+   "part": "",
+   "text": "No. From the Super Nintendo."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "28:11",
+   "part": "",
+   "text": "Wait, what is Super Nintendo? Game Boy?"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "28:13",
+   "part": "",
+   "text": "No. It's... You'll see. You'll see. You'll see. Okay. Okay. So this is it loaded? Here we go. So this is the victory when you win."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "28:30",
+   "part": "",
+   "text": "Do you have champagne?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "28:45",
+   "part": "",
+   "text": "Yeah, I got it."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "28:48",
+   "part": "",
+   "text": "The champagne. So what they do in London is they have a chef's league. And so once a month, they go to a different cocktail bar or restaurant, and Moët basically gives the place free champagne. If you win, you get a magnum of champagne. Do you know what a magnum..."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "29:23",
+   "part": "",
+   "text": "Is?"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "29:25",
+   "part": "",
+   "text": "A Magnum is a giant bottle of champagne. So each... Each Magnum of Moe Here we go. And That's a normal size and it's just bigger. They have bigger sizes, but they give you a Magnum. And me and my brother, we are amazing at Mario Kart. Absolutely amazing. And So good. And every month, So they do it up to Christmas, just before Christmas. Every month is a different Mario Kart game. Okay, so the first one is Super Mario Kart. Then Super Mario 64. Double dash We Mario Kart 8 And that's all they had then. That's all they had. And so, every month If you win, you get points, like a league. And at the end, you get a Jeff Rivera. A gerberin, that's the next size up of champagne, so it's even bigger than the bigger bottle. Every month Me and my brother wanted."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "30:40",
+   "part": "",
+   "text": "Wow."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "30:45",
+   "part": "",
+   "text": "We won the league. And we won the league. We got the big bottle. We took... All the bottles home to my mum. My mum collects champagne. She collects bottles of champagne. And so we said, here you go, mom. Here... Yeah. Here is the... Here's what we want all year for you. Here's what we want all yet. And, And then my mom was like, thank you so much. Thank you. Thank you. And then my mom went to sleep. And me and my brother, we drunk them all. We had to buy them. We had to buy all of them again. But... At the competition, they said, me and my brother, we're back."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "31:35",
+   "part": "",
+   "text": "And, You have to give the others a chance."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "31:41",
+   "part": "",
+   "text": "Yeah."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "31:42",
+   "part": "",
+   "text": "We destroyed them. Absolutely destroyed them. At one of the events, someone stole our bottle of champagne, but we got it back. We chased after them. Yeah. Yeah. So do you ever have any social events for video games? No."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "32:05",
+   "part": "",
+   "text": "(A short part of our conversation is not included here.)"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "32:17",
+   "part": "",
+   "text": "You have a Switch 2. Have you moved over to... He's in the kingdom yet?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "32:24",
+   "part": "",
+   "text": "I bought it. I haven't started because I started Pokopia."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "32:31",
+   "part": "",
+   "text": "I was Pokopia..."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "32:33",
+   "part": "",
+   "text": "It was similar to... Minecraft. With Pokemon. Yes. It was really nice."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "32:42",
+   "part": "",
+   "text": "It's like Minecraft?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "32:43",
+   "part": "",
+   "text": "Yes, you can extract all the blocks and you can build whatever you want."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "32:50",
+   "part": "",
+   "text": "I misunderstood. I thought you were Ditto."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "32:55",
+   "part": "",
+   "text": "You are a Ditto. You can learn a few abilities like Water Gun and Rock Smash and stuff. With Rock Smash, you can get the blocks. You can destroy the terrain and you get blocks of the grass. Two blocks of grass and so on, and then you can build something. I think it's nice."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "33:17",
+   "part": "",
+   "text": "Okay. And What would you rate it? Do you think it's good?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "33:25",
+   "part": "",
+   "text": "It's a really carefree game You can play it anytime. It's not heavy."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "33:32",
+   "part": "",
+   "text": "Okay, and so I guess that Legend of Zelda is your favorite game of the year."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "33:37",
+   "part": "",
+   "text": "Yeah. Yes."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "33:39",
+   "part": "",
+   "text": "Okay, that's... I think that's the best game ever made, right? I."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "33:43",
+   "part": "",
+   "text": "Think. Yes, I got really impressed at the Shadow Temple. Yeah, Shadow Temple, you get the ability, the lens that you can see through the wall. The door is disguised as a wall. I got really impressed that it came out in the 90s. It was really creative."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "34:08",
+   "part": "",
+   "text": "I remember playing it when it came out I was about eight years old, old."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "34:14",
+   "part": "",
+   "text": "Nine years."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "34:17",
+   "part": "",
+   "text": "And me and my friend, we spent days fishing . Days just fishing in zelda we'd never seen it before We've never seen fishing in a game like this. But, yes... The hardest level for us was the water temple."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "34:37",
+   "part": "",
+   "text": "Yeah the water... But I think they made it easier in the remake."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "34:42",
+   "part": "",
+   "text": "Yes. We struggled a lot on the... We played it at home, we both played it at home, but then we would play together as well. So we had our own save file and we played together. Yeah. But the lens of truth is amazing."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "35:02",
+   "part": "",
+   "text": "Yeah, it's really original."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "35:05",
+   "part": "",
+   "text": "Yeah. How did you feel about Zora's Domain ."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "35:20",
+   "part": "",
+   "text": "I think that Zoro's domain in Ocarina of Time is not as pretty as in Breath of the Wild. I still like the Breath of the Wild whilst version better."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "35:35",
+   "part": "",
+   "text": "Wow I prefer Jabu Jabu's palace. Is it Jabu? It's And you're inside him, right?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "35:42",
+   "part": "",
+   "text": "Really huge."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "35:46",
+   "part": "",
+   "text": "You're inside him and..."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "35:49",
+   "part": "",
+   "text": "Yeah. Yeah."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "35:52",
+   "part": "",
+   "text": "So do you prefer the beasts. So in Breath of the Wild, you have the beasts that roam around, right? The elephants, Do you prefer the beasts or the temples in Ocarina of Time?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "36:01",
+   "part": "",
+   "text": "The... Yeah, yes. The... I think I like them both. Yeah, different. Yeah, they are different. They are just different. Why? Is."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "36:20",
+   "part": "",
+   "text": "It... I think the... Me personally, I think the beasts were too easy. Really? I"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "36:27",
+   "part": "",
+   "text": "Struggle so much."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "36:33",
+   "part": "",
+   "text": "When I finished them, I was like, that was not a dungeon. Please don't tell me that was a dungeon. Because Ocarina of Time was obviously my first experience. There was never a game like it, right? There was nothing like it. So it has imprinted onto me what a dungeon should be. The Fire Temple is very cruel, the atmosphere is unique. The ghost house of the Forest Temple, you know, you feel like you're there. And now the beasts were all the same."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "37:22",
+   "part": "",
+   "text": "Yes. Yes, the beasts are all the same. You're right."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "37:26",
+   "part": "",
+   "text": "Yeah. I don't know. I think I did the water beast first. I don't know. I think. And I think that's the hardest one."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "37:35",
+   "part": "",
+   "text": "Yes, I would agree."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "37:38",
+   "part": "",
+   "text": "And so everything else was getting so much easier. And the final boss was very easy."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "37:46",
+   "part": "",
+   "text": "I didn't beat Ganon yet."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "37:52",
+   "part": "",
+   "text": "He's quite easy because you... You damage him. The beasts, they shoot it."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "37:58",
+   "part": "",
+   "text": "Yeah, yes. Yes."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "38:01",
+   "part": "",
+   "text": "But in... In It was quite hard to do the reflecting In the Forest Temple, when you reflect, you knock back the thing."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "38:16",
+   "part": "",
+   "text": "Yeah."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "38:17",
+   "part": "",
+   "text": "Yeah. Yeah, but then..."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "38:21",
+   "part": "",
+   "text": "Yeah. The Forest Temple, there are a few paintings that the ghost or something came out of, right? Yeah. That was really... A really nice environment. I was really impressed about that."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "38:41",
+   "part": "",
+   "text": "Did you... When it was happening for the first time, did you realize they're coming out of the pictures?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "38:49",
+   "part": "",
+   "text": "I kind of guessed that, but I died. I had to repeat again."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "38:56",
+   "part": "",
+   "text": "Yeah. It was super difficult, I think."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "39:00",
+   "part": "",
+   "text": "Yes."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "39:01",
+   "part": "",
+   "text": "Yeah. And I remember like, what's that noise? What's going on? Why is nothing going on? And then he comes out. And I was like..."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "39:09",
+   "part": "",
+   "text": "Yeah. And you have to reflect it, right? On the first try, I didn't know. I just do whatever I can and I died. Okay, on the second time, I knew that, okay, I need to reflect. I can reflect."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "39:23",
+   "part": "",
+   "text": "Thank you. I think it's a perfect game. Perfect game. And I think... I haven't played the remake yet. I'm going to wait until... I don't know. I'm going to wait until I have an exam coming up."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "39:39",
+   "part": "",
+   "text": "Yeah."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "39:41",
+   "part": "",
+   "text": "Exam. Yeah, I need to pass this exam. So I've been studying more and I've got another tutor... It's going well, but when I pass the exam, then I will play... Ocarina of Time."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "39:58",
+   "part": "",
+   "text": "But according to the old players , they said that it was too easy for them."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "40:04",
+   "part": "",
+   "text": "That's okay for me because I finished Ocarina of Time so many times. I played it many times on the N64. Then I played it on the 3DS, they remade it on the 3DS, and that was great, to have Zelda in your pocket. And so I don't need the challenge. I know the game, right? There's no surprises. But I would love to experience how beautiful it can be. It was so magical. I tried not to see too much, but the visuals look beautiful."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "40:55",
+   "part": "",
+   "text": "Yes."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "40:57",
+   "part": "",
+   "text": "And when I was a child, I used to love running around Hyrule Castle and playing the mini games. You know, I just do that."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "41:05",
+   "part": "",
+   "text": "Probably."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "41:08",
+   "part": "",
+   "text": "Play the mini games. The bomb thing, you know, when you put the bomb in it goes... I."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "41:15",
+   "part": "",
+   "text": "Think I have not played it yet. I only played the... I only played the... The one that you have to shoot the targets."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "41:23",
+   "part": "",
+   "text": "Yes yeah yeah so i can't wait but i have a bigger game coming up so i've I've never played Persona 4."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "41:32",
+   "part": "",
+   "text": "Yes Persona 4. Yeah, I know that. I played a bit before, but it was not my thing, so I just gave up."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "41:46",
+   "part": "",
+   "text": "So I owned Persona 4. But I didn't like it. And then when I sold my company, I had nothing to do, right?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "41:57",
+   "part": "",
+   "text": "Wait, your own persona for? No."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "41:59",
+   "part": "",
+   "text": "No. In England, I had a company and before I left England, I sold it. And so, While selling the business, it takes about eight months. So when selling it, you have to get You have to have someone analyze your business. It has to be wrapped up. You have to make sure that I'm the only shareholder, right? So, yeah. You have to make sure that there's no problems. It costs like $8,000 to do, right? And you have to do it. So I had moved to the Caribbean anyway. I had nothing to do I was wrapping up my business and I was about to start my next project and so I played Persona 5 Royal my gosh I Yeah. I had nothing to Incredible."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "42:52",
+   "part": "",
+   "text": "Do. It was bad or it was good? Okay. Incredible. What's the last five?"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "43:00",
+   "part": "",
+   "text": "Persona 5, yes. How I used to play it was I would stream the game to my iPad. So I played Persona 5 on my iPad, on the beach in the Caribbean. It was fantastic. Now they are remaking Persona 4. It comes out in February or March. So I have spent my time perfecting my game streaming. And when it comes out I will do Persona 4, but it's like 140 hours, 150 hours. I think it's best to play when having a coffee."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "44:14",
+   "part": "",
+   "text": "So it's easy to Yes."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "44:17",
+   "part": "",
+   "text": "I play five minutes now. As you know, Persona is split into days, you know? Play bite-sized."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "44:28",
+   "part": "",
+   "text": "Yeah, because when I play Pokopia Usually I play at night. When I log into the game It is night time. I've never seen this side before."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "44:39",
+   "part": "",
+   "text": "Ha. Bye."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "44:47",
+   "part": "",
+   "text": "Can you change the Yeah."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "44:48",
+   "part": "",
+   "text": "Time? Yeah, I think it works. I think it works. Yeah. Wow. I would see them. Every."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "44:56",
+   "part": "",
+   "text": "Morning. So what's on your playlist? You've got the next year coming up. Is there anything you're looking forward to or something like myself? I'm going to play Persona 4 Remade, Revival, right? Is this something that you're looking to on your wishlist bucket list for games?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "45:18",
+   "part": "",
+   "text": "Yes, okay, I'm still playing Ocarina of Time. After that I think I will move on. Pokopia is like a side quest, because you can play a little bit every day. I think I will play Octopath Traveler."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "45:48",
+   "part": "",
+   "text": "Don't play Octopath Traveler, play Final Fantasy X. And then you can thank me. After."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "45:56",
+   "part": "",
+   "text": "Is Octopath really a bad game? So Final Fantasy is better."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "46:08",
+   "part": "",
+   "text": "Final Fantasy X is one of the best games. Ocarina of Time, Final Fantasy X, Metal Gear Solid, I think are the best games ever. Final Fantasy X, I don't want to spoil it for you. But... It's magical. It's true. Because do you know what a pilgrimage is?"
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "46:28",
+   "part": "",
+   "text": "Yes."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "46:30",
+   "part": "",
+   "text": "So in Final Fantasy X, you are on a pilgrimage. But you're not on your pilgrimage. You're helping someone on theirs. Yuna's pilgrimage. I will not say anything more, but it's fantastic storytelling. You don't know the world. You're not from that world. While they are going on this pilgrimage, you are learning about this whole planet, all the cultures, the politics, the people. Slowly the people that are in your party open up. Octopath comes nowhere near."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "47:27",
+   "part": "",
+   "text": "So it is... RPG game."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "47:32",
+   "part": "",
+   "text": "Yeah, turn-based RPG, but the battle system is superior. Absolutely superior. I would say Octopath is very boring. But Final Fantasy X Remastered on your Switch is absolutely amazing. It's the best Final Fantasy."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "48:02",
+   "part": "",
+   "text": "Is it on Steam?"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "48:04",
+   "part": "",
+   "text": "No? 100% yes."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "48:06",
+   "part": "",
+   "text": "On Steam?"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "48:07",
+   "part": "",
+   "text": "Yeah. You can get it in the Steam sale."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "48:13",
+   "part": "",
+   "text": "Don't know. It's okay. I can find it. It's okay."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "48:21",
+   "part": "",
+   "text": "Let's have a look at Steam. They always have it in the offer. And then I would say, just get Final Fantasy X. Final Fantasy Seven Remake is very good. But it's not as good as Final Fantasy X."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "48:45",
+   "part": "",
+   "text": "It chronological? Should I get seven first? No. I can't play ten."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "48:51",
+   "part": "",
+   "text": "Yeah, they're their own things. Nothing has one to do with the other. None of them. They're just, it's very bad naming. It's very bad. Yeah, because you think it's a continuation of the story. But it's not. It's just every single one has new characters, new planet, new lore, new politics, new everything. And that's why Final Fantasy is so good because you go into this new world you know nothing about. And number 10 is the best version of that. The best."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "49:27",
+   "part": "",
+   "text": "Okay, I will give it a try."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "49:30",
+   "part": "",
+   "text": "Pick it up in the Steam sale . Yeah. Octopath Trap is okay, but I would play it on my mobile phone."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "49:40",
+   "part": "",
+   "text": "Okay."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "49:41",
+   "part": "",
+   "text": "It's okay. Bravely Default is way better."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "49:56",
+   "part": "",
+   "text": "I have never heard of this."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "49:59",
+   "part": "",
+   "text": "What's I'll type it here for you."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "50:06",
+   "part": "",
+   "text": "The name again?"
+  },
+  {
+   "speaker": "Lewis",
+   "time": "50:09",
+   "part": "",
+   "text": "Bravely Default. It's made by the same people that make Final Fantasy. I highly recommend this game. I play it on my mobile phone."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "50:36",
+   "part": "",
+   "text": "Yeah. I highly recommend it. Great story and great combat. The combat is suited for a bus ride. You know, you can do it in bite-sized chunks as well. Okay. Yeah. A lovely Christmas. I hope you have a lovely Christmas."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "51:01",
+   "part": "",
+   "text": "Yes, thank you."
+  },
+  {
+   "speaker": "Lewis",
+   "time": "51:02",
+   "part": "",
+   "text": "Thank you very much. Thank you. Merry Christmas. I hope you play number 10."
+  },
+  {
+   "speaker": "Wei Jing",
+   "time": "51:08",
+   "part": "",
+   "text": "Okay. Take care. Thank you."
+  }
+ ]
 }
 ];
